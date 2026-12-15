@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, type ChangeEvent } from 'react'
 import catalogueData from '../data/wardrobe-catalogue.json'
 import outfitData from '../data/outfit-library.json'
 
 type Item = (typeof catalogueData.items)[number]
 type Status = 'owned' | 'missing' | 'partial' | 'not_interested'
 type Screen = 'home' | 'wardrobe' | 'outfits' | 'buy'
+type Readiness = 'all' | 'ready' | 'almost'
 
 const itemMap = new Map<string, Item>(catalogueData.items.map(item => [item.id, item]))
 const fitProfiles = catalogueData.fit_profiles as Record<string, string>
@@ -59,23 +60,38 @@ export default function App() {
   const [statuses, setStatuses] = useState<Record<string, Status>>(() => stored('wardrobe-statuses', {}))
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState('all')
+  const [statusFilter, setStatusFilter] = useState<'all' | Status>('all')
   const [occasion, setOccasion] = useState('any')
   const [weather, setWeather] = useState('any')
   const [city, setCity] = useState('any')
   const [selectedId, setSelectedId] = useState('all')
+  const [readiness, setReadiness] = useState<Readiness>('all')
   const [inspectItem, setInspectItem] = useState<Item | null>(null)
   const [showProfile, setShowProfile] = useState(false)
   const [importText, setImportText] = useState('')
   const [syncNote, setSyncNote] = useState('')
 
   useEffect(() => {
-    localStorage.setItem('wardrobe-statuses', JSON.stringify(statuses))
+    try {
+      localStorage.setItem('wardrobe-statuses', JSON.stringify(statuses))
+    } catch {
+      // Ignore storage quota errors
+    }
   }, [statuses])
 
-  const owned = Object.values(statuses).filter(status => status === 'owned').length
+  useEffect(() => {
+    if (navigator.storage?.persist) {
+      navigator.storage.persist().catch(() => {})
+    }
+  }, [])
+
   const isOwned = (id: string) => statuses[id] === 'owned'
   const statusOf = (id: string): Status => statuses[id] ?? 'missing'
   const mark = (id: string, status: Status) => setStatuses(current => ({ ...current, [id]: status }))
+
+  const owned = catalogueData.items.filter(item => statusOf(item.id) === 'owned').length
+  const partialCount = catalogueData.items.filter(item => statusOf(item.id) === 'partial').length
+  const missingCount = catalogueData.items.filter(item => statusOf(item.id) === 'missing').length
 
   const categories = ['all', ...Array.from(new Set(catalogueData.items.map(item => item.category)))]
   const allOccasions = useMemo(
@@ -89,12 +105,14 @@ export default function App() {
         item =>
           `${item.id} ${item.name} ${item.category} ${item.colour} ${item.fabric} ${item.occasions.join(' ')}`
             .toLowerCase()
-            .includes(query.toLowerCase()) && (category === 'all' || item.category === category)
+            .includes(query.toLowerCase()) &&
+          (category === 'all' || item.category === category) &&
+          (statusFilter === 'all' || statusOf(item.id) === statusFilter)
       ),
-    [query, category]
+    [query, category, statusFilter, statuses]
   )
 
-  const outfitResults = useMemo(
+  const baseOutfits = useMemo(
     () =>
       outfitData.outfits
         .filter(
@@ -114,8 +132,7 @@ export default function App() {
                 cand =>
                   cand.id !== missingId &&
                   isOwned(cand.id) &&
-                  (cand.category === missingItem.category ||
-                    missingItem.compatible.includes(cand.id))
+                  (cand.category === missingItem.category || missingItem.compatible.includes(cand.id))
               )
               return ownedAlt ? `${missingItem.name} → ${ownedAlt.name}` : null
             })
@@ -132,6 +149,15 @@ export default function App() {
     [occasion, weather, city, selectedId, statuses]
   )
 
+  const readyCount = useMemo(() => baseOutfits.filter(entry => entry.missing.length === 0).length, [baseOutfits])
+  const almostCount = useMemo(() => baseOutfits.filter(entry => entry.missing.length === 1).length, [baseOutfits])
+
+  const outfitResults = useMemo(() => {
+    if (readiness === 'ready') return baseOutfits.filter(entry => entry.missing.length === 0)
+    if (readiness === 'almost') return baseOutfits.filter(entry => entry.missing.length === 1)
+    return baseOutfits
+  }, [baseOutfits, readiness])
+
   const priorities = useMemo(
     () =>
       catalogueData.items
@@ -142,12 +168,14 @@ export default function App() {
           return { item, coverage: outfits.length, completes, score: completes * 100 + outfits.length * 10 - item.priority }
         })
         .sort((a, b) => b.score - a.score || a.item.priority - b.item.priority)
-        .slice(0, 10),
+        .slice(0, 12),
     [statuses]
   )
 
-  const handleExport = async () => {
-    const payload = JSON.stringify({ statuses, exportedAt: new Date().toISOString() }, null, 2)
+  const buildBackupPayload = () => JSON.stringify({ statuses, exportedAt: new Date().toISOString() }, null, 2)
+
+  const handleExportCopy = async () => {
+    const payload = buildBackupPayload()
     try {
       await navigator.clipboard.writeText(payload)
       setSyncNote('Backup JSON copied to clipboard.')
@@ -157,18 +185,37 @@ export default function App() {
     }
   }
 
-  const handleImport = () => {
+  const handleDownloadBackup = () => {
+    const blob = new Blob([buildBackupPayload()], { type: 'application/json' })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = `wardrobe-backup-${new Date().toISOString().slice(0, 10)}.json`
+    a.click()
+    URL.revokeObjectURL(url)
+    setSyncNote('Backup file downloaded.')
+  }
+
+  const applyBackupJson = (raw: string) => {
     try {
-      const parsed = JSON.parse(importText)
+      const parsed = JSON.parse(raw)
       const next = parsed.statuses ?? parsed
       if (next && typeof next === 'object') {
         setStatuses(next)
-        setSyncNote('Wardrobe statuses restored.')
+        setSyncNote('Wardrobe statuses restored and saved.')
         setImportText('')
+      } else {
+        setSyncNote('Invalid backup format.')
       }
     } catch {
       setSyncNote('Invalid JSON backup.')
     }
+  }
+
+  const handleFileUpload = (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0]
+    if (!file) return
+    file.text().then(applyBackupJson)
   }
 
   return (
@@ -181,9 +228,20 @@ export default function App() {
             <h1>Wardrobe OS</h1>
           </div>
         </div>
-        <button className="avatar" aria-label="Wardrobe settings and backup" onClick={() => setShowProfile(true)}>
-          A
-        </button>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          <button
+            type="button"
+            className="save-pill"
+            onClick={() => setShowProfile(true)}
+            title="Auto-saved on this device. Tap to backup or restore."
+          >
+            <span className="save-dot" />
+            {owned}/{catalogueData.items.length} saved
+          </button>
+          <button className="avatar" aria-label="Wardrobe settings and backup" onClick={() => setShowProfile(true)}>
+            A
+          </button>
+        </div>
       </header>
 
       {screen === 'home' && (
@@ -191,9 +249,12 @@ export default function App() {
           <div className="hero">
             <p className="eyebrow">DAILY WARDROBE</p>
             <h2>Dress like you planned it.</h2>
-            <p>Choose an item, occasion and weather. Every piece shows its exact studio reference.</p>
+            <p>
+              {outfitData.outfits.length} researched outfits across office, campus, Delhi winter, Mumbai heat & ethnic
+              events.
+            </p>
             <button onClick={() => setScreen('outfits')}>
-              Build today’s outfit <span>→</span>
+              Explore {outfitData.outfits.length} outfits <span>→</span>
             </button>
           </div>
 
@@ -203,12 +264,12 @@ export default function App() {
               <span>items owned</span>
             </article>
             <article>
-              <strong>{catalogueData.items.length}</strong>
-              <span>ideal items</span>
+              <strong>{readyCount}</strong>
+              <span>ready outfits</span>
             </article>
             <article>
               <strong>{outfitData.outfits.length}</strong>
-              <span>ready outfits</span>
+              <span>total outfits</span>
             </article>
           </div>
 
@@ -261,8 +322,8 @@ export default function App() {
       {screen === 'wardrobe' && (
         <section className="screen">
           <div className="page-head">
-            <p className="eyebrow">VISUAL WARDROBE</p>
-            <h2>See the whole system.</h2>
+            <p className="eyebrow">VISUAL WARDROBE · AUTO-SAVED</p>
+            <h2>Mark what you own.</h2>
           </div>
 
           <input
@@ -272,7 +333,26 @@ export default function App() {
             placeholder="Search items, fabrics, occasions..."
           />
 
-          <div className="chips">
+          <div className="chips" style={{ paddingBottom: 4 }}>
+            {(
+              [
+                ['all', `All (${catalogueData.items.length})`],
+                ['owned', `Owned (${owned})`],
+                ['partial', `Partly (${partialCount})`],
+                ['missing', `Need (${missingCount})`],
+              ] as ['all' | Status, string][]
+            ).map(([val, label]) => (
+              <button
+                key={val}
+                className={statusFilter === val ? 'active' : ''}
+                onClick={() => setStatusFilter(val)}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <div className="chips" style={{ paddingTop: 4 }}>
             {categories.map(value => (
               <button className={category === value ? 'active' : ''} onClick={() => setCategory(value)} key={value}>
                 {title(value)}
@@ -319,7 +399,7 @@ export default function App() {
       {screen === 'outfits' && (
         <section className="screen">
           <div className="page-head">
-            <p className="eyebrow">OUTFIT LIBRARY</p>
+            <p className="eyebrow">OUTFIT LIBRARY · {outfitData.outfits.length} LOOKS</p>
             <h2>Choose the day. See every piece.</h2>
           </div>
 
@@ -369,6 +449,18 @@ export default function App() {
             </label>
           </div>
 
+          <div className="chips" style={{ paddingTop: 0 }}>
+            <button className={readiness === 'all' ? 'active' : ''} onClick={() => setReadiness('all')}>
+              All looks ({baseOutfits.length})
+            </button>
+            <button className={readiness === 'ready' ? 'active' : ''} onClick={() => setReadiness('ready')}>
+              Ready now ({readyCount})
+            </button>
+            <button className={readiness === 'almost' ? 'active' : ''} onClick={() => setReadiness('almost')}>
+              1 item away ({almostCount})
+            </button>
+          </div>
+
           <div className="outfit-results">
             {outfitResults.length ? (
               outfitResults.map(({ outfit, availability, missing, substitutions }) => (
@@ -410,7 +502,7 @@ export default function App() {
                     </p>
                   )}
                   <div className="outfit-footer">
-                    <span className="muted">Tap any piece for fit, brands & status</span>
+                    <span className="muted">Tap any piece to mark owned or view fit</span>
                     {outfit.reference && (
                       <a href={outfit.reference} target="_blank" rel="noreferrer">
                         Style ref ↗
@@ -421,7 +513,7 @@ export default function App() {
               ))
             ) : (
               <div className="empty">
-                <p>No saved outfit matches all selected filters.</p>
+                <p>No saved outfit matches these filters.</p>
                 <button
                   className="secondary-action"
                   onClick={() => {
@@ -429,6 +521,7 @@ export default function App() {
                     setWeather('any')
                     setCity('any')
                     setSelectedId('all')
+                    setReadiness('all')
                   }}
                 >
                   Reset outfit filters
@@ -555,6 +648,7 @@ export default function App() {
                 setOccasion('any')
                 setWeather('any')
                 setCity('any')
+                setReadiness('all')
                 setInspectItem(null)
                 setScreen('outfits')
               }}
@@ -569,50 +663,64 @@ export default function App() {
         <div className="modal-backdrop" onClick={() => setShowProfile(false)}>
           <div className="detail-modal" onClick={e => e.stopPropagation()}>
             <div className="detail-header">
-              <span className="eyebrow">PROFILE & BACKUP</span>
+              <span className="eyebrow">SAVED ON THIS DEVICE</span>
               <button className="close-btn" aria-label="Close settings" onClick={() => setShowProfile(false)}>
                 ✕
               </button>
             </div>
-            <h2>Your Wardrobe System</h2>
+            <h2>Your Wardrobe & Backup</h2>
+            <p className="muted">
+              Your Owned / Missing marks save automatically in this browser (`localStorage`). To copy your list to
+              another phone or browser, download or copy a backup below.
+            </p>
             <div className="detail-specs">
               <div className="detail-spec">
-                <strong>Build</strong>
-                <p>{catalogueData.profile.build}</p>
+                <strong>Current counts</strong>
+                <p>
+                  {owned} owned · {partialCount} partly owned · {missingCount} needed
+                </p>
               </div>
               <div className="detail-spec">
-                <strong>Climate & travel</strong>
-                <p>{catalogueData.profile.climate}</p>
-              </div>
-              <div className="detail-spec">
-                <strong>Style direction</strong>
-                <p>{catalogueData.profile.style}</p>
+                <strong>Build & climate</strong>
+                <p>
+                  {catalogueData.profile.build} · {catalogueData.profile.climate}
+                </p>
               </div>
             </div>
 
-            <button className="primary-action" onClick={handleExport}>
-              Copy backup JSON
-            </button>
-            <label style={{ display: 'block', marginTop: 12, fontSize: 11, fontWeight: 700 }}>
-              Restore backup JSON
-              <textarea
-                rows={3}
-                value={importText}
-                onChange={e => setImportText(e.target.value)}
-                placeholder="Paste exported JSON here to restore on another phone..."
-                style={{
-                  width: '100%',
-                  marginTop: 6,
-                  borderRadius: 10,
-                  border: '1px solid #dedbd1',
-                  padding: 10,
-                  font: '11px DM Mono, monospace',
-                }}
-              />
-            </label>
-            <button className="secondary-action" onClick={handleImport}>
-              Restore statuses
-            </button>
+            <div className="backup-row">
+              <button className="primary-action" style={{ marginTop: 0 }} onClick={handleDownloadBackup}>
+                Download .json
+              </button>
+              <button className="secondary-action" style={{ marginTop: 0 }} onClick={handleExportCopy}>
+                Copy JSON
+              </button>
+            </div>
+
+            <div className="backup-row" style={{ marginTop: 10 }}>
+              <label className="file-upload-btn">
+                Upload .json file
+                <input type="file" accept=".json,application/json" onChange={handleFileUpload} hidden />
+              </label>
+              <button className="secondary-action" style={{ marginTop: 0 }} onClick={() => applyBackupJson(importText)}>
+                Restore pasted
+              </button>
+            </div>
+
+            <textarea
+              rows={3}
+              value={importText}
+              onChange={e => setImportText(e.target.value)}
+              placeholder="Or paste exported backup JSON here..."
+              style={{
+                width: '100%',
+                marginTop: 8,
+                borderRadius: 10,
+                border: '1px solid #dedbd1',
+                padding: 10,
+                font: '11px DM Mono, monospace',
+              }}
+            />
             {syncNote && <p className="muted">{syncNote}</p>}
           </div>
         </div>

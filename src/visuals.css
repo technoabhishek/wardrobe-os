@@ -354,3 +354,43 @@
   cursor: pointer;
   margin-top: 8px;
 }
+
+.save-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #eae7dd;
+  color: #2f3b2c;
+  border: 1px solid #dbd7ca;
+  border-radius: 100px;
+  padding: 5px 10px;
+  font: 600 10px 'DM Mono', monospace;
+  cursor: pointer;
+}
+
+.save-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3d6b35;
+}
+
+.backup-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.file-upload-btn {
+  display: grid;
+  place-items: center;
+  border: 1px solid #d5d1c6;
+  border-radius: 12px;
+  padding: 12px;
+  background: #f4f1e8;
+  color: #1e241c;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
