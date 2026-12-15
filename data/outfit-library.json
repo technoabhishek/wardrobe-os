@@ -4612,6 +4612,234 @@
       ],
       "section": "Rainy / Monsoon",
       "notes": "Contrast ecru tee under rain shell with olive chinos."
+    },
+    {
+      "id": "OUT-198",
+      "name": "Jordan 1 Bred + black tee + black jeans + Garcia -5\u00b0C puffer",
+      "items": [
+        "TOP-011",
+        "BOT-009",
+        "SHO-007",
+        "LAY-015",
+        "LAY-013",
+        "LAY-011"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Casual / Everyday",
+        "Nightlife / DJ"
+      ],
+      "weather": "-5-8C, freezing",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Black heavyweight tee + thermal + Decathlon black inner + Garcia white puffer creates clean contrast so the red/black Jordan 1s pop."
+    },
+    {
+      "id": "OUT-199",
+      "name": "Jordan 1 Bred + red sweater + black jeans + black inner",
+      "items": [
+        "LAY-016",
+        "BOT-009",
+        "SHO-007",
+        "LAY-015",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Casual / Everyday",
+        "Date / Dinner"
+      ],
+      "weather": "2-13C, cold wave",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Red round-neck sweater echoes the Jordan 1 Bred red panels while black jeans and black Decathlon inner keep it grounded."
+    },
+    {
+      "id": "OUT-200",
+      "name": "Jordan 1 Bred + dark-beige high-neck + dark jeans + Garcia puffer",
+      "items": [
+        "LAY-017",
+        "BOT-006",
+        "SHO-007",
+        "LAY-015",
+        "LAY-011"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Casual / Everyday",
+        "Travel / Commute"
+      ],
+      "weather": "-4-10C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Warm camel turtleneck + dark-indigo jeans + off-white Garcia puffer with red/black Jordan 1s."
+    },
+    {
+      "id": "OUT-201",
+      "name": "Jordan 1 Bred + Monte Carlo red jacket + black tee + black jeans",
+      "items": [
+        "TOP-011",
+        "BOT-009",
+        "SHO-007",
+        "LAY-015",
+        "LAY-012"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Nightlife / DJ",
+        "Campus / Classes"
+      ],
+      "weather": "2-14C, cold",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Coordinated red & black streetwear stack: black base + red Monte Carlo jacket + Jordan 1 Bred."
+    },
+    {
+      "id": "OUT-202",
+      "name": "Jordan 1 Bred + grey sweatshirt + beige inner + black jeans",
+      "items": [
+        "TOP-010",
+        "BOT-009",
+        "SHO-007",
+        "CAS-001",
+        "LAY-014"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Casual / Everyday",
+        "Travel / Commute"
+      ],
+      "weather": "6-16C, cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Neutral ecru/grey/beige upper layers let the red and black Jordan 1s act as the single focal point."
+    },
+    {
+      "id": "OUT-203",
+      "name": "Jordan 1 Bred + charcoal overshirt + ecru tee + dark-indigo jeans",
+      "items": [
+        "TOP-010",
+        "BOT-006",
+        "SHO-007",
+        "LAY-009"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Campus / Classes",
+        "Nightlife / DJ"
+      ],
+      "weather": "12-24C, dry",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Clean high-contrast ecru tee under matte charcoal overshirt with straight indigo denim over Jordan 1s."
+    },
+    {
+      "id": "OUT-204",
+      "name": "Jordan 1 Bred + grey tee + charcoal drawstring trouser",
+      "items": [
+        "TOP-017",
+        "CAS-003",
+        "SHO-007"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Travel / Commute",
+        "Campus / Classes"
+      ],
+      "weather": "20-34C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Relaxed straight charcoal drawstring trousers drape neatly over the Jordan 1 high-top collar."
+    },
+    {
+      "id": "OUT-205",
+      "name": "Jordan 1 Bred + black heavyweight tee + stone chino",
+      "items": [
+        "TOP-011",
+        "BOT-004",
+        "SHO-007"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Date / Dinner",
+        "Campus / Classes"
+      ],
+      "weather": "20-35C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Warm-weather streetwear balance: matte black tee + stone chinos + red/black Jordan 1s."
+    },
+    {
+      "id": "OUT-206",
+      "name": "Jordan 1 Bred + white heavyweight tee + black jeans",
+      "items": [
+        "TOP-010",
+        "BOT-009",
+        "SHO-007",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Nightlife / DJ",
+        "Date / Dinner"
+      ],
+      "weather": "20-35C, dry",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Timeless clean trio: heavyweight white/ecru tee, jet-black straight jeans and Jordan 1 Bred."
+    },
+    {
+      "id": "OUT-207",
+      "name": "Jordan 1 Bred + navy heavyweight tee + dark-indigo jeans + Decathlon black inner",
+      "items": [
+        "TOP-018",
+        "BOT-006",
+        "SHO-007",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Travel / Commute",
+        "Campus / Classes",
+        "Casual / Everyday"
+      ],
+      "weather": "10-22C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Easy travel/campus layering with your black Decathlon jacket and Jordan 1s."
     }
   ],
   "selection_rules": {

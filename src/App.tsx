@@ -23,6 +23,7 @@ const STARTER_OWNED: Record<string, Status> = {
   'LAY-015': 'owned', // Thermal body warmer (inner)
   'LAY-016': 'owned', // Red round-neck sweater
   'LAY-017': 'owned', // Dark-beige high-neck sweater
+  'SHO-007': 'owned', // Jordan 1 Retro High (Red & Black)
 }
 
 const FIT_SHORT_LABEL: Record<string, string> = {
@@ -95,6 +96,7 @@ const ITEM_HEX: Record<string, string> = {
   'SHO-004': '#1e1f21',
   'SHO-005': '#b57b4a',
   'SHO-006': '#543728',
+  'SHO-007': '#b8262a',
   'ETH-001': '#f4efe2',
   'ETH-002': '#f3eee0',
   'ETH-003': '#263952',

@@ -2609,6 +2609,59 @@
       "season": "all_season"
     },
     {
+      "id": "SHO-007",
+      "category": "high-top sneaker",
+      "group": "Footwear",
+      "season": "all_season",
+      "name": "Jordan 1 Retro High (Red & Black)",
+      "colour": "red/black",
+      "alternatives": [
+        "Bred AJ1"
+      ],
+      "fit": "High-top sneaker with padded ankle collar; drape straight/relaxed trousers naturally over the collar\u2014avoid skinny cuffs tucked awkwardly.",
+      "fabric": "full-grain leather upper, rubber cupsole",
+      "qty": 1,
+      "visual": "phase1",
+      "style": "Bold red-and-black street/casual anchor; keep pants neutral (black, dark indigo, charcoal, stone) and echo red cleanly or keep the top monochrome.",
+      "occasions": [
+        "casual",
+        "campus",
+        "classes",
+        "DJ",
+        "nightlife",
+        "travel",
+        "winter"
+      ],
+      "brands": [
+        "Jordan Brand / Nike"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "TOP-010",
+        "TOP-011",
+        "TOP-017",
+        "TOP-018",
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "CAS-001",
+        "CAS-003",
+        "CAS-006",
+        "LAY-009",
+        "LAY-011",
+        "LAY-012",
+        "LAY-013",
+        "LAY-014",
+        "LAY-016",
+        "LAY-017"
+      ],
+      "avoid": "formal suits, corporate client pitches, or loud competing prints",
+      "sources": [
+        "phase1"
+      ]
+    },
+    {
       "id": "GYM-001",
       "category": "gym top",
       "name": "Black quick-dry training tee",
