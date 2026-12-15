@@ -22,7 +22,11 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Light-blue shirt and charcoal trouser; add LAY-001 below 22C or for client meetings.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-002",
@@ -45,7 +49,10 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Wear the charcoal suit; skip tie only after the setting is confirmed casual.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day"
+      ]
     },
     {
       "id": "OUT-003",
@@ -67,7 +74,11 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Fine merino layers cleanly over the shirt. Add LAY-001 outdoors if needed.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-004",
@@ -89,11 +100,15 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "White Oxford, stone chino and brown loafers. Tuck for office; untuck after.",
-      "section": "Smart Casual & Campus"
+      "section": "Smart Casual & Campus",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-005",
-      "name": "Delhi coffee date",
+      "name": "coffee date",
       "items": [
         "TOP-010",
         "LAY-002",
@@ -110,7 +125,11 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Ecru tee, olive overshirt, dark denim and clean sneakers.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-006",
@@ -132,11 +151,14 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Navy knit polo and navy trousers work because the fabric textures differ.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-007",
-      "name": "Mumbai linen evening",
+      "name": "Summer linen evening",
       "items": [
         "TOP-006",
         "BOT-008",
@@ -154,7 +176,10 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Ecru linen and navy linen are relaxed but still polished.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-008",
@@ -176,7 +201,12 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Polo, dark jeans, cardigan and sneakers. Remove cardigan in transit if warm.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-009",
@@ -198,7 +228,12 @@
       ],
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Use rain shell and avoid suede. Bring dry socks if walking.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Rainy / Monsoon",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-010",
@@ -222,7 +257,11 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Business-ready without looking like a full suit.",
-      "section": "Smart Casual & Campus"
+      "section": "Smart Casual & Campus",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-011",
@@ -244,7 +283,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Dark base, easy movement, no delicate suede or white fabric.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-012",
@@ -266,11 +309,15 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "One textural statement; everything else stays quiet.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-013",
-      "name": "Mumbai weekend",
+      "name": "Summer weekend",
       "items": [
         "TOP-007",
         "BOT-010",
@@ -287,11 +334,16 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Keep shorts above the knee and shirt relaxed, not oversized.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-014",
-      "name": "Delhi winter weekend",
+      "name": "Winter weekend",
       "items": [
         "TOP-011",
         "LAY-003",
@@ -309,7 +361,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Tee + fine merino + overshirt. Each layer works alone in Mumbai later.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-015",
@@ -331,7 +387,10 @@
       ],
       "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
       "notes": "Ivory cotton base with a deep navy Nehru jacket.",
-      "section": "Indian Ethnic"
+      "section": "Indian Ethnic",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-016",
@@ -353,7 +412,10 @@
       ],
       "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
       "notes": "Skip the jacket for heat; arrive neat and well pressed.",
-      "section": "Indian Ethnic"
+      "section": "Indian Ethnic",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-017",
@@ -375,7 +437,11 @@
       ],
       "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
       "notes": "Muted navy/olive prevents the look becoming costume-like.",
-      "section": "Indian Ethnic"
+      "section": "Indian Ethnic",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-018",
@@ -396,11 +462,15 @@
       ],
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Quick-dry top and short; add GYM-003 only for a cold Delhi commute.",
-      "section": "Gym & Lounge"
+      "section": "Gym & Lounge",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-019",
-      "name": "Delhi campus / class day",
+      "name": "campus / class day",
       "items": [
         "TOP-010",
         "CAS-001",
@@ -418,7 +488,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Heavyweight ecru tee under the heather-grey sweatshirt with dark-indigo jeans and white sneakers.",
-      "section": "Smart Casual & Campus"
+      "section": "Smart Casual & Campus",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-020",
@@ -442,7 +516,12 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Wear the small-check brushed shirt open over the ecru tee with charcoal drawstring trousers and walking sneakers.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-021",
@@ -463,7 +542,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Dedicated cotton lounge tee and short set for home and quick errands; protects your good casual clothes.",
-      "section": "Gym & Lounge"
+      "section": "Gym & Lounge",
+      "time": [
+        "morning_day",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-022",
@@ -488,7 +571,11 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Crisp white poplin, charcoal wool trousers and an unstructured navy blazer\u2014authoritative without full-suit stiffness.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-023",
@@ -511,7 +598,11 @@
       ],
       "reference": "https://bombayshirts.com/collections/business-shirts",
       "notes": "Fine blue-white hairline stripes add subtle depth against navy trousers and black derbies.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-024",
@@ -534,7 +625,11 @@
       ],
       "reference": "https://bombayshirts.com/collections/business-shirts",
       "notes": "Breathable warm-weather finance look: striped shirt tucked cleanly into mid-grey tropical wool trousers.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-025",
@@ -558,7 +653,10 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Light-blue poplin softens the charcoal suit slightly compared to stark white while staying formal.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day"
+      ]
     },
     {
       "id": "OUT-026",
@@ -582,7 +680,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Leave the bottom cardigan button undone over white poplin and grey trousers for cold offices or mild Delhi mornings.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-027",
@@ -606,7 +708,11 @@
       ],
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Keep leather loafers at your desk during heavy Mumbai rain; commute in the rain shell and clean leather sneakers.",
-      "section": "Formal & Work"
+      "section": "Rainy / Monsoon",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-028",
@@ -629,7 +735,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "A fine-gauge navy knit polo tucked or neatly draped with charcoal tailored trousers reads sharper than a pique polo.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-029",
@@ -653,7 +763,11 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "High-low tailoring: thick ecru crew neck under an unstructured navy blazer with stone chinos and loafers.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-030",
@@ -676,7 +790,10 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Fine merino crewneck acts as a sleek base under the navy blazer; crisp stone chinos keep the top dark and grounded.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-031",
@@ -699,7 +816,11 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Roll sleeves twice on the light-blue Oxford with olive chinos and white sneakers for an easy everyday look.",
-      "section": "Smart Casual & Campus"
+      "section": "Smart Casual & Campus",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-032",
@@ -723,7 +844,12 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Off-white textured polo with stone chinos stays light in sun while keeping a clean collar.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-033",
@@ -747,11 +873,15 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Unbuttoned or half-buttoned merino cardigan over a white Oxford and dark-indigo jeans with brown loafers.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-034",
-      "name": "Mumbai daytime linen",
+      "name": "Summer daytime linen",
       "items": [
         "TOP-006",
         "BOT-007",
@@ -769,7 +899,10 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Tonal ecru linen over stone linen-blend trousers; let the fabric drape naturally in humidity.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day"
+      ]
     },
     {
       "id": "OUT-035",
@@ -792,11 +925,16 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Muted blue/olive linen shirt keeps stone summer trousers grounded and easy for long walks.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-036",
-      "name": "Mumbai knit polo & stone linen",
+      "name": "Summer knit polo & stone linen",
       "items": [
         "TOP-008",
         "BOT-007",
@@ -814,7 +952,10 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Deep navy texture against stone linen-cotton trousers\u2014polished enough for upscale Mumbai restaurants.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-037",
@@ -835,11 +976,14 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Rolled sleeves on the ecru linen shirt with 6-inch tailored navy shorts and clean white sneakers.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day"
+      ]
     },
     {
       "id": "OUT-038",
-      "name": "Delhi winter DJ / late night",
+      "name": "Winter DJ / late night",
       "items": [
         "TOP-011",
         "LAY-003",
@@ -858,7 +1002,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "All-dark tonal layering: charcoal tee under merino knit, true-black jeans and Chelsea boots built for long sets.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-039",
@@ -881,11 +1029,15 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Untucked charcoal camp-collar shirt over olive chinos with dark-brown loafers for warm-weather evenings.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-040",
-      "name": "Delhi winter campus layering",
+      "name": "Winter campus layering",
       "items": [
         "TOP-004",
         "CAS-001",
@@ -904,7 +1056,12 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "White Oxford under grey French-terry sweatshirt topped with the olive overshirt\u2014warmth without a bulky puffer.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-041",
@@ -927,11 +1084,14 @@
       ],
       "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
       "notes": "Skip heavy embroidery: muted navy kurta with clean ivory pyjama and dark-brown penny loafers.",
-      "section": "Indian Ethnic"
+      "section": "Indian Ethnic",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-042",
-      "name": "Very cold Delhi gym commute",
+      "name": "Very cold gym commute",
       "items": [
         "GYM-001",
         "CAS-001",
@@ -950,11 +1110,15 @@
       ],
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Sweatshirt and wind/rain shell over your quick-dry tee and joggers for freezing Delhi mornings; peel layers off indoors.",
-      "section": "Gym & Lounge"
+      "section": "Gym & Lounge",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-043",
-      "name": "Delhi winter client formal (3-layer)",
+      "name": "Winter client formal (3-layer)",
       "items": [
         "TOP-001",
         "LAY-003",
@@ -974,11 +1138,15 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "White poplin + fine merino crewneck + unstructured navy blazer + charcoal wool trousers\u2014warm in 6C fog without bulky outerwear.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-044",
-      "name": "Delhi winter suit + cardigan",
+      "name": "Winter suit + cardigan",
       "items": [
         "TOP-002",
         "LAY-004",
@@ -998,7 +1166,10 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Fine merino cardigan buttoned inside the charcoal wool suit adds real core insulation for cold boardrooms and outdoor walks.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day"
+      ]
     },
     {
       "id": "OUT-045",
@@ -1022,11 +1193,16 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "White Oxford + merino crewneck + wind-blocking shell locks body heat in cold Delhi wind without buying a heavy puffer.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-046",
-      "name": "Delhi winter date (cardigan + overshirt)",
+      "name": "Winter date (cardigan + overshirt)",
       "items": [
         "TOP-010",
         "LAY-004",
@@ -1046,7 +1222,10 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "3-layer warmth: heavyweight ecru tee + navy merino cardigan + olive twill overshirt with stone chinos and brown loafers.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-047",
@@ -1070,11 +1249,15 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Charcoal tee + merino knit + olive overshirt with black jeans and Chelsea boots\u2014warm walking out at 2am, breathable inside.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-048",
-      "name": "Delhi winter wedding evening",
+      "name": "Winter wedding evening",
       "items": [
         "ETH-003",
         "ETH-002",
@@ -1093,7 +1276,11 @@
       ],
       "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
       "notes": "Layer a thin fitted thermal tee unseen under the navy kurta + wool-blend Nehru jacket + loafers with dark socks.",
-      "section": "Indian Ethnic"
+      "section": "Indian Ethnic",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-049",
@@ -1117,7 +1304,10 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Navy tropical wool suit with crisp white poplin, silk tie and dark-brown derbies\u2014authoritative modern finance look.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day"
+      ]
     },
     {
       "id": "OUT-050",
@@ -1141,7 +1331,11 @@
       ],
       "reference": "https://bombayshirts.com/collections/business-shirts",
       "notes": "Subtle pale-pink poplin lifts charcoal wool trousers without looking loud.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-051",
@@ -1165,7 +1359,11 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Pale pink, mid-grey and navy hopsack with dark-brown derbies\u2014classic corporate finance palette.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-052",
@@ -1188,7 +1386,11 @@
       ],
       "reference": "https://bombayshirts.com/collections/business-shirts",
       "notes": "Tiny white/navy check reads solid from across a room while adding interest up close.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-053",
@@ -1212,7 +1414,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Skip the tie; tailored navy chinos keep it sharp for cross-functional reviews.",
-      "section": "Formal & Work"
+      "section": "Formal & Work",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-054",
@@ -1235,7 +1441,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Deep navy merino crewneck over white poplin and mid-grey trousers; crisp collar peeks neatly.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-055",
@@ -1259,7 +1469,11 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Clean, reliable everyday uniform\u2014tuck with brown belt for meetings, untuck for campus.",
-      "section": "Smart Casual & Campus"
+      "section": "Smart Casual & Campus",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-056",
@@ -1282,7 +1496,12 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Light blue and warm tobacco-brown create effortless contrast with dark-brown loafers.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-057",
@@ -1305,7 +1524,10 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Earthy olive pique polo and stone chinos keep heat manageable with clean white leather sneakers.",
-      "section": "Smart Casual & Campus"
+      "section": "Smart Casual & Campus",
+      "time": [
+        "morning_day"
+      ]
     },
     {
       "id": "OUT-058",
@@ -1327,7 +1549,12 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Muted olive over navy chinos avoids loud contrast while looking put-together.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-059",
@@ -1350,7 +1577,12 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Heather-grey tee softens the contrast under an olive overshirt compared to pure white.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-060",
@@ -1373,7 +1605,12 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Clean greyscale tonal outfit for creative days and travel.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-061",
@@ -1396,7 +1633,12 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Heavyweight navy tee with warm tobacco chinos and spotless white sneakers.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-062",
@@ -1418,7 +1660,10 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Ecru tee peeking at the collar under a navy French-terry sweatshirt with stone chinos.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day"
+      ]
     },
     {
       "id": "OUT-063",
@@ -1440,7 +1685,12 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Comfortable everyday campus/flight outfit with grey walking sneakers.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-064",
@@ -1463,11 +1713,16 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "White Oxford + navy sweatshirt + dark-olive quilted liner vest keeps your core warm in 6C morning fog.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-065",
-      "name": "Delhi winter smart-casual (blazer + tobacco)",
+      "name": "Winter smart-casual (blazer + tobacco)",
       "items": [
         "TOP-004",
         "LAY-007",
@@ -1487,7 +1742,11 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Oxford + navy merino + unstructured blazer over warm tobacco chinos.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-066",
@@ -1511,7 +1770,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Hidden warmth: quilted olive vest layered between charcoal merino and charcoal-black overshirt.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-067",
@@ -1534,7 +1797,11 @@
       ],
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
       "notes": "Tonal navy merino inside the navy suit over crisp white poplin for cold client days.",
-      "section": "Delhi Winter (Cold)"
+      "section": "Cold & Winter",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-068",
@@ -1556,7 +1823,10 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Tonal coastal blues in breathable 100% linen and linen-cotton.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-069",
@@ -1577,7 +1847,12 @@
       ],
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
       "notes": "Rolled sleeves and clean 6-inch stone shorts for humid afternoon walks.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-070",
@@ -1598,7 +1873,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Olive and stone keep heat reflection balanced without looking sloppy.",
-      "section": "Mumbai, Travel & Monsoon"
+      "section": "Summer & Travel",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-071",
@@ -1621,7 +1900,10 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Rich dark brown knitwear paired with relaxed stone linen trousers and brown loafers.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-072",
@@ -1645,7 +1927,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Quietly sophisticated dinner combination\u2014deep brown and charcoal work seamlessly with brown leather.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-073",
@@ -1669,7 +1955,11 @@
       ],
       "reference": "https://www.marksandspencer.in/l/for-men/",
       "notes": "Clean high-contrast ecru base under the charcoal-black overshirt and Chelsea boots.",
-      "section": "Dates & Nightlife"
+      "section": "Dates & Nightlife",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-074",
@@ -1692,7 +1982,11 @@
       ],
       "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
       "notes": "Olive-sage kurta with ivory pyjama and stone-beige Nehru jacket\u2014airier than dark navy in daylight.",
-      "section": "Indian Ethnic"
+      "section": "Indian Ethnic",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-075",
@@ -1716,7 +2010,10 @@
       ],
       "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
       "notes": "Light stone Nehru jacket breaks up the navy kurta cleanly; brown loafers keep it grounded.",
-      "section": "Indian Ethnic"
+      "section": "Indian Ethnic",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-076",
@@ -1737,7 +2034,11 @@
       ],
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Navy quick-dry training tee with black 6-inch shorts.",
-      "section": "Gym & Lounge"
+      "section": "Gym & Lounge",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-077",
@@ -1758,7 +2059,11 @@
       ],
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Heather-grey quick-dry tee with navy shorts for lighter warm-weather sessions.",
-      "section": "Gym & Lounge"
+      "section": "Gym & Lounge",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-078",
@@ -1779,7 +2084,11 @@
       ],
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Olive tee paired with charcoal shorts so every wash cycle stays fresh.",
-      "section": "Gym & Lounge"
+      "section": "Gym & Lounge",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-079",
@@ -1800,11 +2109,15 @@
       ],
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Tonal black/charcoal active kit.",
-      "section": "Gym & Lounge"
+      "section": "Gym & Lounge",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-080",
-      "name": "Delhi winter gym track set",
+      "name": "Winter gym track set",
       "items": [
         "GYM-005",
         "GYM-010",
@@ -1822,7 +2135,11 @@
       ],
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Navy training tee under the zip track jacket with tapered joggers for cold Delhi gym commutes.",
-      "section": "Gym & Lounge"
+      "section": "Gym & Lounge",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-081",
@@ -1845,9 +2162,13 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
-      "notes": "White poplin + fine merino cardigan buttoned inside the charcoal wool suit; add a thin thermal tee underneath below 5C."
+      "notes": "White poplin + fine merino cardigan buttoned inside the charcoal wool suit; add a thin thermal tee underneath below 5C.",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-082",
@@ -1869,9 +2190,13 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
-      "notes": "4-layer formal insulation: light-blue poplin + navy merino + quilted liner vest tucked cleanly inside the navy wool suit."
+      "notes": "4-layer formal insulation: light-blue poplin + navy merino + quilted liner vest tucked cleanly inside the navy wool suit.",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-083",
@@ -1894,9 +2219,13 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
-      "notes": "White Oxford + charcoal merino + dark-olive quilted vest + unstructured navy blazer + charcoal wool trousers."
+      "notes": "White Oxford + charcoal merino + dark-olive quilted vest + unstructured navy blazer + charcoal wool trousers.",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-084",
@@ -1918,9 +2247,12 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.marksandspencer.in/l/for-men/",
-      "notes": "Ecru tee + grey sweatshirt + quilted liner vest + olive overshirt handles early 4C fog and peels down by afternoon."
+      "notes": "Ecru tee + grey sweatshirt + quilted liner vest + olive overshirt handles early 4C fog and peels down by afternoon.",
+      "time": [
+        "morning_day"
+      ]
     },
     {
       "id": "OUT-085",
@@ -1943,9 +2275,14 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
-      "notes": "Heather-grey tee + navy merino + quilted vest + windproof navy shell traps warmth against biting Delhi winter wind."
+      "notes": "Heather-grey tee + navy merino + quilted vest + windproof navy shell traps warmth against biting Delhi winter wind.",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-086",
@@ -1967,9 +2304,13 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
-      "notes": "White Oxford + brushed flannel check shirt + quilted vest + charcoal overshirt with stone chinos."
+      "notes": "White Oxford + brushed flannel check shirt + quilted vest + charcoal overshirt with stone chinos.",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-087",
@@ -1992,9 +2333,12 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.marksandspencer.in/l/for-men/",
-      "notes": "Heavyweight ecru tee + navy cardigan + quilted vest + dark overshirt with warm tobacco chinos and loafers."
+      "notes": "Heavyweight ecru tee + navy cardigan + quilted vest + dark overshirt with warm tobacco chinos and loafers.",
+      "time": [
+        "evening"
+      ]
     },
     {
       "id": "OUT-088",
@@ -2017,9 +2361,13 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.marksandspencer.in/l/for-men/",
-      "notes": "Built for 2am cold rides home: charcoal tee + charcoal merino + quilted vest + charcoal overshirt + Chelsea boots."
+      "notes": "Built for 2am cold rides home: charcoal tee + charcoal merino + quilted vest + charcoal overshirt + Chelsea boots.",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-089",
@@ -2041,9 +2389,13 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
-      "notes": "Black gym tee + navy sweatshirt + zip track jacket + wind shell + joggers for sub-5C morning walks."
+      "notes": "Black gym tee + navy sweatshirt + zip track jacket + wind shell + joggers for sub-5C morning walks.",
+      "time": [
+        "morning_day",
+        "evening"
+      ]
     },
     {
       "id": "OUT-090",
@@ -2065,9 +2417,13 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
-      "notes": "Wear a fitted thermal base under the navy kurta, quilted vest for outdoor lawns, and navy Nehru jacket + dark socks."
+      "notes": "Wear a fitted thermal base under the navy kurta, quilted vest for outdoor lawns, and navy Nehru jacket + dark socks.",
+      "time": [
+        "evening",
+        "late_night"
+      ]
     },
     {
       "id": "OUT-091",
@@ -2090,9 +2446,895 @@
       "cities": [
         "Delhi"
       ],
-      "section": "Delhi Winter (Cold)",
+      "section": "Cold & Winter",
       "reference": "https://www.marksandspencer.in/l/for-men/",
-      "notes": "Navy tee + navy sweatshirt + quilted vest + packable shell + charcoal drawstring trousers for freezing early-morning travel."
+      "notes": "Navy tee + navy sweatshirt + quilted vest + packable shell + charcoal drawstring trousers for freezing early-morning travel.",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ]
+    },
+    {
+      "id": "OUT-092",
+      "name": "Sub-zero shield (Garcia puffer + black inner + dark-beige high-neck)",
+      "items": [
+        "LAY-015",
+        "LAY-017",
+        "LAY-013",
+        "LAY-011",
+        "BOT-006",
+        "SHO-004"
+      ],
+      "occasion": [
+        "extremely cold",
+        "winter",
+        "casual",
+        "travel"
+      ],
+      "weather": "-5-8C, freezing",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Your exact extreme-cold stack: thermal body warmer + dark-beige high-neck + Decathlon black inner + Garcia off-white -5\u00b0C puffer."
+    },
+    {
+      "id": "OUT-093",
+      "name": "Sub-zero campus (Garcia puffer + red sweater + thermal)",
+      "items": [
+        "LAY-015",
+        "LAY-016",
+        "LAY-013",
+        "LAY-011",
+        "BOT-009",
+        "SHO-003"
+      ],
+      "occasion": [
+        "extremely cold",
+        "classes",
+        "campus",
+        "casual"
+      ],
+      "weather": "-5-8C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Thermal body warmer + red round-neck sweater + black Decathlon inner + Garcia white -5\u00b0C puffer over black jeans."
+    },
+    {
+      "id": "OUT-094",
+      "name": "Freezing street (Garcia puffer + beige inner + black tee)",
+      "items": [
+        "LAY-015",
+        "TOP-011",
+        "LAY-014",
+        "LAY-011",
+        "BOT-006",
+        "CAS-005"
+      ],
+      "occasion": [
+        "extremely cold",
+        "travel",
+        "errands",
+        "casual"
+      ],
+      "weather": "-4-10C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Charcoal tee over thermal + beige Decathlon inner + Garcia white puffer keeps tones crisp and neutral."
+    },
+    {
+      "id": "OUT-095",
+      "name": "Freezing night out (Monte Carlo red + black inner + high-neck)",
+      "items": [
+        "LAY-015",
+        "LAY-017",
+        "LAY-013",
+        "LAY-012",
+        "BOT-009",
+        "SHO-004"
+      ],
+      "occasion": [
+        "extremely cold",
+        "nightlife",
+        "casual",
+        "date night"
+      ],
+      "weather": "-2-10C, cold wave",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Dark-beige high-neck + thermal + black Decathlon inner under your red Monte Carlo jacket and black jeans."
+    },
+    {
+      "id": "OUT-096",
+      "name": "Cold day (Monte Carlo red + ecru tee + beige inner)",
+      "items": [
+        "LAY-015",
+        "TOP-010",
+        "LAY-014",
+        "LAY-012",
+        "BOT-006",
+        "SHO-003"
+      ],
+      "occasion": [
+        "cold",
+        "classes",
+        "campus",
+        "casual"
+      ],
+      "weather": "4-14C, cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Monte Carlo red/white jacket over beige Decathlon inner, ecru tee, dark-indigo jeans and white sneakers."
+    },
+    {
+      "id": "OUT-097",
+      "name": "Crisp winter smart-casual (dark-beige high-neck + navy blazer)",
+      "items": [
+        "LAY-015",
+        "LAY-017",
+        "LAY-001",
+        "BOT-001",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "cold",
+        "corporate",
+        "date",
+        "dinner"
+      ],
+      "weather": "5-15C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Thermal body warmer under dark-beige high-neck sweater + unstructured navy blazer + charcoal trousers."
+    },
+    {
+      "id": "OUT-098",
+      "name": "Winter charcoal suit (dark-beige high-neck + suit)",
+      "items": [
+        "LAY-015",
+        "LAY-017",
+        "LAY-006",
+        "SHO-006",
+        "ACC-002"
+      ],
+      "occasion": [
+        "cold",
+        "corporate",
+        "dinner",
+        "presentation"
+      ],
+      "weather": "5-15C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Modern minimalist tailoring: thermal + dark-beige high-neck replacing shirt and tie inside your charcoal suit."
+    },
+    {
+      "id": "OUT-099",
+      "name": "Winter navy suit (dark-beige high-neck + navy suit)",
+      "items": [
+        "LAY-015",
+        "LAY-017",
+        "LAY-008",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "cold",
+        "date",
+        "dinner",
+        "formal event"
+      ],
+      "weather": "5-15C, dry",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Warm camel/dark-beige turtleneck against navy tropical wool and dark-brown loafers."
+    },
+    {
+      "id": "OUT-100",
+      "name": "Winter office (red round-neck + white poplin + navy trouser)",
+      "items": [
+        "LAY-015",
+        "TOP-001",
+        "LAY-016",
+        "BOT-002",
+        "SHO-006",
+        "ACC-002"
+      ],
+      "occasion": [
+        "cold",
+        "corporate",
+        "office"
+      ],
+      "weather": "6-16C, dry",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Cold & Winter",
+      "notes": "White poplin collar peeking over your red round-neck sweater with navy tailored trousers and brown derbies."
+    },
+    {
+      "id": "OUT-101",
+      "name": "Winter casual (red round-neck + white Oxford + stone chino)",
+      "items": [
+        "LAY-015",
+        "TOP-004",
+        "LAY-016",
+        "BOT-004",
+        "SHO-003"
+      ],
+      "occasion": [
+        "cold",
+        "campus",
+        "classes",
+        "date"
+      ],
+      "weather": "6-16C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Classic preppy contrast: red round-neck sweater over white Oxford and stone chinos."
+    },
+    {
+      "id": "OUT-102",
+      "name": "Winter walk (Garcia puffer + navy sweatshirt + thermal)",
+      "items": [
+        "LAY-015",
+        "TOP-010",
+        "CAS-006",
+        "LAY-011",
+        "CAS-003",
+        "CAS-005"
+      ],
+      "occasion": [
+        "extremely cold",
+        "errands",
+        "travel",
+        "winter"
+      ],
+      "weather": "-4-9C, freezing",
+      "time": [
+        "morning_day",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Heavyweight sweatshirt + thermal under the Garcia -5\u00b0C white puffer with charcoal drawstring trousers."
+    },
+    {
+      "id": "OUT-103",
+      "name": "Winter gym commute (Decathlon black inner + puffer + joggers)",
+      "items": [
+        "LAY-015",
+        "GYM-001",
+        "LAY-013",
+        "LAY-011",
+        "GYM-003",
+        "GYM-004"
+      ],
+      "occasion": [
+        "extremely cold",
+        "gym",
+        "running"
+      ],
+      "weather": "-3-10C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Peel the Garcia puffer and Decathlon inner jacket at the gym locker."
+    },
+    {
+      "id": "OUT-104",
+      "name": "Mild cold coffee run (Decathlon beige inner + navy tee + jeans)",
+      "items": [
+        "TOP-018",
+        "LAY-014",
+        "BOT-006",
+        "SHO-003"
+      ],
+      "occasion": [
+        "cold",
+        "cool",
+        "casual",
+        "classes"
+      ],
+      "weather": "8-18C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Wear your beige Decathlon inner jacket as a clean lightweight outer layer on mild winter days."
+    },
+    {
+      "id": "OUT-105",
+      "name": "Mild cold night (Decathlon black inner + grey tee + black jeans)",
+      "items": [
+        "TOP-017",
+        "LAY-013",
+        "BOT-009",
+        "SHO-004"
+      ],
+      "occasion": [
+        "cold",
+        "cool",
+        "DJ",
+        "nightlife"
+      ],
+      "weather": "8-18C, dry",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Sleek monochrome dark layering with your black Decathlon jacket and Chelsea boots."
+    },
+    {
+      "id": "OUT-106",
+      "name": "Evening winter date (red sweater + dark jeans + black inner)",
+      "items": [
+        "LAY-015",
+        "LAY-016",
+        "LAY-013",
+        "BOT-006",
+        "SHO-002"
+      ],
+      "occasion": [
+        "cold",
+        "date",
+        "dinner"
+      ],
+      "weather": "4-14C, dry",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Red round-neck sweater over thermal with black Decathlon jacket outdoors and loafers indoors."
+    },
+    {
+      "id": "OUT-107",
+      "name": "Winter weekend (dark-beige high-neck + olive overshirt + stone chino)",
+      "items": [
+        "LAY-015",
+        "LAY-017",
+        "LAY-002",
+        "BOT-004",
+        "SHO-003"
+      ],
+      "occasion": [
+        "cold",
+        "casual",
+        "weekend",
+        "date"
+      ],
+      "weather": "6-16C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Earth-tone winter combo: dark-beige high-neck + olive twill overshirt + stone chinos."
+    },
+    {
+      "id": "OUT-108",
+      "name": "Monte Carlo red + grey Oxford + navy chino",
+      "items": [
+        "TOP-004",
+        "LAY-012",
+        "BOT-012",
+        "SHO-003"
+      ],
+      "occasion": [
+        "cold",
+        "cool",
+        "campus",
+        "classes"
+      ],
+      "weather": "8-18C, dry",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Crisp white Oxford collar under your red Monte Carlo jacket with tailored navy chinos."
+    },
+    {
+      "id": "OUT-109",
+      "name": "Rainy campus commute (grey tee + rain shell + navy chino)",
+      "items": [
+        "TOP-017",
+        "LAY-005",
+        "BOT-012",
+        "CAS-005"
+      ],
+      "occasion": [
+        "rain",
+        "monsoon",
+        "classes",
+        "campus"
+      ],
+      "weather": "rain, 22-32C",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Dark navy chinos and shell hide splashes; pack dry socks."
+    },
+    {
+      "id": "OUT-110",
+      "name": "Rainy client day (white micro-check + rain shell + charcoal trouser)",
+      "items": [
+        "TOP-014",
+        "BOT-001",
+        "LAY-005",
+        "SHO-001",
+        "ACC-001"
+      ],
+      "occasion": [
+        "rain",
+        "monsoon",
+        "corporate"
+      ],
+      "weather": "rain, 22-30C",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Rubber-soled black derbies handle wet office entryways better than suede."
+    },
+    {
+      "id": "OUT-111",
+      "name": "Rainy evening dinner (navy knit polo + charcoal trouser + shell)",
+      "items": [
+        "TOP-008",
+        "BOT-001",
+        "LAY-005",
+        "SHO-002"
+      ],
+      "occasion": [
+        "rain",
+        "monsoon",
+        "dinner",
+        "date"
+      ],
+      "weather": "rain, 22-30C",
+      "time": [
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Peel off the rain shell at the restaurant; dark charcoal wool dries quickly."
+    },
+    {
+      "id": "OUT-112",
+      "name": "Rainy DJ / late-night transit (black tee + shell + black jeans + boots)",
+      "items": [
+        "TOP-011",
+        "LAY-005",
+        "BOT-009",
+        "SHO-004"
+      ],
+      "occasion": [
+        "rain",
+        "monsoon",
+        "DJ",
+        "nightlife"
+      ],
+      "weather": "rain, 20-29C",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Black Chelsea boots with rubber lug soles and rain shell keep water out."
+    },
+    {
+      "id": "OUT-113",
+      "name": "Rainy airport / travel day (navy tee + rain shell + drawstring trouser)",
+      "items": [
+        "TOP-018",
+        "LAY-005",
+        "CAS-003",
+        "CAS-005"
+      ],
+      "occasion": [
+        "rain",
+        "monsoon",
+        "travel",
+        "flight"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Quick-drying stretch woven drawstring trousers plus packable shell."
+    },
+    {
+      "id": "OUT-114",
+      "name": "Rainy gym walk (olive gym tee + rain shell + joggers)",
+      "items": [
+        "GYM-007",
+        "LAY-005",
+        "GYM-003",
+        "GYM-004"
+      ],
+      "occasion": [
+        "rain",
+        "monsoon",
+        "gym",
+        "running"
+      ],
+      "weather": "rain, 20-32C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Keep training shoes and quick-dry gear protected under the shell."
+    },
+    {
+      "id": "OUT-115",
+      "name": "Pale pink poplin + navy trouser + brown loafer",
+      "items": [
+        "TOP-013",
+        "BOT-002",
+        "SHO-002",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "corporate",
+        "date",
+        "presentation"
+      ],
+      "weather": "18-32C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Formal & Work",
+      "notes": "Soft pale pink and deep navy is one of menswear's cleanest office pairings."
+    },
+    {
+      "id": "OUT-116",
+      "name": "Pale pink poplin + navy suit + brown derby",
+      "items": [
+        "TOP-013",
+        "LAY-008",
+        "SHO-006",
+        "ACC-002",
+        "ACC-004"
+      ],
+      "occasion": [
+        "corporate",
+        "formal event",
+        "wedding guest"
+      ],
+      "weather": "15-28C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Formal & Work",
+      "notes": "Refined daytime wedding or client lunch look under a navy wool suit."
+    },
+    {
+      "id": "OUT-117",
+      "name": "Pale pink poplin + charcoal suit + black derby",
+      "items": [
+        "TOP-013",
+        "LAY-006",
+        "SHO-001",
+        "ACC-001"
+      ],
+      "occasion": [
+        "corporate",
+        "presentation",
+        "dinner"
+      ],
+      "weather": "15-28C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Formal & Work",
+      "notes": "Skip the tie for an approachable senior-finance feel."
+    },
+    {
+      "id": "OUT-118",
+      "name": "Pale pink poplin + navy merino + mid-grey trouser",
+      "items": [
+        "TOP-013",
+        "LAY-007",
+        "BOT-003",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "cool",
+        "corporate",
+        "office"
+      ],
+      "weather": "12-22C, dry",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Formal & Work",
+      "notes": "Pale pink collar framing a fine navy merino crewneck."
+    },
+    {
+      "id": "OUT-119",
+      "name": "Pale pink poplin + stone chino + loafer",
+      "items": [
+        "TOP-013",
+        "BOT-004",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "smart casual",
+        "date",
+        "summer"
+      ],
+      "weather": "22-34C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Light, breathable warm-weather date or Friday office look."
+    },
+    {
+      "id": "OUT-120",
+      "name": "Espresso knit polo + navy trouser + brown loafer",
+      "items": [
+        "TOP-019",
+        "BOT-002",
+        "SHO-002",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "date",
+        "dinner",
+        "smart casual"
+      ],
+      "weather": "20-32C, dry",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Deep brown + navy looks rich and effortless at night."
+    },
+    {
+      "id": "OUT-121",
+      "name": "Espresso knit polo + navy blazer + stone chino",
+      "items": [
+        "TOP-019",
+        "LAY-001",
+        "BOT-004",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "cool",
+        "date",
+        "dinner",
+        "corporate"
+      ],
+      "weather": "15-26C, dry",
+      "time": [
+        "evening"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Softens a tailored blazer for evening drinks or dinner dates."
+    },
+    {
+      "id": "OUT-122",
+      "name": "Espresso knit polo + tobacco chino + white sneaker",
+      "items": [
+        "TOP-019",
+        "BOT-013",
+        "SHO-003",
+        "ACC-003"
+      ],
+      "occasion": [
+        "casual",
+        "date",
+        "summer"
+      ],
+      "weather": "22-34C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Tonal warm-earth outfit anchored by crisp white leather sneakers."
+    },
+    {
+      "id": "OUT-123",
+      "name": "Espresso knit polo + olive chino + loafer",
+      "items": [
+        "TOP-019",
+        "BOT-005",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "date",
+        "smart casual",
+        "travel"
+      ],
+      "weather": "20-32C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Brown and olive form a natural muted palette with zero harsh contrast."
+    },
+    {
+      "id": "OUT-124",
+      "name": "Espresso knit polo + black jeans + Chelsea boot",
+      "items": [
+        "TOP-019",
+        "BOT-009",
+        "SHO-004",
+        "ACC-003"
+      ],
+      "occasion": [
+        "nightlife",
+        "DJ",
+        "date night"
+      ],
+      "weather": "14-26C, dry",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Subtle dark-on-dark evening styling without relying on a black tee."
+    },
+    {
+      "id": "OUT-125",
+      "name": "Olive linen + navy linen trouser + brown loafer",
+      "items": [
+        "TOP-007",
+        "BOT-008",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "summer",
+        "dinner",
+        "travel"
+      ],
+      "weather": "24-35C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Rich olive linen over relaxed navy linen-cotton trousers."
+    },
+    {
+      "id": "OUT-126",
+      "name": "Olive polo + tobacco chino + loafer",
+      "items": [
+        "TOP-016",
+        "BOT-013",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "smart casual",
+        "casual Friday",
+        "travel"
+      ],
+      "weather": "22-34C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Earthy olive and warm tobacco chinos dressed up with loafers."
+    },
+    {
+      "id": "OUT-127",
+      "name": "Olive polo + dark-indigo jeans + white sneaker",
+      "items": [
+        "TOP-016",
+        "BOT-006",
+        "SHO-003"
+      ],
+      "occasion": [
+        "casual",
+        "classes",
+        "weekend"
+      ],
+      "weather": "20-34C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Clean weekend polo and dark denim staple."
+    },
+    {
+      "id": "OUT-128",
+      "name": "Red sweater + dark-indigo jeans + white sneaker (cool day)",
+      "items": [
+        "LAY-016",
+        "TOP-010",
+        "BOT-006",
+        "SHO-003"
+      ],
+      "occasion": [
+        "cool",
+        "casual",
+        "classes",
+        "date"
+      ],
+      "weather": "12-22C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Ecru tee collar peeking under your red round-neck sweater with dark jeans."
+    },
+    {
+      "id": "OUT-129",
+      "name": "Monte Carlo red + charcoal drawstring + walking sneaker",
+      "items": [
+        "TOP-010",
+        "LAY-012",
+        "CAS-003",
+        "CAS-005"
+      ],
+      "occasion": [
+        "cold",
+        "cool",
+        "errands",
+        "travel"
+      ],
+      "weather": "10-20C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Easy travel/errand outfit built around your red Monte Carlo jacket."
     }
   ],
   "selection_rules": {
@@ -2103,8 +3345,9 @@
   "sections": [
     "Formal & Work",
     "Smart Casual & Campus",
-    "Delhi Winter (Cold)",
-    "Mumbai, Travel & Monsoon",
+    "Cold & Winter",
+    "Summer & Travel",
+    "Rainy / Monsoon",
     "Dates & Nightlife",
     "Indian Ethnic",
     "Gym & Lounge"

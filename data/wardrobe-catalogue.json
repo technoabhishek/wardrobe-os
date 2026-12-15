@@ -89,7 +89,8 @@
         "phase1",
         "bombay_shirts"
       ],
-      "group": "Formal & Business Tops"
+      "group": "Formal & Business Tops",
+      "season": "all_season"
     },
     {
       "id": "TOP-002",
@@ -129,7 +130,8 @@
         "phase1",
         "bombay_shirts"
       ],
-      "group": "Formal & Business Tops"
+      "group": "Formal & Business Tops",
+      "season": "all_season"
     },
     {
       "id": "TOP-003",
@@ -166,7 +168,8 @@
         "phase1",
         "bombay_shirts"
       ],
-      "group": "Formal & Business Tops"
+      "group": "Formal & Business Tops",
+      "season": "all_season"
     },
     {
       "id": "TOP-013",
@@ -207,7 +210,8 @@
         "phase1",
         "bombay_shirts"
       ],
-      "group": "Formal & Business Tops"
+      "group": "Formal & Business Tops",
+      "season": "all_season"
     },
     {
       "id": "TOP-014",
@@ -247,7 +251,8 @@
         "phase1",
         "bombay_shirts"
       ],
-      "group": "Formal & Business Tops"
+      "group": "Formal & Business Tops",
+      "season": "all_season"
     },
     {
       "id": "CAS-001",
@@ -288,7 +293,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "winter"
     },
     {
       "id": "CAS-002",
@@ -328,7 +334,8 @@
         "phase1",
         "uniqlo"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "winter"
     },
     {
       "id": "CAS-003",
@@ -370,7 +377,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "CAS-004",
@@ -403,7 +411,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "CAS-006",
@@ -445,7 +454,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "winter"
     },
     {
       "id": "TOP-004",
@@ -484,7 +494,8 @@
         "phase1",
         "uniqlo"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "TOP-005",
@@ -523,7 +534,8 @@
         "phase1",
         "uniqlo"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "TOP-006",
@@ -564,7 +576,8 @@
         "uniqlo",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "summer_normal"
     },
     {
       "id": "TOP-007",
@@ -602,7 +615,8 @@
         "phase1",
         "uniqlo"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "summer_normal"
     },
     {
       "id": "TOP-008",
@@ -642,7 +656,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "summer_normal"
     },
     {
       "id": "TOP-009",
@@ -680,7 +695,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "TOP-010",
@@ -719,7 +735,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "TOP-011",
@@ -758,7 +775,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "TOP-012",
@@ -796,7 +814,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "TOP-015",
@@ -837,7 +856,8 @@
         "phase1",
         "uniqlo"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "summer_normal"
     },
     {
       "id": "TOP-016",
@@ -877,7 +897,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "TOP-017",
@@ -919,7 +940,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "TOP-018",
@@ -961,7 +983,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "all_season"
     },
     {
       "id": "TOP-019",
@@ -1002,7 +1025,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Smart Casual & Everyday"
+      "group": "Smart Casual & Everyday",
+      "season": "summer_normal"
     },
     {
       "id": "BOT-001",
@@ -1042,7 +1066,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "all_season"
     },
     {
       "id": "BOT-002",
@@ -1082,7 +1107,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "all_season"
     },
     {
       "id": "BOT-003",
@@ -1122,7 +1148,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "all_season"
     },
     {
       "id": "BOT-004",
@@ -1163,7 +1190,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "all_season"
     },
     {
       "id": "BOT-005",
@@ -1204,7 +1232,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "all_season"
     },
     {
       "id": "BOT-006",
@@ -1245,7 +1274,8 @@
         "phase1",
         "levis"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "all_season"
     },
     {
       "id": "BOT-007",
@@ -1285,7 +1315,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "summer_normal"
     },
     {
       "id": "BOT-008",
@@ -1323,7 +1354,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "summer_normal"
     },
     {
       "id": "BOT-009",
@@ -1361,7 +1393,8 @@
         "phase1",
         "levis"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "all_season"
     },
     {
       "id": "BOT-010",
@@ -1397,7 +1430,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "summer_normal"
     },
     {
       "id": "BOT-011",
@@ -1437,7 +1471,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "summer_normal"
     },
     {
       "id": "BOT-012",
@@ -1483,7 +1518,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "all_season"
     },
     {
       "id": "BOT-013",
@@ -1526,7 +1562,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Bottoms & Shorts"
+      "group": "Bottoms & Shorts",
+      "season": "all_season"
     },
     {
       "id": "LAY-001",
@@ -1570,7 +1607,8 @@
         "phase1",
         "blazer_visual"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "winter"
     },
     {
       "id": "LAY-002",
@@ -1612,7 +1650,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "winter"
     },
     {
       "id": "LAY-003",
@@ -1652,7 +1691,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "winter"
     },
     {
       "id": "LAY-004",
@@ -1694,7 +1734,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "winter"
     },
     {
       "id": "LAY-005",
@@ -1736,7 +1777,8 @@
         "phase1",
         "decathlon"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "rainy"
     },
     {
       "id": "LAY-006",
@@ -1775,7 +1817,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "winter"
     },
     {
       "id": "LAY-007",
@@ -1818,7 +1861,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "winter"
     },
     {
       "id": "LAY-008",
@@ -1860,7 +1904,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "winter"
     },
     {
       "id": "LAY-009",
@@ -1905,7 +1950,8 @@
         "phase1",
         "marks_spencer"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "winter"
     },
     {
       "id": "LAY-010",
@@ -1945,7 +1991,332 @@
       "sources": [
         "phase1"
       ],
-      "group": "Layers & Outerwear"
+      "group": "Layers & Outerwear",
+      "season": "winter"
+    },
+    {
+      "id": "LAY-011",
+      "category": "puffer jacket",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "name": "Garcia white -5\u00b0C puffer jacket",
+      "colour": "off-white",
+      "alternatives": [
+        "white"
+      ],
+      "fit": "Bulky winter outer shell; fits easily over sweaters, sweatshirts and inner fleece jackets.",
+      "fabric": "insulated padded puffer shell rated to -5\u00b0C",
+      "qty": 1,
+      "visual": "phase1",
+      "style": "Your heavy off-white cold-wave shield over thermal + sweater/Decathlon inner + dark jeans or trousers.",
+      "occasions": [
+        "extremely cold",
+        "winter",
+        "travel",
+        "casual"
+      ],
+      "brands": [
+        "Garcia"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "TOP-010",
+        "TOP-011",
+        "TOP-017",
+        "TOP-018",
+        "LAY-013",
+        "LAY-014",
+        "LAY-015",
+        "LAY-016",
+        "LAY-017",
+        "BOT-006",
+        "BOT-009",
+        "CAS-003",
+        "SHO-003",
+        "SHO-004",
+        "CAS-005"
+      ],
+      "avoid": "pairing with pure stark-white trousers",
+      "sources": [
+        "phase1"
+      ]
+    },
+    {
+      "id": "LAY-012",
+      "category": "winter jacket",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "name": "Monte Carlo red jacket (white accents)",
+      "colour": "red/white",
+      "alternatives": [],
+      "fit": "Regular outerwear cut; layers cleanly over a thermal, tee, or round-neck sweater.",
+      "fabric": "lightweight insulated winter jacket shell",
+      "qty": 1,
+      "visual": "phase1",
+      "style": "Statement lighter-red outer layer\u2014keep bottoms and inner layers neutral (white, black, charcoal, navy, dark indigo).",
+      "occasions": [
+        "cold",
+        "extremely cold",
+        "casual",
+        "classes",
+        "travel"
+      ],
+      "brands": [
+        "Monte Carlo"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "TOP-004",
+        "TOP-010",
+        "TOP-011",
+        "TOP-017",
+        "LAY-013",
+        "LAY-015",
+        "LAY-017",
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "SHO-003",
+        "CAS-005"
+      ],
+      "avoid": "pairing with bright patterned trousers or another red top",
+      "sources": [
+        "phase1"
+      ]
+    },
+    {
+      "id": "LAY-013",
+      "category": "inner jacket",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "name": "Decathlon inner jacket (black)",
+      "colour": "black",
+      "alternatives": [],
+      "fit": "Close-to-body athletic mid-layer; sits smoothly under the Garcia puffer or Monte Carlo jacket.",
+      "fabric": "breathable insulating fleece/padded inner",
+      "qty": 1,
+      "visual": "decathlon",
+      "style": "Wear alone on cool 12\u201318\u00b0C days over a tee, or zip under the Garcia white puffer below 5\u00b0C.",
+      "occasions": [
+        "cold",
+        "extremely cold",
+        "cool",
+        "gym",
+        "travel"
+      ],
+      "brands": [
+        "Decathlon"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "TOP-010",
+        "TOP-011",
+        "TOP-017",
+        "LAY-011",
+        "LAY-012",
+        "LAY-015",
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "GYM-003",
+        "SHO-003",
+        "CAS-005"
+      ],
+      "avoid": "formal suit boardrooms",
+      "sources": [
+        "decathlon"
+      ]
+    },
+    {
+      "id": "LAY-014",
+      "category": "inner jacket",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "name": "Decathlon inner jacket (beige)",
+      "colour": "beige",
+      "alternatives": [
+        "sand"
+      ],
+      "fit": "Close-to-body mid-layer; fits neatly under outer jackets or over dark tees/thermals.",
+      "fabric": "breathable insulating fleece/padded inner",
+      "qty": 1,
+      "visual": "decathlon",
+      "style": "Soft neutral layer over black/navy tees or under the Garcia white puffer and Monte Carlo red jacket.",
+      "occasions": [
+        "cold",
+        "cool",
+        "casual",
+        "classes",
+        "travel"
+      ],
+      "brands": [
+        "Decathlon"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "TOP-011",
+        "TOP-018",
+        "LAY-011",
+        "LAY-012",
+        "LAY-015",
+        "BOT-002",
+        "BOT-006",
+        "BOT-009",
+        "BOT-012",
+        "SHO-003",
+        "CAS-005"
+      ],
+      "avoid": "matching exact same-shade beige trousers",
+      "sources": [
+        "decathlon"
+      ]
+    },
+    {
+      "id": "LAY-015",
+      "category": "thermal",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "name": "Thermal body warmer (inner)",
+      "colour": "charcoal",
+      "alternatives": [
+        "black"
+      ],
+      "fit": "Snug next-to-skin base layer; invisible under shirts, sweaters, kurtas and jackets.",
+      "fabric": "heat-retaining thermal knit",
+      "qty": 1,
+      "visual": "decathlon",
+      "style": "Foundation warmth in sub-10\u00b0C weather under shirts, red/beige sweaters, blazers or kurtas.",
+      "occasions": [
+        "extremely cold",
+        "cold",
+        "formal winter",
+        "ethnic winter"
+      ],
+      "brands": [
+        "Uniqlo Heattech",
+        "Jockey Thermal",
+        "Decathlon"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "TOP-001",
+        "TOP-002",
+        "TOP-004",
+        "LAY-011",
+        "LAY-012",
+        "LAY-013",
+        "LAY-014",
+        "LAY-016",
+        "LAY-017",
+        "ETH-001",
+        "ETH-003"
+      ],
+      "avoid": "wearing alone as an outer tee",
+      "sources": [
+        "phase1"
+      ]
+    },
+    {
+      "id": "LAY-016",
+      "category": "knitwear",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "name": "Red round-neck sweater",
+      "colour": "red",
+      "alternatives": [],
+      "fit": "Regular knit fit; layers over white/light-blue shirts or thermal body warmer.",
+      "fabric": "warm knit wool/cotton blend",
+      "qty": 1,
+      "visual": "marks_spencer",
+      "style": "Rich accent mid-layer\u2014anchor with neutral charcoal/navy trousers, stone chinos, or dark-indigo jeans and white puffer.",
+      "occasions": [
+        "cold",
+        "extremely cold",
+        "date",
+        "casual",
+        "winter"
+      ],
+      "brands": [
+        "Monte Carlo",
+        "M&S",
+        "Uniqlo"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "TOP-001",
+        "TOP-004",
+        "TOP-010",
+        "LAY-011",
+        "LAY-015",
+        "BOT-001",
+        "BOT-002",
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "SHO-002",
+        "SHO-003"
+      ],
+      "avoid": "pairing simultaneously with the red Monte Carlo jacket",
+      "sources": [
+        "phase1"
+      ]
+    },
+    {
+      "id": "LAY-017",
+      "category": "knitwear",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "name": "Dark-beige high-neck sweater",
+      "colour": "dark beige",
+      "alternatives": [
+        "camel",
+        "taupe"
+      ],
+      "fit": "Clean turtleneck/high-neck; skims torso neatly enough to wear under blazers, suits, or jackets.",
+      "fabric": "warm fine/medium-gauge knit",
+      "qty": 1,
+      "visual": "marks_spencer",
+      "style": "Ultra-versatile winter staple: looks sharp under the navy blazer, charcoal suit, Monte Carlo jacket, or Garcia white puffer.",
+      "occasions": [
+        "cold",
+        "extremely cold",
+        "date",
+        "corporate",
+        "winter"
+      ],
+      "brands": [
+        "M&S",
+        "Uniqlo",
+        "Monte Carlo"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "LAY-001",
+        "LAY-006",
+        "LAY-008",
+        "LAY-011",
+        "LAY-012",
+        "LAY-015",
+        "BOT-001",
+        "BOT-002",
+        "BOT-006",
+        "BOT-009",
+        "BOT-012",
+        "SHO-002",
+        "SHO-004",
+        "SHO-006"
+      ],
+      "avoid": "high-neck collars peeking over collared shirts",
+      "sources": [
+        "phase1"
+      ]
     },
     {
       "id": "CAS-005",
@@ -1986,7 +2357,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Footwear"
+      "group": "Footwear",
+      "season": "all_season"
     },
     {
       "id": "SHO-001",
@@ -2026,7 +2398,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Footwear"
+      "group": "Footwear",
+      "season": "all_season"
     },
     {
       "id": "SHO-002",
@@ -2069,7 +2442,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Footwear"
+      "group": "Footwear",
+      "season": "all_season"
     },
     {
       "id": "SHO-003",
@@ -2110,7 +2484,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Footwear"
+      "group": "Footwear",
+      "season": "all_season"
     },
     {
       "id": "SHO-004",
@@ -2147,7 +2522,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Footwear"
+      "group": "Footwear",
+      "season": "winter"
     },
     {
       "id": "SHO-005",
@@ -2185,7 +2561,8 @@
         "phase1",
         "ethnic_visual"
       ],
-      "group": "Footwear"
+      "group": "Footwear",
+      "season": "all_season"
     },
     {
       "id": "SHO-006",
@@ -2228,7 +2605,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Footwear"
+      "group": "Footwear",
+      "season": "all_season"
     },
     {
       "id": "GYM-001",
@@ -2263,7 +2641,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "all_season"
     },
     {
       "id": "GYM-002",
@@ -2295,7 +2674,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "all_season"
     },
     {
       "id": "GYM-003",
@@ -2329,7 +2709,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "winter"
     },
     {
       "id": "GYM-004",
@@ -2366,7 +2747,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "all_season"
     },
     {
       "id": "GYM-005",
@@ -2402,7 +2784,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "all_season"
     },
     {
       "id": "GYM-006",
@@ -2438,7 +2821,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "all_season"
     },
     {
       "id": "GYM-007",
@@ -2473,7 +2857,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "all_season"
     },
     {
       "id": "GYM-008",
@@ -2507,7 +2892,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "all_season"
     },
     {
       "id": "GYM-009",
@@ -2542,7 +2928,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "all_season"
     },
     {
       "id": "GYM-010",
@@ -2582,7 +2969,8 @@
       "sources": [
         "decathlon"
       ],
-      "group": "Gym & Activewear"
+      "group": "Gym & Activewear",
+      "season": "winter"
     },
     {
       "id": "ETH-001",
@@ -2620,7 +3008,8 @@
         "phase1",
         "ethnic_visual"
       ],
-      "group": "Indian Ethnic"
+      "group": "Indian Ethnic",
+      "season": "all_season"
     },
     {
       "id": "ETH-002",
@@ -2657,7 +3046,8 @@
         "phase1",
         "ethnic_visual"
       ],
-      "group": "Indian Ethnic"
+      "group": "Indian Ethnic",
+      "season": "all_season"
     },
     {
       "id": "ETH-003",
@@ -2692,7 +3082,8 @@
         "phase1",
         "ethnic_visual"
       ],
-      "group": "Indian Ethnic"
+      "group": "Indian Ethnic",
+      "season": "all_season"
     },
     {
       "id": "ETH-004",
@@ -2731,7 +3122,8 @@
         "phase1",
         "ethnic_visual"
       ],
-      "group": "Indian Ethnic"
+      "group": "Indian Ethnic",
+      "season": "all_season"
     },
     {
       "id": "ETH-005",
@@ -2770,7 +3162,8 @@
         "phase1",
         "ethnic_visual"
       ],
-      "group": "Indian Ethnic"
+      "group": "Indian Ethnic",
+      "season": "all_season"
     },
     {
       "id": "ETH-006",
@@ -2809,7 +3202,8 @@
         "phase1",
         "ethnic_visual"
       ],
-      "group": "Indian Ethnic"
+      "group": "Indian Ethnic",
+      "season": "all_season"
     },
     {
       "id": "ACC-001",
@@ -2843,7 +3237,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Accessories"
+      "group": "Accessories",
+      "season": "all_season"
     },
     {
       "id": "ACC-002",
@@ -2881,7 +3276,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Accessories"
+      "group": "Accessories",
+      "season": "all_season"
     },
     {
       "id": "ACC-003",
@@ -2919,7 +3315,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Accessories"
+      "group": "Accessories",
+      "season": "all_season"
     },
     {
       "id": "ACC-004",
@@ -2955,7 +3352,8 @@
       "sources": [
         "phase1"
       ],
-      "group": "Accessories"
+      "group": "Accessories",
+      "season": "all_season"
     }
   ],
   "implementation_notes": {

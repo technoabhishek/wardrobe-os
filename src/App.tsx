@@ -6,11 +6,24 @@ type Item = (typeof catalogueData.items)[number]
 type Status = 'owned' | 'missing' | 'partial' | 'not_interested'
 type Screen = 'home' | 'wardrobe' | 'outfits' | 'buy'
 type Readiness = 'all' | 'ready' | 'almost'
+type TimeKey = 'any' | 'morning_day' | 'evening' | 'late_night'
+type SeasonFilter = 'all' | 'winter' | 'all_season' | 'summer_normal' | 'rainy'
 
 const itemMap = new Map<string, Item>(catalogueData.items.map(item => [item.id, item]))
 const fitProfiles = catalogueData.fit_profiles as Record<string, string>
 const groupOrder = catalogueData.groups as string[]
 const outfitSections = outfitData.sections as string[]
+
+// Pre-seeded winter items explicitly confirmed as owned by the user
+const STARTER_OWNED: Record<string, Status> = {
+  'LAY-011': 'owned', // Garcia white -5°C puffer jacket
+  'LAY-012': 'owned', // Monte Carlo red jacket (white accents)
+  'LAY-013': 'owned', // Decathlon inner jacket (black)
+  'LAY-014': 'owned', // Decathlon inner jacket (beige)
+  'LAY-015': 'owned', // Thermal body warmer (inner)
+  'LAY-016': 'owned', // Red round-neck sweater
+  'LAY-017': 'owned', // Dark-beige high-neck sweater
+}
 
 const statusLabel: Record<Status, string> = {
   owned: 'Owned',
@@ -26,12 +39,21 @@ const shortStatus: Record<Status, string> = {
   not_interested: 'Skipped',
 }
 
-function stored<T>(key: string, fallback: T): T {
+const seasonLabel: Record<string, string> = {
+  winter: 'Winter priority',
+  all_season: 'Core basic',
+  summer_normal: 'Summer & normal',
+  rainy: 'Rainy (low need)',
+}
+
+function loadInitialStatuses(): Record<string, Status> {
   try {
-    const raw = localStorage.getItem(key)
-    return raw ? (JSON.parse(raw) as T) : fallback
+    const raw = localStorage.getItem('wardrobe-statuses')
+    if (!raw) return { ...STARTER_OWNED }
+    const saved = JSON.parse(raw) as Record<string, Status>
+    return { ...STARTER_OWNED, ...saved }
   } catch {
-    return fallback
+    return { ...STARTER_OWNED }
   }
 }
 
@@ -51,15 +73,16 @@ function weatherMatches(weather: string, filter: string) {
   if (filter === 'any') return true
   const value = weather.toLowerCase()
   if (filter === 'rain') return value.includes('rain') || value.includes('monsoon')
-  const range = value.match(/(\d+)-(\d+)/)
-  if (!range) return filter === 'mild' && value.includes('variable')
+  const range = value.match(/(-?\d+)-(-?\d+)/)
+  if (!range) return filter === 'normal' && (value.includes('variable') || value.includes('any'))
   const min = Number(range[1])
   const max = Number(range[2])
-  if (filter === 'extreme') return min <= 5 || max <= 14
+  if (filter === 'extreme') return min <= 4 || max <= 13
   if (filter === 'cold') return min <= 10 && max <= 20
   if (filter === 'cool') return min <= 16 && max <= 26
-  if (filter === 'warm') return max >= 28 && !value.includes('rain')
-  return min <= 22 && max >= 24
+  if (filter === 'normal') return min <= 22 && max >= 20 && !value.includes('rain')
+  if (filter === 'summer') return max >= 26 && !value.includes('rain')
+  return true
 }
 
 type TopColourKey =
@@ -70,6 +93,8 @@ type TopColourKey =
   | 'charcoal_black'
   | 'grey'
   | 'olive'
+  | 'red'
+  | 'beige'
   | 'pink'
   | 'brown'
 
@@ -81,6 +106,8 @@ const TOP_COLOUR_OPTIONS: [TopColourKey, string][] = [
   ['charcoal_black', 'Charcoal / Black'],
   ['grey', 'Heather Grey'],
   ['olive', 'Olive'],
+  ['red', 'Red'],
+  ['beige', 'Dark Beige / Camel'],
   ['pink', 'Pale Pink'],
   ['brown', 'Espresso / Dark Brown'],
 ]
@@ -119,6 +146,10 @@ const ITEM_TOP_COLOUR: Record<string, TopColourKey> = {
   'LAY-003': 'charcoal_black',
   'LAY-004': 'navy',
   'LAY-007': 'navy',
+  'LAY-012': 'red',
+  'LAY-014': 'beige',
+  'LAY-016': 'red',
+  'LAY-017': 'beige',
 }
 
 function topColourMatches(items: string[], filter: TopColourKey) {
@@ -128,17 +159,19 @@ function topColourMatches(items: string[], filter: TopColourKey) {
 
 export default function App() {
   const [screen, setScreen] = useState<Screen>('home')
-  const [statuses, setStatuses] = useState<Record<string, Status>>(() => stored('wardrobe-statuses', {}))
+  const [statuses, setStatuses] = useState<Record<string, Status>>(loadInitialStatuses)
   const [query, setQuery] = useState('')
   const [selectedGroup, setSelectedGroup] = useState('all')
   const [statusFilter, setStatusFilter] = useState<'all' | Status>('all')
   const [outfitSection, setOutfitSection] = useState('all')
   const [occasion, setOccasion] = useState('any')
   const [weather, setWeather] = useState('any')
+  const [timeOfDay, setTimeOfDay] = useState<TimeKey>('any')
   const [topColour, setTopColour] = useState<TopColourKey>('any')
   const [selectedId, setSelectedId] = useState('all')
   const [readiness, setReadiness] = useState<Readiness>('all')
   const [buyGroup, setBuyGroup] = useState('all')
+  const [buySeason, setBuySeason] = useState<SeasonFilter>('all')
   const [inspectItem, setInspectItem] = useState<Item | null>(null)
   const [showProfile, setShowProfile] = useState(false)
   const [importText, setImportText] = useState('')
@@ -205,6 +238,7 @@ export default function App() {
             (outfitSection === 'all' || outfit.section === outfitSection) &&
             (occasion === 'any' || outfit.occasion.includes(occasion)) &&
             weatherMatches(outfit.weather, weather) &&
+            (timeOfDay === 'any' || outfit.time.includes(timeOfDay)) &&
             topColourMatches(outfit.items, topColour) &&
             (selectedId === 'all' || outfit.items.includes(selectedId))
         )
@@ -232,7 +266,7 @@ export default function App() {
           }
         })
         .sort((a, b) => b.availability - a.availability),
-    [outfitSection, occasion, weather, topColour, selectedId, statuses]
+    [outfitSection, occasion, weather, timeOfDay, topColour, selectedId, statuses]
   )
 
   const readyCount = useMemo(() => baseOutfits.filter(entry => entry.missing.length === 0).length, [baseOutfits])
@@ -244,6 +278,8 @@ export default function App() {
     return baseOutfits
   }, [baseOutfits, readiness])
 
+  // Seasonal & Versatility-First Buy Mode:
+  // Order: Winter & Core Basics > Summer & Normal Temp > Rainy (least requirement)
   const priorities = useMemo(
     () =>
       catalogueData.items
@@ -251,21 +287,30 @@ export default function App() {
           item =>
             !isOwned(item.id) &&
             statuses[item.id] !== 'not_interested' &&
-            (buyGroup === 'all' || item.group === buyGroup)
+            (buyGroup === 'all' || item.group === buyGroup) &&
+            (buySeason === 'all' || item.season === buySeason)
         )
         .map(item => {
           const outfits = outfitData.outfits.filter(outfit => outfit.items.includes(item.id))
           const completes = outfits.filter(outfit => outfit.items.filter(id => !isOwned(id)).length === 1).length
+          const seasonBonus =
+            item.season === 'winter'
+              ? 45
+              : item.season === 'all_season'
+              ? 35
+              : item.season === 'summer_normal'
+              ? 30
+              : -45
           return {
             item,
             coverage: outfits.length,
             completes,
-            score: completes * 120 + outfits.length * 12 - item.priority * 8,
+            score: completes * 120 + outfits.length * 12 - item.priority * 8 + seasonBonus,
           }
         })
         .sort((a, b) => b.score - a.score || b.coverage - a.coverage || a.item.priority - b.item.priority)
-        .slice(0, 15),
-    [statuses, buyGroup]
+        .slice(0, 18),
+    [statuses, buyGroup, buySeason]
   )
 
   const buildBackupPayload = () => JSON.stringify({ statuses, exportedAt: new Date().toISOString() }, null, 2)
@@ -346,8 +391,8 @@ export default function App() {
             <p className="eyebrow">DAILY WARDROBE</p>
             <h2>Dress like you planned it.</h2>
             <p>
-              {catalogueData.items.length} colour-specific items across {outfitData.outfits.length} mix-and-match
-              outfits. Mark what you own first, then let Buy Mode rank versatility.
+              Your 7 winter essentials are pre-marked owned across {outfitData.outfits.length} outfits. Mark the rest of
+              what you own, then follow Winter → Summer/Normal → Rainy buying priorities.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, position: 'relative', zIndex: 1 }}>
               <button onClick={() => setScreen('wardrobe')}>
@@ -380,27 +425,33 @@ export default function App() {
           <section className="panel">
             <div className="section-title">
               <div>
-                <p className="eyebrow">START HERE</p>
-                <h3>Your everyday uniform</h3>
+                <p className="eyebrow">YOUR OWNED WINTER PIECES</p>
+                <h3>Pre-loaded cold rotation</h3>
               </div>
-              <button className="text-button" onClick={() => setScreen('outfits')}>
-                See all
+              <button
+                className="text-button"
+                onClick={() => {
+                  setOutfitSection('Cold & Winter')
+                  setScreen('outfits')
+                }}
+              >
+                See winter outfits
               </button>
             </div>
             <div className="outfit-preview">
-              {['TOP-010', 'CAS-001', 'BOT-006', 'SHO-003'].map(id => {
+              {['LAY-011', 'LAY-012', 'LAY-016', 'LAY-017'].map(id => {
                 const item = itemMap.get(id)!
                 return <MiniItem key={id} item={item} onSelect={() => setInspectItem(item)} />
               })}
             </div>
-            <p className="muted">Ecru tee · grey sweatshirt · indigo jeans · white sneakers</p>
+            <p className="muted">Garcia -5°C puffer · Monte Carlo red jacket · red sweater · dark-beige high-neck</p>
           </section>
 
           <section className="panel">
             <div className="section-title">
               <div>
-                <p className="eyebrow">VERSATILITY BUY MODE</p>
-                <h3>Highest-impact next buys</h3>
+                <p className="eyebrow">BUY MODE · WINTER → SUMMER → RAINY</p>
+                <h3>Highest-versatility next buys</h3>
               </div>
               <button className="text-button" onClick={() => setScreen('buy')}>
                 Open
@@ -413,7 +464,8 @@ export default function App() {
                   <div>
                     <strong>{item.name}</strong>
                     <small>
-                      Unlocks {coverage} outfits{completes ? ` · completes ${completes}` : ''} · ₹{item.price}
+                      {seasonLabel[item.season]} · unlocks {coverage} outfits
+                      {completes ? ` · completes ${completes}` : ''} · ₹{item.price}
                     </small>
                   </div>
                 </div>
@@ -427,14 +479,14 @@ export default function App() {
         <section className="screen">
           <div className="page-head">
             <p className="eyebrow">VISUAL WARDROBE · {catalogueData.items.length} ITEMS</p>
-            <h2>Mark every colour you own.</h2>
+            <h2>Mark everything you own.</h2>
           </div>
 
           <input
             className="search"
             value={query}
             onChange={event => setQuery(event.target.value)}
-            placeholder="Search shirts, colours, gym tees, kurtas..."
+            placeholder="Search shirts, sweaters, puffers, gym tees, kurtas..."
           />
 
           <div className="chips" style={{ paddingBottom: 4 }}>
@@ -490,7 +542,7 @@ export default function App() {
                         <h3>{item.name}</h3>
                         <small>{item.fabric}</small>
                         <div className="item-bottom">
-                          <span>₹{item.price}</span>
+                          <span>{item.price === 'Owned' ? 'Owned' : `₹${item.price}`}</span>
                           <select
                             aria-label={`Ownership status for ${item.name}`}
                             value={st}
@@ -516,8 +568,8 @@ export default function App() {
       {screen === 'outfits' && (
         <section className="screen">
           <div className="page-head">
-            <p className="eyebrow">OUTFIT LIBRARY · {outfitData.outfits.length} COMBINATIONS</p>
-            <h2>Mix & match by section.</h2>
+            <p className="eyebrow">OUTFIT MEMORY · {outfitData.outfits.length} COMBINATIONS</p>
+            <h2>Build for right now.</h2>
           </div>
 
           <div className="chips" style={{ paddingTop: 0, paddingBottom: 8 }}>
@@ -552,12 +604,22 @@ export default function App() {
               Weather
               <select value={weather} onChange={event => setWeather(event.target.value)}>
                 <option value="any">Any weather</option>
-                <option value="extreme">Extremely cold / cold wave (2–13°C)</option>
-                <option value="cold">Cold / Delhi winter (5–18°C)</option>
-                <option value="cool">Cool / light layer (12–24°C)</option>
-                <option value="mild">Pleasant / AC office (18–30°C)</option>
-                <option value="warm">Warm / humid (24–35°C)</option>
-                <option value="rain">Rain / monsoon</option>
+                <option value="extreme">Extremely cold (&lt; 5°C / freezing)</option>
+                <option value="cold">Cold (5–15°C)</option>
+                <option value="cool">Cool (15–22°C)</option>
+                <option value="normal">Normal / Pleasant (20–28°C)</option>
+                <option value="summer">Summer / Warm (26–38°C)</option>
+                <option value="rain">Rainy / Monsoon</option>
+              </select>
+            </label>
+
+            <label>
+              Time of day
+              <select value={timeOfDay} onChange={event => setTimeOfDay(event.target.value as TimeKey)}>
+                <option value="any">Any time</option>
+                <option value="morning_day">Morning / Daytime</option>
+                <option value="evening">Evening / Dinner</option>
+                <option value="late_night">Late Night</option>
               </select>
             </label>
 
@@ -572,7 +634,7 @@ export default function App() {
               </select>
             </label>
 
-            <label>
+            <label className="builder-full">
               Build around item
               <select value={selectedId} onChange={event => setSelectedId(event.target.value)}>
                 <option value="all">Any garment</option>
@@ -610,6 +672,7 @@ export default function App() {
                   <h3>{outfit.name}</h3>
                   <div className="outfit-meta-row">
                     <span>{outfit.weather}</span>
+                    <span>{outfit.time.map(t => (t === 'morning_day' ? 'Daytime' : title(t))).join(' · ')}</span>
                     <span>{outfit.items.length} pieces</span>
                   </div>
                   <div className="visual-outfit-board">
@@ -650,13 +713,14 @@ export default function App() {
               ))
             ) : (
               <div className="empty">
-                <p>No saved outfit matches these filters.</p>
+                <p>No outfit matches that exact combination of filters.</p>
                 <button
                   className="secondary-action"
                   onClick={() => {
                     setOutfitSection('all')
                     setOccasion('any')
                     setWeather('any')
+                    setTimeOfDay('any')
                     setTopColour('any')
                     setSelectedId('all')
                     setReadiness('all')
@@ -673,15 +737,31 @@ export default function App() {
       {screen === 'buy' && (
         <section className="screen">
           <div className="page-head">
-            <p className="eyebrow">BUY MODE · VERSATILITY RANKED</p>
+            <p className="eyebrow">BUY MODE · WINTER → SUMMER/NORMAL → RAINY</p>
             <h2>Buy versatility first.</h2>
             <p className="muted">
-              Ranked by how many planned outfits each missing item unlocks or completes right now. Mark what you already
-              own first for accurate recommendations.
+              Ordered by versatility and season: Winter &amp; Core basics first, Summer &amp; Normal temp equally
+              supported, and Rainy lowest priority.
             </p>
           </div>
 
-          <div className="chips" style={{ paddingTop: 0 }}>
+          <div className="chips" style={{ paddingBottom: 4 }}>
+            {(
+              [
+                ['all', 'All seasons'],
+                ['winter', '1. Winter'],
+                ['all_season', 'Core basics'],
+                ['summer_normal', '2. Summer & Normal'],
+                ['rainy', '3. Rainy (least need)'],
+              ] as [SeasonFilter, string][]
+            ).map(([val, label]) => (
+              <button key={val} className={buySeason === val ? 'active' : ''} onClick={() => setBuySeason(val)}>
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <div className="chips" style={{ paddingTop: 4 }}>
             <button className={buyGroup === 'all' ? 'active' : ''} onClick={() => setBuyGroup('all')}>
               All categories
             </button>
@@ -705,14 +785,14 @@ export default function App() {
                 />
                 <div onClick={() => setInspectItem(item)} style={{ cursor: 'pointer' }}>
                   <p>
-                    {item.group} · {item.colour}
+                    {item.group} · {seasonLabel[item.season]}
                   </p>
                   <h3>{item.name}</h3>
                   <small>{item.brands.join(', ')}</small>
                   <span className="versatility-tag">
                     Unlocks {coverage} outfits{completes ? ` · completes ${completes} now` : ''}
                   </span>
-                  <strong>₹{item.price}</strong>
+                  <strong>{item.price === 'Owned' ? 'Owned' : `₹${item.price}`}</strong>
                 </div>
                 <button onClick={() => mark(item.id, 'owned')}>Mark owned</button>
               </article>
@@ -754,8 +834,8 @@ export default function App() {
             <h2>{inspectItem.name}</h2>
             <p className="muted">
               Colour: {inspectItem.colour}
-              {inspectItem.alternatives.length ? ` (alt: ${inspectItem.alternatives.join(', ')})` : ''} · ₹
-              {inspectItem.price}
+              {inspectItem.alternatives.length ? ` (alt: ${inspectItem.alternatives.join(', ')})` : ''} ·{' '}
+              {inspectItem.price === 'Owned' ? 'Already owned' : `₹${inspectItem.price}`}
             </p>
 
             <div className="status-pills">
@@ -784,7 +864,7 @@ export default function App() {
                 <p>{inspectItem.style}</p>
               </div>
               <div className="detail-spec">
-                <strong>Recommended Indian brands</strong>
+                <strong>Recommended brands</strong>
                 <p>{inspectItem.brands.join(' · ')}</p>
               </div>
               <div className="detail-spec">
@@ -800,6 +880,7 @@ export default function App() {
                 setOutfitSection('all')
                 setOccasion('any')
                 setWeather('any')
+                setTimeOfDay('any')
                 setTopColour('any')
                 setReadiness('all')
                 setInspectItem(null)
@@ -841,9 +922,9 @@ export default function App() {
                 </p>
               </div>
               <div className="detail-spec">
-                <strong>Build & climate profile</strong>
+                <strong>Build & style profile</strong>
                 <p>
-                  {catalogueData.profile.build} · {catalogueData.profile.climate}
+                  {catalogueData.profile.build} · {catalogueData.profile.style}
                 </p>
               </div>
             </div>
