@@ -620,8 +620,7 @@ export default function App() {
             score: completes * 120 + outfits.length * 12 - item.priority * 8 + seasonBonus + everydayBonus,
           }
         })
-        .sort((a, b) => b.score - a.score || b.coverage - a.coverage || a.item.priority - b.item.priority)
-        .slice(0, 18),
+        .sort((a, b) => b.score - a.score || b.coverage - a.coverage || a.item.priority - b.item.priority),
     [statuses, buyGroup, buySeason]
   )
 
@@ -903,7 +902,18 @@ export default function App() {
                           <span className={`item-badge-status status-${st}`}>{shortStatus[st]}</span>
                         </div>
                         <div className="item-copy">
-                          <p>{item.colour}</p>
+                          <p style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
+                            <span
+                              className="palette-swatch"
+                              style={{
+                                backgroundColor: ITEM_HEX[item.id] ?? '#c7c3b3',
+                                width: 10,
+                                height: 10,
+                                flexBasis: 10,
+                              }}
+                            />
+                            {item.colour}
+                          </p>
                           <h3>{item.name}</h3>
                           <small>{item.fabric}</small>
                           <span className="fit-line">Fit: {shortFit(item.fit)}</span>
@@ -1164,11 +1174,11 @@ export default function App() {
       {screen === 'buy' && (
         <section className="screen">
           <div className="page-head">
-            <p className="eyebrow">BUY MODE · WINTER → SUMMER/NORMAL → RAINY</p>
+            <p className="eyebrow">BUY MODE · ALL {priorities.length} UNOWNED ITEMS</p>
             <h2>Buy versatility first.</h2>
             <p className="muted">
-              Ordered by versatility and season: Winter &amp; Core basics first, Summer &amp; Normal temp equally
-              supported, and Rainy lowest priority.
+              Showing every item you don&apos;t own yet ({priorities.length} items) — ranked from highest outfit
+              versatility down to single-outfit pieces, prioritizing Winter &amp; Everyday → Summer &amp; Normal → Rainy.
             </p>
           </div>
 
@@ -1212,9 +1222,15 @@ export default function App() {
                   loading="lazy"
                 />
                 <div onClick={() => setInspectItem(item)} style={{ cursor: 'pointer' }}>
-                  <p>
-                    {item.group} · {seasonLabel[item.season]}
-                    {item.everyday ? ' · Everyday' : ''}
+                  <p style={{ display: 'flex', alignItems: 'center', gap: 5, flexWrap: 'wrap' }}>
+                    <span
+                      className="palette-swatch"
+                      style={{ backgroundColor: ITEM_HEX[item.id] ?? '#c7c3b3', width: 10, height: 10, flexBasis: 10 }}
+                    />
+                    <span>
+                      {item.colour} · {item.group} · {seasonLabel[item.season]}
+                      {item.everyday ? ' · Everyday' : ''}
+                    </span>
                   </p>
                   <h3>{item.name}</h3>
                   <p className="buy-meta-line">
@@ -1432,7 +1448,7 @@ function VisualPiece({
       </div>
       <div className="visual-piece-meta">
         <span>
-          {slot} · {item.category}
+          {slot} · {item.colour.split('/')[0].trim()}
         </span>
         <strong>{item.name}</strong>
       </div>

@@ -266,7 +266,7 @@
     {
       "id": "CAS-001",
       "category": "casual sweatshirt",
-      "name": "French-terry crewneck sweatshirt",
+      "name": "Heather-grey French-terry sweatshirt",
       "colour": "heather grey",
       "alternatives": [
         "navy",
@@ -309,8 +309,8 @@
     {
       "id": "CAS-002",
       "category": "casual shirt",
-      "name": "Brushed cotton check shirt",
-      "colour": "navy/cream small check",
+      "name": "Navy & cream check flannel shirt",
+      "colour": "navy / cream check",
       "alternatives": [
         "olive/cream small check"
       ],
@@ -395,8 +395,8 @@
     {
       "id": "CAS-004",
       "category": "lounge / sleepwear",
-      "name": "Cotton lounge tee and short set",
-      "colour": "grey/navy",
+      "name": "Grey & navy cotton lounge set",
+      "colour": "grey / navy",
       "alternatives": [
         "black"
       ],
@@ -639,7 +639,7 @@
     {
       "id": "TOP-008",
       "category": "knit polo",
-      "name": "Fine-gauge knit polo",
+      "name": "Navy fine-gauge knit polo",
       "colour": "navy",
       "alternatives": [
         "dark brown",
@@ -721,8 +721,8 @@
     {
       "id": "TOP-010",
       "category": "T-shirt",
-      "name": "Heavyweight crew-neck tee",
-      "colour": "white/ecru",
+      "name": "Ecru / white heavyweight crew-neck tee",
+      "colour": "ecru / white",
       "alternatives": [
         "soft grey"
       ],
@@ -762,8 +762,8 @@
     {
       "id": "TOP-011",
       "category": "T-shirt",
-      "name": "Heavyweight crew-neck tee",
-      "colour": "charcoal/black",
+      "name": "Charcoal / black heavyweight crew-neck tee",
+      "colour": "charcoal / black",
       "alternatives": [
         "navy"
       ],
@@ -803,7 +803,7 @@
     {
       "id": "TOP-012",
       "category": "camp-collar shirt",
-      "name": "Dark textured camp-collar shirt",
+      "name": "Charcoal textured camp-collar shirt",
       "colour": "charcoal",
       "alternatives": [
         "black",
@@ -2052,7 +2052,7 @@
     {
       "id": "LAY-004",
       "category": "knitwear",
-      "name": "Fine-gauge merino cardigan",
+      "name": "Navy fine-gauge merino cardigan",
       "colour": "navy",
       "alternatives": [
         "charcoal",
@@ -2096,7 +2096,7 @@
     {
       "id": "LAY-005",
       "category": "weather layer",
-      "name": "Lightweight rain shell",
+      "name": "Navy lightweight rain shell",
       "colour": "navy",
       "alternatives": [
         "dark olive",
@@ -2544,7 +2544,7 @@
       "category": "thermal",
       "group": "Layers & Outerwear",
       "season": "winter",
-      "name": "Thermal body warmer (inner)",
+      "name": "Charcoal thermal body warmer (inner)",
       "colour": "charcoal",
       "alternatives": [
         "black"
@@ -2851,8 +2851,8 @@
     {
       "id": "CAS-005",
       "category": "casual shoe",
-      "name": "Neutral running-style walking sneaker",
-      "colour": "grey/white",
+      "name": "Grey & off-white walking sneaker",
+      "colour": "grey / off-white",
       "alternatives": [
         "navy/grey"
       ],
@@ -3271,7 +3271,7 @@
     {
       "id": "GYM-003",
       "category": "gym bottom",
-      "name": "Tapered training jogger",
+      "name": "Charcoal tapered training jogger",
       "colour": "charcoal",
       "alternatives": [
         "black"
@@ -3306,8 +3306,8 @@
     {
       "id": "GYM-004",
       "category": "training shoe",
-      "name": "Training/running shoe",
-      "colour": "black/grey",
+      "name": "Black & grey training/running shoe",
+      "colour": "black / grey",
       "alternatives": [
         "white/grey"
       ],
@@ -3682,7 +3682,7 @@
     {
       "id": "ETH-004",
       "category": "ethnic layer",
-      "name": "Textured Nehru jacket",
+      "name": "Deep-navy textured Nehru jacket",
       "colour": "deep navy",
       "alternatives": [
         "olive",
@@ -3922,7 +3922,7 @@
     {
       "id": "ACC-004",
       "category": "tie",
-      "name": "Dark textured silk tie",
+      "name": "Navy textured silk tie",
       "colour": "navy",
       "alternatives": [
         "burgundy"
