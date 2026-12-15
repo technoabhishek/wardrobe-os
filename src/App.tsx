@@ -9,6 +9,8 @@ type Readiness = 'all' | 'ready' | 'almost'
 
 const itemMap = new Map<string, Item>(catalogueData.items.map(item => [item.id, item]))
 const fitProfiles = catalogueData.fit_profiles as Record<string, string>
+const groupOrder = catalogueData.groups as string[]
+const outfitSections = outfitData.sections as string[]
 
 const statusLabel: Record<Status, string> = {
   owned: 'Owned',
@@ -63,13 +65,15 @@ export default function App() {
   const [screen, setScreen] = useState<Screen>('home')
   const [statuses, setStatuses] = useState<Record<string, Status>>(() => stored('wardrobe-statuses', {}))
   const [query, setQuery] = useState('')
-  const [category, setCategory] = useState('all')
+  const [selectedGroup, setSelectedGroup] = useState('all')
   const [statusFilter, setStatusFilter] = useState<'all' | Status>('all')
+  const [outfitSection, setOutfitSection] = useState('all')
   const [occasion, setOccasion] = useState('any')
   const [weather, setWeather] = useState('any')
   const [city, setCity] = useState('any')
   const [selectedId, setSelectedId] = useState('all')
   const [readiness, setReadiness] = useState<Readiness>('all')
+  const [buyGroup, setBuyGroup] = useState('all')
   const [inspectItem, setInspectItem] = useState<Item | null>(null)
   const [showProfile, setShowProfile] = useState(false)
   const [importText, setImportText] = useState('')
@@ -97,7 +101,6 @@ export default function App() {
   const partialCount = catalogueData.items.filter(item => statusOf(item.id) === 'partial').length
   const missingCount = catalogueData.items.filter(item => statusOf(item.id) === 'missing').length
 
-  const categories = ['all', ...Array.from(new Set(catalogueData.items.map(item => item.category)))]
   const allOccasions = useMemo(
     () => Array.from(new Set(outfitData.outfits.flatMap(outfit => outfit.occasion))).sort(),
     []
@@ -107,20 +110,34 @@ export default function App() {
     () =>
       catalogueData.items.filter(
         item =>
-          `${item.id} ${item.name} ${item.category} ${item.colour} ${item.fabric} ${item.occasions.join(' ')}`
+          `${item.id} ${item.name} ${item.category} ${item.colour} ${item.fabric} ${item.group} ${item.occasions.join(' ')}`
             .toLowerCase()
             .includes(query.toLowerCase()) &&
-          (category === 'all' || item.category === category) &&
+          (selectedGroup === 'all' || item.group === selectedGroup) &&
           (statusFilter === 'all' || statusOf(item.id) === statusFilter)
       ),
-    [query, category, statusFilter, statuses]
+    [query, selectedGroup, statusFilter, statuses]
   )
+
+  const groupedVisibleItems = useMemo(() => {
+    const groups: { name: string; items: Item[]; ownedCount: number }[] = []
+    for (const gName of groupOrder) {
+      const items = visibleItems.filter(i => i.group === gName)
+      if (items.length > 0) {
+        const totalInGroup = catalogueData.items.filter(i => i.group === gName)
+        const ownedInGroup = totalInGroup.filter(i => isOwned(i.id)).length
+        groups.push({ name: gName, items, ownedCount: ownedInGroup })
+      }
+    }
+    return groups
+  }, [visibleItems, statuses])
 
   const baseOutfits = useMemo(
     () =>
       outfitData.outfits
         .filter(
           outfit =>
+            (outfitSection === 'all' || outfit.section === outfitSection) &&
             (occasion === 'any' || outfit.occasion.includes(occasion)) &&
             weatherMatches(outfit.weather, weather) &&
             (city === 'any' || outfit.cities.includes(city)) &&
@@ -150,7 +167,7 @@ export default function App() {
           }
         })
         .sort((a, b) => b.availability - a.availability),
-    [occasion, weather, city, selectedId, statuses]
+    [outfitSection, occasion, weather, city, selectedId, statuses]
   )
 
   const readyCount = useMemo(() => baseOutfits.filter(entry => entry.missing.length === 0).length, [baseOutfits])
@@ -165,15 +182,25 @@ export default function App() {
   const priorities = useMemo(
     () =>
       catalogueData.items
-        .filter(item => !isOwned(item.id) && statuses[item.id] !== 'not_interested')
+        .filter(
+          item =>
+            !isOwned(item.id) &&
+            statuses[item.id] !== 'not_interested' &&
+            (buyGroup === 'all' || item.group === buyGroup)
+        )
         .map(item => {
           const outfits = outfitData.outfits.filter(outfit => outfit.items.includes(item.id))
           const completes = outfits.filter(outfit => outfit.items.filter(id => !isOwned(id)).length === 1).length
-          return { item, coverage: outfits.length, completes, score: completes * 100 + outfits.length * 10 - item.priority }
+          return {
+            item,
+            coverage: outfits.length,
+            completes,
+            score: completes * 120 + outfits.length * 12 - item.priority * 8,
+          }
         })
-        .sort((a, b) => b.score - a.score || a.item.priority - b.item.priority)
-        .slice(0, 12),
-    [statuses]
+        .sort((a, b) => b.score - a.score || b.coverage - a.coverage || a.item.priority - b.item.priority)
+        .slice(0, 15),
+    [statuses, buyGroup]
   )
 
   const buildBackupPayload = () => JSON.stringify({ statuses, exportedAt: new Date().toISOString() }, null, 2)
@@ -206,7 +233,7 @@ export default function App() {
       const next = parsed.statuses ?? parsed
       if (next && typeof next === 'object') {
         setStatuses(next)
-        setSyncNote('Wardrobe statuses restored and saved.')
+        setSyncNote('Wardrobe statuses restored and saved privately on this device.')
         setImportText('')
       } else {
         setSyncNote('Invalid backup format.')
@@ -237,7 +264,7 @@ export default function App() {
             type="button"
             className="save-pill"
             onClick={() => setShowProfile(true)}
-            title="Auto-saved on this device. Tap to backup or restore."
+            title="Saved privately in your browser. Tap for details or backup."
           >
             <span className="save-dot" />
             {owned}/{catalogueData.items.length} saved
@@ -254,12 +281,20 @@ export default function App() {
             <p className="eyebrow">DAILY WARDROBE</p>
             <h2>Dress like you planned it.</h2>
             <p>
-              {outfitData.outfits.length} researched outfits across office, campus, Delhi winter, Mumbai heat & ethnic
-              events.
+              {catalogueData.items.length} colour-specific items across {outfitData.outfits.length} mix-and-match
+              outfits. Mark what you own first, then let Buy Mode rank versatility.
             </p>
-            <button onClick={() => setScreen('outfits')}>
-              Explore {outfitData.outfits.length} outfits <span>→</span>
-            </button>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, position: 'relative', zIndex: 1 }}>
+              <button onClick={() => setScreen('wardrobe')}>
+                1. Mark what you own <span>→</span>
+              </button>
+              <button
+                onClick={() => setScreen('outfits')}
+                style={{ background: 'rgba(229,231,203,0.16)', color: '#f7f5ec', border: '1px solid rgba(229,231,203,0.35)' }}
+              >
+                2. See {outfitData.outfits.length} outfits
+              </button>
+            </div>
           </div>
 
           <div className="metric-grid">
@@ -299,8 +334,8 @@ export default function App() {
           <section className="panel">
             <div className="section-title">
               <div>
-                <p className="eyebrow">BUY MODE</p>
-                <h3>Best next purchases</h3>
+                <p className="eyebrow">VERSATILITY BUY MODE</p>
+                <h3>Highest-impact next buys</h3>
               </div>
               <button className="text-button" onClick={() => setScreen('buy')}>
                 Open
@@ -326,15 +361,15 @@ export default function App() {
       {screen === 'wardrobe' && (
         <section className="screen">
           <div className="page-head">
-            <p className="eyebrow">VISUAL WARDROBE · AUTO-SAVED</p>
-            <h2>Mark what you own.</h2>
+            <p className="eyebrow">VISUAL WARDROBE · {catalogueData.items.length} ITEMS</p>
+            <h2>Mark every colour you own.</h2>
           </div>
 
           <input
             className="search"
             value={query}
             onChange={event => setQuery(event.target.value)}
-            placeholder="Search items, fabrics, occasions..."
+            placeholder="Search shirts, colours, gym tees, kurtas..."
           />
 
           <div className="chips" style={{ paddingBottom: 4 }}>
@@ -357,54 +392,82 @@ export default function App() {
           </div>
 
           <div className="chips" style={{ paddingTop: 4 }}>
-            {categories.map(value => (
-              <button className={category === value ? 'active' : ''} onClick={() => setCategory(value)} key={value}>
-                {title(value)}
+            <button className={selectedGroup === 'all' ? 'active' : ''} onClick={() => setSelectedGroup('all')}>
+              All sections
+            </button>
+            {groupOrder.map(g => (
+              <button className={selectedGroup === g ? 'active' : ''} onClick={() => setSelectedGroup(g)} key={g}>
+                {g}
               </button>
             ))}
           </div>
 
-          <div className="catalogue-grid">
-            {visibleItems.map(item => {
-              const st = statusOf(item.id)
-              return (
-                <article className="item-card" key={item.id}>
-                  <div className="item-photo" onClick={() => setInspectItem(item)}>
-                    <img src={itemImage(item)} alt={item.name} loading="lazy" />
-                    <span className="item-badge-id">{item.id}</span>
-                    <span className={`item-badge-status status-${st}`}>{shortStatus[st]}</span>
-                  </div>
-                  <div className="item-copy">
-                    <p>{item.category}</p>
-                    <h3>{item.name}</h3>
-                    <small>{item.fabric}</small>
-                    <div className="item-bottom">
-                      <span>₹{item.price}</span>
-                      <select
-                        aria-label={`Ownership status for ${item.name}`}
-                        value={st}
-                        onChange={event => mark(item.id, event.target.value as Status)}
-                      >
-                        {Object.entries(statusLabel).map(([value, label]) => (
-                          <option value={value} key={value}>
-                            {label}
-                          </option>
-                        ))}
-                      </select>
-                    </div>
-                  </div>
-                </article>
-              )
-            })}
-          </div>
+          {groupedVisibleItems.map(group => (
+            <div className="group-section" key={group.name}>
+              <div className="group-header">
+                <h3>{group.name}</h3>
+                <span>
+                  {group.ownedCount}/{catalogueData.items.filter(i => i.group === group.name).length} owned
+                </span>
+              </div>
+              <div className="catalogue-grid">
+                {group.items.map(item => {
+                  const st = statusOf(item.id)
+                  return (
+                    <article className="item-card" key={item.id}>
+                      <div className="item-photo" onClick={() => setInspectItem(item)}>
+                        <img src={itemImage(item)} alt={item.name} loading="lazy" />
+                        <span className="item-badge-id">{item.id}</span>
+                        <span className={`item-badge-status status-${st}`}>{shortStatus[st]}</span>
+                      </div>
+                      <div className="item-copy">
+                        <p>{item.colour}</p>
+                        <h3>{item.name}</h3>
+                        <small>{item.fabric}</small>
+                        <div className="item-bottom">
+                          <span>₹{item.price}</span>
+                          <select
+                            aria-label={`Ownership status for ${item.name}`}
+                            value={st}
+                            onChange={event => mark(item.id, event.target.value as Status)}
+                          >
+                            {Object.entries(statusLabel).map(([value, label]) => (
+                              <option value={value} key={value}>
+                                {label}
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+                      </div>
+                    </article>
+                  )
+                })}
+              </div>
+            </div>
+          ))}
         </section>
       )}
 
       {screen === 'outfits' && (
         <section className="screen">
           <div className="page-head">
-            <p className="eyebrow">OUTFIT LIBRARY · {outfitData.outfits.length} LOOKS</p>
-            <h2>Choose the day. See every piece.</h2>
+            <p className="eyebrow">OUTFIT LIBRARY · {outfitData.outfits.length} COMBINATIONS</p>
+            <h2>Mix & match by section.</h2>
+          </div>
+
+          <div className="chips" style={{ paddingTop: 0, paddingBottom: 8 }}>
+            <button className={outfitSection === 'all' ? 'active' : ''} onClick={() => setOutfitSection('all')}>
+              All headers ({outfitData.outfits.length})
+            </button>
+            {outfitSections.map(sec => (
+              <button
+                key={sec}
+                className={outfitSection === sec ? 'active' : ''}
+                onClick={() => setOutfitSection(sec)}
+              >
+                {sec}
+              </button>
+            ))}
           </div>
 
           <div className="builder">
@@ -471,7 +534,9 @@ export default function App() {
               outfitResults.map(({ outfit, availability, missing, substitutions }) => (
                 <article className="outfit-card" key={outfit.id}>
                   <div className="outfit-top">
-                    <span>{outfit.id}</span>
+                    <span>
+                      {outfit.id} · {outfit.section}
+                    </span>
                     <strong>{availability}% owned</strong>
                   </div>
                   <h3>{outfit.name}</h3>
@@ -522,6 +587,7 @@ export default function App() {
                 <button
                   className="secondary-action"
                   onClick={() => {
+                    setOutfitSection('all')
                     setOccasion('any')
                     setWeather('any')
                     setCity('any')
@@ -540,12 +606,25 @@ export default function App() {
       {screen === 'buy' && (
         <section className="screen">
           <div className="page-head">
-            <p className="eyebrow">BUY MODE</p>
+            <p className="eyebrow">BUY MODE · VERSATILITY RANKED</p>
             <h2>Buy versatility first.</h2>
             <p className="muted">
-              Every purchase is ranked by the number of planned outfits it unlocks. Tap an image for fit & brands.
+              Ranked by how many planned outfits each missing item unlocks or completes right now. Mark what you already
+              own first for accurate recommendations.
             </p>
           </div>
+
+          <div className="chips" style={{ paddingTop: 0 }}>
+            <button className={buyGroup === 'all' ? 'active' : ''} onClick={() => setBuyGroup('all')}>
+              All categories
+            </button>
+            {groupOrder.map(g => (
+              <button className={buyGroup === g ? 'active' : ''} onClick={() => setBuyGroup(g)} key={g}>
+                {g}
+              </button>
+            ))}
+          </div>
+
           <div className="buy-list">
             {priorities.map(({ item, coverage, completes }, index) => (
               <article key={item.id}>
@@ -559,13 +638,14 @@ export default function App() {
                 />
                 <div onClick={() => setInspectItem(item)} style={{ cursor: 'pointer' }}>
                   <p>
-                    {item.category} · {item.colour}
+                    {item.group} · {item.colour}
                   </p>
                   <h3>{item.name}</h3>
                   <small>{item.brands.join(', ')}</small>
-                  <strong>
-                    Unlocks {coverage} outfits{completes ? ` · completes ${completes} now` : ''} · ₹{item.price}
-                  </strong>
+                  <span className="versatility-tag">
+                    Unlocks {coverage} outfits{completes ? ` · completes ${completes} now` : ''}
+                  </span>
+                  <strong>₹{item.price}</strong>
                 </div>
                 <button onClick={() => mark(item.id, 'owned')}>Mark owned</button>
               </article>
@@ -595,7 +675,7 @@ export default function App() {
           <div className="detail-modal" onClick={e => e.stopPropagation()}>
             <div className="detail-header">
               <span className="eyebrow">
-                {inspectItem.id} · {inspectItem.category.toUpperCase()}
+                {inspectItem.id} · {inspectItem.group.toUpperCase()}
               </span>
               <button className="close-btn" aria-label="Close item details" onClick={() => setInspectItem(null)}>
                 ✕
@@ -650,6 +730,7 @@ export default function App() {
               className="primary-action"
               onClick={() => {
                 setSelectedId(inspectItem.id)
+                setOutfitSection('all')
                 setOccasion('any')
                 setWeather('any')
                 setCity('any')
@@ -668,25 +749,32 @@ export default function App() {
         <div className="modal-backdrop" onClick={() => setShowProfile(false)}>
           <div className="detail-modal" onClick={e => e.stopPropagation()}>
             <div className="detail-header">
-              <span className="eyebrow">SAVED ON THIS DEVICE</span>
+              <span className="eyebrow">PRIVATE TO YOUR DEVICE</span>
               <button className="close-btn" aria-label="Close settings" onClick={() => setShowProfile(false)}>
                 ✕
               </button>
             </div>
-            <h2>Your Wardrobe & Backup</h2>
+            <h2>Storage, Privacy & Backup</h2>
             <p className="muted">
-              Your Owned / Missing marks save automatically in this browser (`localStorage`). To copy your list to
-              another phone or browser, download or copy a backup below.
+              When you tap Owned / Missing, it saves privately inside this browser&apos;s <code>localStorage</code>.
+              Nothing is sent to any server and nobody else visiting the link can see your wardrobe choices.
             </p>
             <div className="detail-specs">
               <div className="detail-spec">
-                <strong>Current counts</strong>
+                <strong>Saved on this browser</strong>
                 <p>
                   {owned} owned · {partialCount} partly owned · {missingCount} needed
                 </p>
               </div>
               <div className="detail-spec">
-                <strong>Build & climate</strong>
+                <strong>Why backup matters</strong>
+                <p>
+                  Because data stays private on this device, use Download or Copy JSON below if you want to move your
+                  list between your laptop and phone.
+                </p>
+              </div>
+              <div className="detail-spec">
+                <strong>Build & climate profile</strong>
                 <p>
                   {catalogueData.profile.build} · {catalogueData.profile.climate}
                 </p>

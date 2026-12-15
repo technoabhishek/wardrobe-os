@@ -394,3 +394,38 @@
   font-size: 13px;
   cursor: pointer;
 }
+
+.group-section {
+  margin-top: 18px;
+}
+
+.group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e2ded3;
+}
+
+.group-header h3 {
+  margin: 0;
+  font: 600 18px 'Playfair Display', serif;
+  color: #181a16;
+}
+
+.group-header span {
+  font: 500 10px 'DM Mono', monospace;
+  color: #676a62;
+  text-transform: uppercase;
+}
+
+.versatility-tag {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 7px;
+  border-radius: 100px;
+  background: #edf1e7;
+  color: #2c432a;
+  font: 600 10px 'DM Mono', monospace;
+}
