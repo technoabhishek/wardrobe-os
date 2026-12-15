@@ -2686,6 +2686,169 @@
       "everyday": false
     },
     {
+      "id": "LAY-018",
+      "category": "leather jacket",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "everyday": true,
+      "name": "Black minimalist leather jacket (caf\u00e9 racer)",
+      "colour": "black",
+      "alternatives": [
+        "dark espresso"
+      ],
+      "fit": "layer_clean",
+      "fabric": "full-grain matte lambskin or cowhide leather",
+      "qty": 1,
+      "visual": "phase1",
+      "style": "Sharpest off-duty, date and DJ winter outer layer\u2014wear over dark-beige turtleneck, charcoal merino, or white/black tees with jeans and Chelsea boots or Jordan 1 Lows.",
+      "occasions": [
+        "date",
+        "nightlife",
+        "DJ",
+        "winter",
+        "cool",
+        "casual"
+      ],
+      "brands": [
+        "Marks & Spencer (sale)",
+        "Zara / Mango Man leather",
+        "Da Milano"
+      ],
+      "price": "8000-18000",
+      "priority": 1,
+      "compatible": [
+        "TOP-004",
+        "TOP-010",
+        "TOP-011",
+        "TOP-017",
+        "TOP-020",
+        "LAY-003",
+        "LAY-017",
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "BOT-014",
+        "SHO-002",
+        "SHO-003",
+        "SHO-004",
+        "SHO-007"
+      ],
+      "avoid": "chunky biker buckles, shiny faux leather, wearing over formal suits",
+      "sources": [
+        "phase1"
+      ]
+    },
+    {
+      "id": "LAY-019",
+      "category": "overcoat",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "everyday": false,
+      "name": "Charcoal tailored wool overcoat",
+      "colour": "charcoal",
+      "alternatives": [
+        "camel",
+        "navy"
+      ],
+      "fit": "Single-breasted notched-lapel overcoat; exact shoulder with room for a suit/blazer underneath; mid-thigh to knee length.",
+      "fabric": "wool or wool-cashmere blend, 420-550 gsm",
+      "qty": 1,
+      "visual": "blazer_visual",
+      "style": "Essential sub-10\u00b0C formal & smart outer layer\u2014wear over charcoal/navy suits, blazers, dark-beige turtlenecks, or kurta + Nehru jacket.",
+      "occasions": [
+        "corporate",
+        "extremely cold",
+        "winter",
+        "date",
+        "wedding",
+        "formal event"
+      ],
+      "brands": [
+        "Marks & Spencer (sale)",
+        "Raymond fabric + Local Tailor",
+        "Uniqlo Wool Blend"
+      ],
+      "price": "7500-16000",
+      "priority": 1,
+      "compatible": [
+        "TOP-001",
+        "TOP-002",
+        "TOP-013",
+        "LAY-001",
+        "LAY-003",
+        "LAY-004",
+        "LAY-006",
+        "LAY-007",
+        "LAY-008",
+        "LAY-017",
+        "ETH-004",
+        "ETH-006",
+        "BOT-001",
+        "BOT-002",
+        "BOT-003",
+        "SHO-001",
+        "SHO-002",
+        "SHO-006"
+      ],
+      "avoid": "oversized boxy shoulders or shiny polyester",
+      "sources": [
+        "phase1"
+      ]
+    },
+    {
+      "id": "LAY-020",
+      "category": "winter jacket",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "everyday": true,
+      "name": "Navy wool-blend structured jacket",
+      "colour": "navy",
+      "alternatives": [
+        "charcoal"
+      ],
+      "fit": "layer_clean",
+      "fabric": "brushed wool-blend twill or heavy cotton-wool",
+      "qty": 1,
+      "visual": "marks_spencer",
+      "style": "Clean everyday winter jacket bridging casual hoodies and formal blazers\u2014works over Oxfords, red sweater, dark-beige high-neck, chinos and jeans.",
+      "occasions": [
+        "winter",
+        "cool",
+        "campus",
+        "classes",
+        "smart casual",
+        "date"
+      ],
+      "brands": [
+        "Marks & Spencer (sale)",
+        "Uniqlo",
+        "Westside"
+      ],
+      "price": "3500-7500",
+      "priority": 1,
+      "compatible": [
+        "TOP-004",
+        "TOP-005",
+        "TOP-010",
+        "TOP-020",
+        "LAY-016",
+        "LAY-017",
+        "BOT-004",
+        "BOT-005",
+        "BOT-006",
+        "BOT-012",
+        "BOT-013",
+        "BOT-014",
+        "SHO-002",
+        "SHO-003"
+      ],
+      "avoid": "bulky logos or tight sleeves over knitwear",
+      "sources": [
+        "phase1",
+        "marks_spencer"
+      ]
+    },
+    {
       "id": "CAS-005",
       "category": "casual shoe",
       "name": "Neutral running-style walking sneaker",

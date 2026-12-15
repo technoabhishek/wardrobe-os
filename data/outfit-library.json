@@ -2376,13 +2376,14 @@
     },
     {
       "id": "OUT-090",
-      "name": "Peak-winter open-air ethnic wedding",
+      "name": "Extreme cold ethnic wedding (navy kurta + Nehru jacket + charcoal overcoat)",
       "items": [
         "ETH-003",
         "ETH-002",
         "SHO-002",
+        "LAY-015",
         "ETH-004",
-        "LAY-010",
+        "LAY-019",
         "ACC-003"
       ],
       "occasion": [
@@ -2394,7 +2395,7 @@
       ],
       "section": "Cold & Winter",
       "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
-      "notes": "Wear a fitted thermal base under the navy kurta, quilted vest for outdoor lawns, and navy Nehru jacket + dark socks.",
+      "notes": "Hidden thermal base + navy kurta + navy Nehru jacket + tailored charcoal wool overcoat for freezing open-air venues.",
       "time": [
         "evening",
         "late_night"
@@ -3305,13 +3306,13 @@
     },
     {
       "id": "OUT-131",
-      "name": "Extreme cold office (beige high-neck + charcoal suit + puffer commute)",
+      "name": "Extreme cold office (dark-beige high-neck + charcoal suit + overcoat)",
       "items": [
         "LAY-017",
         "SHO-006",
         "LAY-015",
         "LAY-006",
-        "LAY-011",
+        "LAY-019",
         "ACC-002"
       ],
       "occasion": [
@@ -3324,7 +3325,7 @@
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Dark-beige high-neck inside charcoal suit, wearing your Garcia -5\u00b0C puffer on the cold commute.",
+      "notes": "Thermal + dark-beige turtleneck inside charcoal suit topped with a tailored charcoal wool overcoat.",
       "tempBand": "extreme"
     },
     {
@@ -3401,14 +3402,13 @@
     },
     {
       "id": "OUT-135",
-      "name": "Sub-zero smart-casual (beige high-neck + navy blazer + dark-indigo jeans + black inner)",
+      "name": "Extreme cold smart-casual (dark-beige high-neck + black leather jacket + dark jeans)",
       "items": [
         "LAY-017",
         "BOT-006",
         "SHO-002",
         "LAY-015",
-        "LAY-001",
-        "LAY-013",
+        "LAY-018",
         "ACC-002"
       ],
       "occasion": [
@@ -3421,20 +3421,20 @@
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Dark-beige turtleneck + Decathlon black inner + navy blazer + dark jeans and brown loafers.",
+      "notes": "Minimalist black leather caf\u00e9-racer jacket over dark-beige turtleneck, thermal, dark-indigo jeans and loafers.",
       "tempBand": "extreme"
     },
     {
       "id": "OUT-136",
-      "name": "Extreme cold smart-casual (red sweater + white Oxford + olive chino + black inner + puffer)",
+      "name": "Extreme cold smart-casual (white Oxford + red sweater + stone chino + navy wool jacket)",
       "items": [
         "TOP-004",
-        "BOT-005",
+        "BOT-004",
         "SHO-002",
         "LAY-015",
-        "LAY-011",
-        "LAY-013",
-        "LAY-016"
+        "LAY-016",
+        "LAY-020",
+        "ACC-002"
       ],
       "occasion": [
         "Smart Casual",
@@ -3445,19 +3445,19 @@
         "morning_day"
       ],
       "section": "Cold & Winter",
-      "notes": "Your red sweater over white Oxford and olive chinos with black Decathlon inner and Garcia puffer.",
+      "notes": "Crisp white Oxford + red round-neck sweater + stone chinos + structured navy wool jacket (clean red/navy/stone harmony).",
       "tempBand": "extreme"
     },
     {
       "id": "OUT-137",
-      "name": "Sub-zero smart-casual (navy polo + beige inner + navy blazer + tobacco chino)",
+      "name": "Extreme cold tailored (navy knit polo + navy blazer + tobacco chino + overcoat)",
       "items": [
         "TOP-008",
         "BOT-013",
         "SHO-002",
         "LAY-015",
         "LAY-001",
-        "LAY-014",
+        "LAY-019",
         "ACC-002"
       ],
       "occasion": [
@@ -3470,7 +3470,7 @@
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Thermal + navy knit polo + beige Decathlon inner under navy blazer with tobacco chinos.",
+      "notes": "Thermal + navy knit polo + unstructured navy blazer + tobacco chinos + charcoal wool overcoat.",
       "tempBand": "extreme"
     },
     {
@@ -3689,14 +3689,14 @@
     },
     {
       "id": "OUT-147",
-      "name": "Sub-zero winter wedding (ivory kurta + thermal + navy Nehru jacket + Garcia puffer)",
+      "name": "Extreme cold wedding (ivory kurta + navy Nehru jacket + charcoal overcoat)",
       "items": [
         "ETH-001",
         "ETH-002",
         "SHO-002",
         "LAY-015",
         "ETH-004",
-        "LAY-011"
+        "LAY-019"
       ],
       "occasion": [
         "Wedding / Ethnic"
@@ -3707,19 +3707,19 @@
         "late_night"
       ],
       "section": "Indian Ethnic",
-      "notes": "Thermal body warmer hidden under ivory kurta + navy Nehru jacket; keep Garcia puffer for open-air transit.",
+      "notes": "Thermal hidden under ivory kurta + navy Nehru jacket + tailored wool overcoat.",
       "tempBand": "extreme"
     },
     {
       "id": "OUT-148",
-      "name": "Extreme cold festive (navy kurta + thermal + beige inner + stone Nehru jacket)",
+      "name": "Extreme cold festive (navy kurta + stone Nehru jacket + charcoal overcoat)",
       "items": [
         "ETH-003",
         "ETH-002",
         "SHO-002",
         "LAY-015",
         "ETH-006",
-        "LAY-014"
+        "LAY-019"
       ],
       "occasion": [
         "Wedding / Ethnic"
@@ -3730,7 +3730,7 @@
         "late_night"
       ],
       "section": "Indian Ethnic",
-      "notes": "Invisible thermal + slim beige Decathlon inner layered cleanly under the stone Nehru jacket.",
+      "notes": "Thermal hidden under muted navy kurta + stone Nehru jacket + charcoal overcoat.",
       "tempBand": "extreme"
     },
     {
@@ -3758,14 +3758,13 @@
     },
     {
       "id": "OUT-150",
-      "name": "Cold festive (ivory kurta + thermal + beige high-neck/vest + navy Nehru jacket)",
+      "name": "Cold festive (ivory kurta + thermal + navy Nehru jacket + tan jutti)",
       "items": [
         "ETH-001",
         "ETH-002",
         "SHO-005",
         "LAY-015",
-        "ETH-004",
-        "LAY-010"
+        "ETH-004"
       ],
       "occasion": [
         "Wedding / Ethnic"
@@ -3776,7 +3775,7 @@
         "evening"
       ],
       "section": "Indian Ethnic",
-      "notes": "Thermal + dark-olive quilted liner hidden under navy Nehru jacket with tan juttis.",
+      "notes": "Clean ivory kurta and pyjama over hidden thermal body warmer with structured navy Nehru jacket.",
       "tempBand": "cold"
     },
     {
@@ -3805,14 +3804,14 @@
     },
     {
       "id": "OUT-152",
-      "name": "Extreme cold ethnic night (olive kurta + thermal + quilted vest + Monte Carlo / puffer)",
+      "name": "Extreme cold ethnic night (olive kurta + stone Nehru jacket + charcoal overcoat)",
       "items": [
         "ETH-005",
         "ETH-002",
         "SHO-002",
         "LAY-015",
-        "LAY-010",
-        "LAY-011"
+        "ETH-006",
+        "LAY-019"
       ],
       "occasion": [
         "Wedding / Ethnic"
@@ -3823,7 +3822,7 @@
         "late_night"
       ],
       "section": "Indian Ethnic",
-      "notes": "Thermal + quilted vest under kurta/outer white puffer for freezing late-night Baraat/outdoors.",
+      "notes": "Olive kurta + stone Nehru jacket + tailored charcoal wool overcoat over hidden thermal base.",
       "tempBand": "extreme"
     },
     {
@@ -5762,13 +5761,14 @@
     },
     {
       "id": "OUT-241",
-      "name": "Cold smart-casual (light-blue Oxford + navy merino + stone chino + Decathlon beige inner)",
+      "name": "Cold smart-casual (light-blue Oxford + navy merino + navy chino + navy wool jacket)",
       "items": [
         "TOP-005",
-        "BOT-004",
+        "BOT-012",
         "SHO-002",
         "LAY-007",
-        "LAY-014"
+        "LAY-020",
+        "ACC-002"
       ],
       "occasion": [
         "Smart Casual"
@@ -5780,7 +5780,7 @@
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+      "notes": "Tonal layered blues: light-blue Oxford + navy merino + navy wool jacket + brown loafers."
     },
     {
       "id": "OUT-242",
@@ -6272,14 +6272,14 @@
     },
     {
       "id": "OUT-265",
-      "name": "Sub-zero wedding (olive kurta + thermal + stone Nehru jacket + Garcia puffer transit)",
+      "name": "Extreme cold wedding (olive kurta + navy Nehru jacket + charcoal overcoat)",
       "items": [
         "ETH-005",
         "ETH-002",
         "SHO-002",
         "LAY-015",
-        "ETH-006",
-        "LAY-011"
+        "ETH-004",
+        "LAY-019"
       ],
       "occasion": [
         "Wedding / Ethnic"
@@ -6291,19 +6291,18 @@
         "evening"
       ],
       "section": "Indian Ethnic",
-      "notes": "Tailored for -5 to 4\u00b0C, freezing \u2014 balanced proportions and colour harmony."
+      "notes": "Deep olive kurta + navy Nehru jacket + tailored charcoal overcoat for sub-zero wedding lawns."
     },
     {
       "id": "OUT-266",
-      "name": "Sub-zero ethnic (ivory kurta + thermal + quilted vest + navy Nehru jacket + Garcia puffer)",
+      "name": "Extreme cold wedding (ivory kurta + stone Nehru jacket + charcoal overcoat)",
       "items": [
         "ETH-001",
         "ETH-002",
         "SHO-005",
         "LAY-015",
-        "ETH-004",
-        "LAY-010",
-        "LAY-011"
+        "ETH-006",
+        "LAY-019"
       ],
       "occasion": [
         "Wedding / Ethnic"
@@ -6315,7 +6314,7 @@
         "evening"
       ],
       "section": "Indian Ethnic",
-      "notes": "Tailored for -5 to 4\u00b0C, freezing \u2014 balanced proportions and colour harmony."
+      "notes": "Ivory kurta + stone-beige Nehru jacket + charcoal wool overcoat with tan juttis."
     },
     {
       "id": "OUT-267",
@@ -6408,14 +6407,13 @@
     },
     {
       "id": "OUT-271",
-      "name": "Cold festive (olive kurta + thermal + Decathlon beige inner + stone Nehru jacket)",
+      "name": "Cold festive (olive kurta + thermal + stone Nehru jacket + brown loafer)",
       "items": [
         "ETH-005",
         "ETH-002",
         "SHO-002",
         "LAY-015",
-        "ETH-006",
-        "LAY-014"
+        "ETH-006"
       ],
       "occasion": [
         "Wedding / Ethnic"
@@ -6427,7 +6425,7 @@
         "evening"
       ],
       "section": "Indian Ethnic",
-      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+      "notes": "Hidden thermal under olive cotton kurta + textured stone Nehru jacket + dark-brown loafers."
     },
     {
       "id": "OUT-272",
@@ -7049,6 +7047,227 @@
       ],
       "section": "Summer & Travel",
       "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-302",
+      "name": "Leather jacket + dark-beige high-neck + black jeans + Chelsea boot",
+      "items": [
+        "LAY-017",
+        "BOT-009",
+        "SHO-004",
+        "LAY-015",
+        "LAY-018",
+        "ACC-001"
+      ],
+      "occasion": [
+        "Date / Dinner",
+        "Nightlife / DJ",
+        "Casual / Everyday"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "tempBand": "extreme",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Classic elevated winter date/night outfit: camel turtleneck + black leather caf\u00e9-racer + black jeans + Chelsea boots."
+    },
+    {
+      "id": "OUT-303",
+      "name": "Leather jacket + ecru long-sleeve + mid-blue jeans + Jordan 1 Low",
+      "items": [
+        "TOP-020",
+        "BOT-014",
+        "SHO-007",
+        "LAY-015",
+        "LAY-018"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Casual / Everyday",
+        "Nightlife / DJ"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "tempBand": "extreme",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Black leather jacket over thermal + ecru long-sleeve tee + classic blue jeans + red/black Jordan 1 Lows."
+    },
+    {
+      "id": "OUT-304",
+      "name": "Leather jacket + charcoal merino + charcoal trouser + Chelsea boot",
+      "items": [
+        "LAY-003",
+        "BOT-001",
+        "SHO-004",
+        "LAY-018",
+        "ACC-001",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Date / Dinner",
+        "Nightlife / DJ",
+        "Smart Casual"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Monochrome tailoring meets edge: fine charcoal merino + tailored wool trousers + black leather jacket."
+    },
+    {
+      "id": "OUT-305",
+      "name": "Leather jacket + white Oxford + stone chino + brown loafer",
+      "items": [
+        "TOP-004",
+        "BOT-004",
+        "SHO-002",
+        "LAY-018",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Date / Dinner",
+        "Campus / Classes"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "High-low contrast: crisp white Oxford + stone chinos + minimalist black leather jacket."
+    },
+    {
+      "id": "OUT-306",
+      "name": "Overcoat + white poplin + navy suit + black derby (peak cold formal)",
+      "items": [
+        "TOP-001",
+        "SHO-001",
+        "LAY-015",
+        "LAY-004",
+        "LAY-008",
+        "LAY-019",
+        "ACC-001",
+        "ACC-004"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "tempBand": "extreme",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Boardroom-ready sub-zero tailoring: charcoal wool overcoat over navy suit, cardigan and white poplin."
+    },
+    {
+      "id": "OUT-307",
+      "name": "Overcoat + dark-beige high-neck + charcoal trouser + brown loafer",
+      "items": [
+        "LAY-017",
+        "BOT-001",
+        "SHO-002",
+        "LAY-015",
+        "LAY-019",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Corporate / Office",
+        "Date / Dinner",
+        "Smart Casual"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "tempBand": "extreme",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Quiet-luxury winter minimalism: camel turtleneck + charcoal wool trousers + charcoal wool overcoat."
+    },
+    {
+      "id": "OUT-308",
+      "name": "Navy wool jacket + red sweater + dark-indigo jeans + white sneaker",
+      "items": [
+        "LAY-016",
+        "BOT-006",
+        "SHO-003",
+        "LAY-015",
+        "LAY-020"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Casual / Everyday",
+        "Date / Dinner"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Rich navy wool jacket frames the red round-neck sweater cleanly with dark-indigo denim."
+    },
+    {
+      "id": "OUT-309",
+      "name": "Navy wool jacket + dark-beige high-neck + tobacco chino + brown loafer",
+      "items": [
+        "LAY-017",
+        "BOT-013",
+        "SHO-002",
+        "LAY-020",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Date / Dinner",
+        "Campus / Classes"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Warm earth-and-navy winter palette with tailored proportions."
+    },
+    {
+      "id": "OUT-310",
+      "name": "Leather jacket + black tee + black jeans + Jordan 1 Low",
+      "items": [
+        "TOP-011",
+        "BOT-009",
+        "SHO-007",
+        "LAY-018",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ",
+        "Casual / Everyday",
+        "Campus / Classes"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Sleek cool-evening staple: matte black leather jacket + black heavyweight tee + black jeans + Jordan 1 Low."
     }
   ],
   "selection_rules": {
