@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wardrobe-os-v9';
+const CACHE_NAME = 'wardrobe-os-v10';
 
 self.addEventListener('install', () => {
   self.skipWaiting();

@@ -2610,19 +2610,19 @@
     },
     {
       "id": "SHO-007",
-      "category": "high-top sneaker",
+      "category": "low-top sneaker",
       "group": "Footwear",
       "season": "all_season",
-      "name": "Jordan 1 Retro High (Red & Black)",
+      "name": "Jordan 1 Low (Red & Black)",
       "colour": "red/black",
       "alternatives": [
-        "Bred AJ1"
+        "Bred AJ1 Low"
       ],
-      "fit": "High-top sneaker with padded ankle collar; drape straight/relaxed trousers naturally over the collar\u2014avoid skinny cuffs tucked awkwardly.",
+      "fit": "Low-top leather sneaker; shows cleanly below straight-tapered jeans, chinos, drawstring trousers and above-knee shorts.",
       "fabric": "full-grain leather upper, rubber cupsole",
       "qty": 1,
       "visual": "phase1",
-      "style": "Bold red-and-black street/casual anchor; keep pants neutral (black, dark indigo, charcoal, stone) and echo red cleanly or keep the top monochrome.",
+      "style": "Versatile low-cut red/black statement sneaker; works year-round with black, indigo, charcoal, or stone bottoms\u2014including summer shorts.",
       "occasions": [
         "casual",
         "campus",
@@ -2645,6 +2645,8 @@
         "BOT-004",
         "BOT-006",
         "BOT-009",
+        "BOT-010",
+        "BOT-011",
         "CAS-001",
         "CAS-003",
         "CAS-006",

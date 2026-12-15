@@ -4615,7 +4615,7 @@
     },
     {
       "id": "OUT-198",
-      "name": "Jordan 1 Bred + black tee + black jeans + Garcia -5\u00b0C puffer",
+      "name": "Jordan 1 Low + black tee + black jeans + Garcia -5\u00b0C puffer",
       "items": [
         "TOP-011",
         "BOT-009",
@@ -4640,7 +4640,7 @@
     },
     {
       "id": "OUT-199",
-      "name": "Jordan 1 Bred + red sweater + black jeans + black inner",
+      "name": "Jordan 1 Low + red sweater + black jeans + black inner",
       "items": [
         "LAY-016",
         "BOT-009",
@@ -4663,7 +4663,7 @@
     },
     {
       "id": "OUT-200",
-      "name": "Jordan 1 Bred + dark-beige high-neck + dark jeans + Garcia puffer",
+      "name": "Jordan 1 Low + dark-beige high-neck + dark jeans + Garcia puffer",
       "items": [
         "LAY-017",
         "BOT-006",
@@ -4686,7 +4686,7 @@
     },
     {
       "id": "OUT-201",
-      "name": "Jordan 1 Bred + Monte Carlo red jacket + black tee + black jeans",
+      "name": "Jordan 1 Low + Monte Carlo red jacket + black tee + black jeans",
       "items": [
         "TOP-011",
         "BOT-009",
@@ -4710,7 +4710,7 @@
     },
     {
       "id": "OUT-202",
-      "name": "Jordan 1 Bred + grey sweatshirt + beige inner + black jeans",
+      "name": "Jordan 1 Low + grey sweatshirt + beige inner + black jeans",
       "items": [
         "TOP-010",
         "BOT-009",
@@ -4733,7 +4733,7 @@
     },
     {
       "id": "OUT-203",
-      "name": "Jordan 1 Bred + charcoal overshirt + ecru tee + dark-indigo jeans",
+      "name": "Jordan 1 Low + charcoal overshirt + ecru tee + dark-indigo jeans",
       "items": [
         "TOP-010",
         "BOT-006",
@@ -4756,7 +4756,7 @@
     },
     {
       "id": "OUT-204",
-      "name": "Jordan 1 Bred + grey tee + charcoal drawstring trouser",
+      "name": "Jordan 1 Low + grey tee + charcoal drawstring trouser",
       "items": [
         "TOP-017",
         "CAS-003",
@@ -4773,11 +4773,11 @@
         "evening"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Relaxed straight charcoal drawstring trousers drape neatly over the Jordan 1 high-top collar."
+      "notes": "Relaxed straight charcoal drawstring trousers sit cleanly above the low-cut Jordan 1 collar."
     },
     {
       "id": "OUT-205",
-      "name": "Jordan 1 Bred + black heavyweight tee + stone chino",
+      "name": "Jordan 1 Low + black heavyweight tee + stone chino",
       "items": [
         "TOP-011",
         "BOT-004",
@@ -4798,7 +4798,7 @@
     },
     {
       "id": "OUT-206",
-      "name": "Jordan 1 Bred + white heavyweight tee + black jeans",
+      "name": "Jordan 1 Low + white heavyweight tee + black jeans",
       "items": [
         "TOP-010",
         "BOT-009",
@@ -4821,7 +4821,7 @@
     },
     {
       "id": "OUT-207",
-      "name": "Jordan 1 Bred + navy heavyweight tee + dark-indigo jeans + Decathlon black inner",
+      "name": "Jordan 1 Low + navy heavyweight tee + dark-indigo jeans + Decathlon black inner",
       "items": [
         "TOP-018",
         "BOT-006",
@@ -4840,6 +4840,26 @@
       ],
       "section": "Cold & Winter",
       "notes": "Easy travel/campus layering with your black Decathlon jacket and Jordan 1s."
+    },
+    {
+      "id": "OUT-208",
+      "name": "Jordan 1 Low + black heavyweight tee + stone shorts",
+      "items": [
+        "TOP-011",
+        "BOT-011",
+        "SHO-007"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Travel / Commute"
+      ],
+      "weather": "25-36C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Low-cut Jordan 1s work cleanly with 6-inch tailored stone shorts and a matte black tee in warm weather."
     }
   ],
   "selection_rules": {
