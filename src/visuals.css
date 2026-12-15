@@ -89,12 +89,14 @@
 
 .quick-filters {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 6px;
   margin-bottom: 8px;
 }
 
 .quick-filters select {
+  width: 100%;
+  min-width: 0;
   padding: 8px 9px;
   font-size: 11px;
   border-radius: 10px;
@@ -106,7 +108,7 @@
 
 .extra-filters {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
   background: #ece9e0;
   padding: 10px;
@@ -115,12 +117,15 @@
 }
 
 .extra-filters label {
+  min-width: 0;
   font-size: 10px;
   font-weight: 700;
   color: #484b43;
 }
 
 .extra-filters select {
+  width: 100%;
+  min-width: 0;
   margin-top: 4px;
   padding: 8px 9px;
   font-size: 11px;
@@ -132,10 +137,13 @@
   justify-content: space-between;
   gap: 6px;
   margin-bottom: 12px;
+  min-width: 0;
 }
 
 .readiness-pills {
   display: flex;
+  flex: 1;
+  min-width: 0;
   gap: 6px;
   overflow-x: auto;
   scrollbar-width: none;
@@ -169,6 +177,7 @@
   align-items: center;
   gap: 8px;
   margin: 0 0 10px;
+  min-width: 0;
 }
 
 .palette-bar {
@@ -191,6 +200,8 @@
 }
 
 .palette-names {
+  min-width: 0;
+  flex: 1;
   font: 500 10px 'DM Mono', monospace;
   color: #6b6e65;
   white-space: nowrap;
@@ -202,6 +213,9 @@
 .visual-outfit-board {
   display: flex;
   flex-wrap: nowrap;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   gap: 7px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -221,7 +235,7 @@
   background: #f3ece1;
   border: 1px solid #e7e0d3;
   padding: 0;
-  flex: 0 0 96px;
+  flex: 0 0 88px;
   scroll-snap-align: start;
   display: flex;
   flex-direction: column;
@@ -316,6 +330,9 @@
 }
 
 .outfit-card-clean {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
   background: #fffefa;
   border: 1px solid #e5e1d7;
   padding: 13px 13px 12px;

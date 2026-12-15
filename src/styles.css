@@ -11,10 +11,14 @@
   box-sizing: border-box;
 }
 
+html,
 body {
   margin: 0;
+  padding: 0;
   background: #f5f3ee;
   -webkit-tap-highlight-color: transparent;
+  overflow-x: clip;
+  width: 100%;
 }
 
 button,
@@ -24,10 +28,12 @@ input {
 }
 
 .app-shell {
+  width: 100%;
   max-width: 720px;
   margin: auto;
   min-height: 100dvh;
   padding: calc(18px + env(safe-area-inset-top)) 16px calc(96px + env(safe-area-inset-bottom));
+  overflow-x: clip;
 }
 
 header {
@@ -134,7 +140,7 @@ header {
 
 .metric-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 9px;
   margin: 14px 0;
 }
@@ -185,7 +191,7 @@ header {
 
 .outfit-preview {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
 }
 
@@ -218,6 +224,8 @@ header {
 
 .screen {
   animation: enter 0.22s ease;
+  width: 100%;
+  min-width: 0;
 }
 
 .page-head {
@@ -268,11 +276,12 @@ select {
 
 .catalogue-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 11px;
 }
 
 .item-card {
+  min-width: 0;
   background: #fffefa;
   border: 1px solid #e5e2d8;
   border-radius: 16px;
@@ -358,7 +367,10 @@ select {
 
 .outfit-results {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
+  width: 100%;
+  min-width: 0;
 }
 
 .outfit-card {
@@ -402,6 +414,7 @@ select {
 
 .buy-list {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
 }
 
