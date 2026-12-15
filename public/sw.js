@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wardrobe-os-v18';
+const CACHE_NAME = 'wardrobe-os-v19';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
@@ -22,8 +22,10 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
           return res;
         })
         .catch(() => caches.match(request))

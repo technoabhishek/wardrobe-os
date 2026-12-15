@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ChangeEvent } from 'react'
+import { Component, useEffect, useMemo, useState, type ChangeEvent, type ReactNode } from 'react'
 import catalogueData from '../data/wardrobe-catalogue.json'
 import outfitData from '../data/outfit-library.json'
 import {
@@ -146,17 +146,6 @@ function itemSlot(id: string, allItems: string[]): 'Top' | 'Bottom' | 'Shoes' | 
   return getVisualSlot(id, allItems)
 }
 
-function loadInitialSwaps(): Record<string, Record<string, string>> {
-  try {
-    const raw = localStorage.getItem('wardrobe-outfit-swaps')
-    if (!raw) return {}
-    const parsed = JSON.parse(raw)
-    return parsed && typeof parsed === 'object' ? parsed : {}
-  } catch {
-    return {}
-  }
-}
-
 const statusLabel: Record<Status, string> = {
   owned: 'Owned',
   missing: 'Missing',
@@ -178,14 +167,65 @@ const seasonLabel: Record<string, string> = {
   rainy: 'Rainy (low need)',
 }
 
+function isPlainObject(v: unknown): v is Record<string, unknown> {
+  return Boolean(v) && typeof v === 'object' && !Array.isArray(v)
+}
+
 function loadInitialStatuses(): Record<string, Status> {
   try {
     const raw = localStorage.getItem('wardrobe-statuses')
     if (!raw) return { ...STARTER_OWNED }
-    const saved = JSON.parse(raw) as Record<string, Status>
-    return { ...STARTER_OWNED, ...saved }
+    const saved = JSON.parse(raw)
+    if (!isPlainObject(saved)) return { ...STARTER_OWNED }
+    return { ...STARTER_OWNED, ...(saved as Record<string, Status>) }
   } catch {
     return { ...STARTER_OWNED }
+  }
+}
+
+function loadInitialSwaps(): Record<string, Record<string, string>> {
+  try {
+    const raw = localStorage.getItem('wardrobe-outfit-swaps')
+    if (!raw) return {}
+    const parsed = JSON.parse(raw)
+    if (!isPlainObject(parsed)) return {}
+    const clean: Record<string, Record<string, string>> = {}
+    for (const [k, v] of Object.entries(parsed)) {
+      if (isPlainObject(v)) clean[k] = v as Record<string, string>
+    }
+    return clean
+  } catch {
+    return {}
+  }
+}
+
+class TabErrorBoundary extends Component<
+  { children: ReactNode; onReset: () => void },
+  { hasError: boolean }
+> {
+  state = { hasError: false }
+  static getDerivedStateFromError() {
+    return { hasError: true }
+  }
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div className="empty" style={{ marginTop: 12 }}>
+          <p>Couldn&apos;t render this view cleanly.</p>
+          <button
+            type="button"
+            className="secondary-action"
+            onClick={() => {
+              this.setState({ hasError: false })
+              this.props.onReset()
+            }}
+          >
+            Reset view
+          </button>
+        </div>
+      )
+    }
+    return this.props.children
   }
 }
 
@@ -482,6 +522,7 @@ export default function App() {
   const [buyGroup, setBuyGroup] = useState('all')
   const [buySeason, setBuySeason] = useState<SeasonFilter>('all')
   const [showMoreFilters, setShowMoreFilters] = useState(false)
+  const [visibleLimit, setVisibleLimit] = useState(24)
   const [inspectContext, setInspectContext] = useState<{
     item: Item
     outfitId?: string
@@ -619,15 +660,21 @@ export default function App() {
     })
   }
 
+  useEffect(() => {
+    setVisibleLimit(24)
+  }, [outfitSection, occasion, weather, timeOfDay, topColour, selectedId, readiness])
+
   const baseOutfits = useMemo(
     () =>
       outfitData.outfits
         .map(outfit => {
-          const swaps = outfitSwaps[outfit.id] ?? {}
-          const swappedEntries = outfit.items.map(origId => ({
-            origId,
-            activeId: swaps[origId] ?? origId,
-          }))
+          const rawSwaps = outfitSwaps[outfit.id]
+          const swaps = isPlainObject(rawSwaps) ? rawSwaps : {}
+          const swappedEntries = outfit.items.map(origId => {
+            const candidate = swaps[origId]
+            const activeId = typeof candidate === 'string' && itemMap.has(candidate) ? candidate : origId
+            return { origId, activeId }
+          })
           const orderedIds = sortOutfitItemsForDisplay(swappedEntries.map(e => e.activeId))
           const origByActive = new Map(swappedEntries.map(e => [e.activeId, e.origId]))
           const attractiveness = computeAttractivenessScore(outfit, orderedIds, itemMap)
@@ -991,6 +1038,19 @@ export default function App() {
       )}
 
       {screen === 'outfits' && (
+        <TabErrorBoundary
+          onReset={() => {
+            setOutfitSection('all')
+            setOccasion('any')
+            setWeather('any')
+            setTimeOfDay('any')
+            setTopColour('any')
+            setSelectedId('all')
+            setReadiness('all')
+            setVisibleLimit(24)
+            setOutfitSwaps({})
+          }}
+        >
         <section className="screen">
           <div className="outfits-head">
             <div>
@@ -1129,7 +1189,7 @@ export default function App() {
             )}
           </div>
 
-          {topColour !== 'any' && (
+          {topColour !== 'any' && TOP_COLOUR_GUIDE[topColour] && (
             <div className="colour-guide-card">
               <div className="colour-guide-row" style={{ marginTop: 0 }}>
                 <b>Bottoms:</b>
@@ -1157,7 +1217,7 @@ export default function App() {
 
           <div className="outfit-results">
             {outfitResults.length ? (
-              outfitResults.map(({ outfit, effectiveItems, origByActive, hasSwaps, missing, ownedCount }) => {
+              outfitResults.slice(0, visibleLimit).map(({ outfit, effectiveItems, origByActive, hasSwaps, missing, ownedCount }) => {
                 const ready = missing.length === 0
                 return (
                   <article className="outfit-card-clean" key={outfit.id}>
@@ -1195,13 +1255,13 @@ export default function App() {
                     </div>
 
                     <div className="visual-outfit-board">
-                      {effectiveItems.map(id => {
+                      {effectiveItems.map((id, idx) => {
                         const item = itemMap.get(id)
                         if (!item) return null
                         const origId = origByActive.get(id) ?? id
                         return (
                           <VisualPiece
-                            key={`${id}-${origId}`}
+                            key={`${id}-${origId}-${idx}`}
                             item={item}
                             slot={itemSlot(id, effectiveItems)}
                             status={statusOf(id)}
@@ -1234,7 +1294,29 @@ export default function App() {
               </div>
             )}
           </div>
+
+          {outfitResults.length > visibleLimit && (
+            <div className="load-more-bar">
+              <button
+                type="button"
+                className="primary-action"
+                style={{ marginTop: 0 }}
+                onClick={() => setVisibleLimit(n => n + 24)}
+              >
+                Show 24 more ({outfitResults.length - visibleLimit} left)
+              </button>
+              <button
+                type="button"
+                className="secondary-action"
+                style={{ marginTop: 0 }}
+                onClick={() => setVisibleLimit(outfitResults.length)}
+              >
+                Show all ({outfitResults.length})
+              </button>
+            </div>
+          )}
         </section>
+        </TabErrorBoundary>
       )}
 
       {screen === 'buy' && (

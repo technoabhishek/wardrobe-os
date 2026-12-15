@@ -1080,3 +1080,10 @@
   font: 700 10.5px 'Manrope', sans-serif;
   flex: 0 0 auto;
 }
+
+.load-more-bar {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 8px;
+  margin-top: 14px;
+}
