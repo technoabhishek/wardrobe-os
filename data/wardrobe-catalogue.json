@@ -2033,6 +2033,59 @@
       ]
     },
     {
+      "id": "BOT-015",
+      "category": "jean",
+      "group": "Bottoms & Shorts",
+      "season": "all_season",
+      "everyday": true,
+      "name": "Washed blue-green straight jean",
+      "colour": "washed blue-green",
+      "alternatives": [
+        "vintage teal-grey wash"
+      ],
+      "fit": "trouser_straight",
+      "fabric": "100% cotton relaxed-straight vintage-wash denim",
+      "qty": 1,
+      "visual": "phase3",
+      "style": "Owned relaxed-straight washed denim; pairs cleanly with crisp white/ecru tees, sky-blue knit polo, dark beige high-neck, black leather/inner layers, maroon flannel, white sneakers and black Chelsea boots.",
+      "occasions": [
+        "casual",
+        "campus",
+        "travel",
+        "date night",
+        "nightlife"
+      ],
+      "brands": [
+        "Owned (User Wardrobe)"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "TOP-004",
+        "TOP-010",
+        "TOP-011",
+        "TOP-017",
+        "TOP-019",
+        "TOP-020",
+        "TOP-024",
+        "TOP-025",
+        "LAY-011",
+        "LAY-013",
+        "LAY-014",
+        "LAY-017",
+        "LAY-018",
+        "LAY-019",
+        "SHO-002",
+        "SHO-003",
+        "SHO-004",
+        "CAS-005"
+      ],
+      "avoid": "corporate formal offices, bright red jackets/sneakers or same-tone green tees",
+      "sources": [
+        "phase3"
+      ]
+    },
+    {
       "id": "CAS-008",
       "category": "casual trouser",
       "group": "Bottoms & Shorts",

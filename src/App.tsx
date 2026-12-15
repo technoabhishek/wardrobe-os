@@ -47,6 +47,7 @@ const STARTER_OWNED: Record<string, Status> = {
   'TOP-025': 'owned', // Sky-blue knitted polo
   'TOP-026': 'owned', // Red & white knitted polo (Snitch)
   'ACC-005': 'owned', // Apple Watch Rose Gold (Black & White Straps)
+  'BOT-015': 'owned', // Washed blue-green straight jean
 }
 
 const FIT_SHORT_LABEL: Record<string, string> = {
@@ -104,6 +105,7 @@ const ITEM_HEX: Record<string, string> = {
   'BOT-012': '#223046',
   'BOT-013': '#99744d',
   'BOT-014': '#4a6a92',
+  'BOT-015': '#566f6c',
   'LAY-001': '#1f2d42',
   'LAY-002': '#5d6742',
   'LAY-003': '#3f4244',

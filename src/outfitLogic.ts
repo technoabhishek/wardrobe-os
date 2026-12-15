@@ -10,6 +10,7 @@ type ColourTone =
   | 'ivory'
   | 'light_blue'
   | 'mid_blue'
+  | 'slate_teal'
   | 'navy'
   | 'indigo'
   | 'charcoal'
@@ -75,6 +76,7 @@ const CATEGORY_TONE_BY_ID: Record<string, ColourTone> = {
   'BOT-012': 'navy',
   'BOT-013': 'beige',
   'BOT-014': 'mid_blue',
+  'BOT-015': 'slate_teal',
   'LAY-001': 'navy',
   'LAY-002': 'olive',
   'LAY-003': 'charcoal',
@@ -126,7 +128,7 @@ const CATEGORY_TONE_BY_ID: Record<string, ColourTone> = {
 }
 
 const LIGHT_TONES = new Set<ColourTone>(['white', 'ivory', 'light_blue', 'pink', 'stone', 'beige', 'grey'])
-const DARK_TONES = new Set<ColourTone>(['navy', 'indigo', 'charcoal', 'black', 'brown', 'green', 'maroon'])
+const DARK_TONES = new Set<ColourTone>(['navy', 'indigo', 'charcoal', 'black', 'brown', 'green', 'maroon', 'slate_teal'])
 
 function itemTone(id: string): ColourTone {
   return CATEGORY_TONE_BY_ID[id] ?? 'grey'
@@ -246,12 +248,23 @@ function pairContrastAndSynergy(topTone: ColourTone, botTone: ColourTone): numbe
     score -= 18
   } else if ((topTone === 'red' || topTone === 'maroon') && (botTone === 'olive' || botTone === 'green')) {
     score -= 24
+  } else if ((topTone === 'red' || topTone === 'green') && botTone === 'slate_teal') {
+    score -= 18
   } else {
     score += 4
   }
 
   const key = `${topTone}+${botTone}`
   const researchedCombos = new Set([
+    'white+slate_teal',
+    'ivory+slate_teal',
+    'light_blue+slate_teal',
+    'beige+slate_teal',
+    'charcoal+slate_teal',
+    'black+slate_teal',
+    'grey+slate_teal',
+    'maroon+slate_teal',
+    'brown+slate_teal',
     'green+stone',
     'green+black',
     'green+indigo',
@@ -365,6 +378,10 @@ function trouserShoeBeltScore(
     if (shoeId === 'SHO-002' || shoeId === 'SHO-006') score += 14
     else if (isBlackLeatherShoe) score += isFormal ? 14 : 10
     else if (shoeId === 'SHO-003' || shoeId === 'CAS-005' || shoeId === 'SHO-007') score += 10
+  } else if (bTone === 'slate_teal') {
+    if (shoeId === 'SHO-003' || shoeId === 'CAS-005' || shoeId === 'SHO-004') score += 14
+    else if (shoeId === 'SHO-002' || shoeId === 'SHO-006') score += 8
+    else if (shoeId === 'SHO-001' || shoeId === 'SHO-007') score -= 18
   }
 
   // Suede/tan juttis best with ethnic ivory/olive/navy
