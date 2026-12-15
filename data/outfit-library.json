@@ -2537,6 +2537,63 @@
       "occasion": [
         "Campus / Classes"
       ],
+      "tempBand": "extreme",
+      "weather": "-5 to 4°C, extreme cold",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Maroon & Cream Flannel, Garcia White Puffer & Black Jean",
+      "items": [
+        "TOP-024",
+        "BOT-009",
+        "SHO-003",
+        "LAY-015",
+        "LAY-011"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Owned maroon-cream flannel + white puffer + black jean cleanly balanced."
+    },
+    {
+      "id": "OUT-093",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "tempBand": "extreme",
+      "weather": "-5 to 4°C, extreme cold",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Green Bluorng Tee, Black Inner, White Puffer & Black Jean",
+      "items": [
+        "TOP-023",
+        "BOT-009",
+        "SHO-003",
+        "LAY-015",
+        "LAY-013",
+        "LAY-011"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Owned Bluorng green tee layered warmly under monochrome black/white outer."
+    },
+    {
+      "id": "OUT-094",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Campus / Classes"
+      ],
       "tempBand": "cold",
       "weather": "5 to 15°C, Delhi winter",
       "time": [
@@ -2560,7 +2617,7 @@
       "notes": "Minimal Bred palette: red, black, and white midsoles only."
     },
     {
-      "id": "OUT-093",
+      "id": "OUT-095",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2587,7 +2644,7 @@
       "notes": "Heritage denim + white tee lets the red jacket stay crisp."
     },
     {
-      "id": "OUT-094",
+      "id": "OUT-096",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2614,7 +2671,7 @@
       "notes": "Warm camel-beige tonal knit & inner over dark indigo."
     },
     {
-      "id": "OUT-095",
+      "id": "OUT-097",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2641,7 +2698,7 @@
       "notes": "Warm beige fleece vest/jacket over classic grey sweatshirt."
     },
     {
-      "id": "OUT-096",
+      "id": "OUT-098",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2668,7 +2725,7 @@
       "notes": "Horizontal plaid check adds chest width for 178cm/65kg build."
     },
     {
-      "id": "OUT-097",
+      "id": "OUT-099",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2695,7 +2752,7 @@
       "notes": "Rugged mid-wash denim + sharp black leather jacket."
     },
     {
-      "id": "OUT-098",
+      "id": "OUT-100",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2723,7 +2780,63 @@
       "notes": "Earthy campus palette: olive + navy + stone."
     },
     {
-      "id": "OUT-099",
+      "id": "OUT-101",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "tempBand": "cold",
+      "weather": "5 to 15°C, Delhi winter",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Maroon-Cream Flannel, Black Inner & Black Jean",
+      "items": [
+        "TOP-024",
+        "BOT-009",
+        "SHO-007",
+        "LAY-013"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Buttoned maroon check over black jeans echoes Bred sneakers subtly."
+    },
+    {
+      "id": "OUT-102",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "tempBand": "cold",
+      "weather": "5 to 15°C, Delhi winter",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Sky-Blue Knitted Polo, Navy Merino & Charcoal Trouser",
+      "items": [
+        "TOP-025",
+        "BOT-001",
+        "SHO-002",
+        "LAY-007",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Crisp knit collar layered smoothly under fine navy merino."
+    },
+    {
+      "id": "OUT-103",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2750,7 +2863,7 @@
       "notes": "Clean Scandi minimal 3-tone combo for 18C mornings."
     },
     {
-      "id": "OUT-100",
+      "id": "OUT-104",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2777,7 +2890,7 @@
       "notes": "Double-blue heritage texture without dark/heavy layers."
     },
     {
-      "id": "OUT-101",
+      "id": "OUT-105",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2804,7 +2917,7 @@
       "notes": "Neutral charcoal & indigo pops Jordan 1 Bred sneakers."
     },
     {
-      "id": "OUT-102",
+      "id": "OUT-106",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2831,7 +2944,7 @@
       "notes": "Crisp contrast between navy fleece and stone chinos."
     },
     {
-      "id": "OUT-103",
+      "id": "OUT-107",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2858,7 +2971,7 @@
       "notes": "Relaxed campus earth tones with clean white sneakers."
     },
     {
-      "id": "OUT-104",
+      "id": "OUT-108",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2885,7 +2998,7 @@
       "notes": "Fine charcoal knit elevates Bred lows cleanly for lectures."
     },
     {
-      "id": "OUT-105",
+      "id": "OUT-109",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2913,7 +3026,61 @@
       "notes": "Lightweight sleeveless quilt keeps core warm in breezy halls."
     },
     {
-      "id": "OUT-106",
+      "id": "OUT-110",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "tempBand": "cool",
+      "weather": "15 to 22°C, mild cool",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Maroon & Cream Flannel, Ecru Tee & Dark Indigo Jean",
+      "items": [
+        "TOP-024",
+        "BOT-006",
+        "SHO-003",
+        "ACC-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Rich burgundy check worn open over clean ecru tee & straight indigo."
+    },
+    {
+      "id": "OUT-111",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "tempBand": "cool",
+      "weather": "15 to 22°C, mild cool",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Green Bluorng Tee, Charcoal Hoodie & Charcoal Jean",
+      "items": [
+        "TOP-023",
+        "BOT-001",
+        "SHO-003",
+        "CAS-007"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Statement forest green tee framed by charcoal zip hoodie & white soles."
+    },
+    {
+      "id": "OUT-112",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2940,7 +3107,7 @@
       "notes": "Minimalist staple formula with zero logos."
     },
     {
-      "id": "OUT-107",
+      "id": "OUT-113",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2967,7 +3134,7 @@
       "notes": "Balanced dark-top/light-chino classroom look."
     },
     {
-      "id": "OUT-108",
+      "id": "OUT-114",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -2994,7 +3161,7 @@
       "notes": "Structured polo collar elevates everyday denim."
     },
     {
-      "id": "OUT-109",
+      "id": "OUT-115",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3021,7 +3188,7 @@
       "notes": "Monochrome grey + black lets red/black Breds shine."
     },
     {
-      "id": "OUT-110",
+      "id": "OUT-116",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3048,7 +3215,7 @@
       "notes": "Warm tobacco chino pairs brightly with crisp blue Oxford."
     },
     {
-      "id": "OUT-111",
+      "id": "OUT-117",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3075,7 +3242,7 @@
       "notes": "All-day walking comfort between campus blocks."
     },
     {
-      "id": "OUT-112",
+      "id": "OUT-118",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3102,7 +3269,88 @@
       "notes": "Earthy olive + navy + white sneaker 3-colour trio."
     },
     {
-      "id": "OUT-113",
+      "id": "OUT-119",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "tempBand": "normal",
+      "weather": "22 to 28°C, normal",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Green Bluorng Tee, Stone Chino & White Sneaker",
+      "items": [
+        "TOP-023",
+        "BOT-004",
+        "SHO-003",
+        "ACC-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Clean forest green + stone contrast for everyday lectures."
+    },
+    {
+      "id": "OUT-120",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "tempBand": "normal",
+      "weather": "22 to 28°C, normal",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Sky-Blue Knitted Polo, Navy Chino & White Sneaker",
+      "items": [
+        "TOP-025",
+        "BOT-012",
+        "SHO-003",
+        "ACC-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Light-to-dark analogous blue knit & chino with minimal sneakers."
+    },
+    {
+      "id": "OUT-121",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "tempBand": "normal",
+      "weather": "22 to 28°C, normal",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Red & White Snitch Knit Polo, Black Jean & Jordan 1 Bred",
+      "items": [
+        "TOP-026",
+        "BOT-009",
+        "SHO-007",
+        "ACC-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Snitch colourblock red/white knit links straight to Jordan 1 Bred."
+    },
+    {
+      "id": "OUT-122",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3129,7 +3377,7 @@
       "notes": "Breathable linen keeps sweat marks down in lecture halls."
     },
     {
-      "id": "OUT-114",
+      "id": "OUT-123",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3156,7 +3404,7 @@
       "notes": "Airy sky tones suited for 35C afternoons."
     },
     {
-      "id": "OUT-115",
+      "id": "OUT-124",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3183,7 +3431,7 @@
       "notes": "Full linen airflow with earthy tonal contrast."
     },
     {
-      "id": "OUT-116",
+      "id": "OUT-125",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3210,7 +3458,7 @@
       "notes": "Camp-collar summer drape without overheating."
     },
     {
-      "id": "OUT-117",
+      "id": "OUT-126",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3237,7 +3485,7 @@
       "notes": "Dark sweat-hiding tee over breathable light stone."
     },
     {
-      "id": "OUT-118",
+      "id": "OUT-127",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3264,7 +3512,7 @@
       "notes": "Breezy textured cotton polo smart enough for seminar days."
     },
     {
-      "id": "OUT-119",
+      "id": "OUT-128",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3291,7 +3539,7 @@
       "notes": "Polished warm-weather shorts outfit on non-formal days."
     },
     {
-      "id": "OUT-120",
+      "id": "OUT-129",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3318,7 +3566,7 @@
       "notes": "Monsoon campus staple: waterproof shell + puddle-safe grey kicks."
     },
     {
-      "id": "OUT-121",
+      "id": "OUT-130",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3345,7 +3593,7 @@
       "notes": "Dark-on-dark hides rain splashes completely."
     },
     {
-      "id": "OUT-122",
+      "id": "OUT-131",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3372,7 +3620,7 @@
       "notes": "Breathable synthetic-friendly drape dries fast after drizzle."
     },
     {
-      "id": "OUT-123",
+      "id": "OUT-132",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3399,7 +3647,7 @@
       "notes": "Cuffed navy chino + structured polo stays tidy indoors."
     },
     {
-      "id": "OUT-124",
+      "id": "OUT-133",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3426,7 +3674,7 @@
       "notes": "Light quick-dry drawstring trouser for heavy monsoon classes."
     },
     {
-      "id": "OUT-125",
+      "id": "OUT-134",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3453,7 +3701,7 @@
       "notes": "Lightweight wind & spray block over fast-drying bottoms."
     },
     {
-      "id": "OUT-126",
+      "id": "OUT-135",
       "section": "Campus & Everyday",
       "occasion": [
         "Campus / Classes"
@@ -3480,7 +3728,7 @@
       "notes": "Weatherproof dark boot keeps feet completely dry."
     },
     {
-      "id": "OUT-127",
+      "id": "OUT-136",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3509,7 +3757,7 @@
       "notes": "High-contrast monochrome winter uniform in black, charcoal & white."
     },
     {
-      "id": "OUT-128",
+      "id": "OUT-137",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3537,7 +3785,7 @@
       "notes": "Warm navy wool over red knit balances dark indigo cleanly."
     },
     {
-      "id": "OUT-129",
+      "id": "OUT-138",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3565,7 +3813,7 @@
       "notes": "Cozy relaxed errands outfit capped at 3 clean colours."
     },
     {
-      "id": "OUT-130",
+      "id": "OUT-139",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3593,7 +3841,7 @@
       "notes": "Cream, camel, and black — crisp winter colour harmony."
     },
     {
-      "id": "OUT-131",
+      "id": "OUT-140",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3622,7 +3870,7 @@
       "notes": "Warm greyscale layered street comfort for early Delhi mornings."
     },
     {
-      "id": "OUT-132",
+      "id": "OUT-141",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3650,7 +3898,7 @@
       "notes": "Soft grey drawstring + red sweater + matte black outer."
     },
     {
-      "id": "OUT-133",
+      "id": "OUT-142",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3678,7 +3926,7 @@
       "notes": "Tonal navy cold-morning errands with grey walking sneakers."
     },
     {
-      "id": "OUT-134",
+      "id": "OUT-143",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3705,7 +3953,7 @@
       "notes": "Fresh off-white puffer brightens classic mid-wash denim."
     },
     {
-      "id": "OUT-135",
+      "id": "OUT-144",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3732,7 +3980,7 @@
       "notes": "Statement red outer balanced purely with black & charcoal."
     },
     {
-      "id": "OUT-136",
+      "id": "OUT-145",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3759,7 +4007,7 @@
       "notes": "Effortless tonal coffee run in navy & warm beige."
     },
     {
-      "id": "OUT-137",
+      "id": "OUT-146",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3786,7 +4034,7 @@
       "notes": "Clean black-white base with subtle Bred red sneaker hit."
     },
     {
-      "id": "OUT-138",
+      "id": "OUT-147",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3813,7 +4061,7 @@
       "notes": "Monochrome beige-and-grey everyday ease."
     },
     {
-      "id": "OUT-139",
+      "id": "OUT-148",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3839,7 +4087,7 @@
       "notes": "Classic blue denim + crisp white sneakers tame vibrant red."
     },
     {
-      "id": "OUT-140",
+      "id": "OUT-149",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3866,7 +4114,7 @@
       "notes": "Relaxed weekend monochrome without looking sloppy."
     },
     {
-      "id": "OUT-141",
+      "id": "OUT-150",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3892,7 +4140,7 @@
       "notes": "Coordinated tonal navy lounge-to-errand capsule."
     },
     {
-      "id": "OUT-142",
+      "id": "OUT-151",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3918,7 +4166,7 @@
       "notes": "Soft grey and matte olive with fresh white leather."
     },
     {
-      "id": "OUT-143",
+      "id": "OUT-152",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3945,7 +4193,7 @@
       "notes": "Relaxed weekend coffee and grocery uniform."
     },
     {
-      "id": "OUT-144",
+      "id": "OUT-153",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3972,7 +4220,7 @@
       "notes": "Warm open flannel over clean crewneck tee."
     },
     {
-      "id": "OUT-145",
+      "id": "OUT-154",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -3998,7 +4246,7 @@
       "notes": "Clean heavy long-sleeve lets low-cut Breds anchor the fit."
     },
     {
-      "id": "OUT-146",
+      "id": "OUT-155",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4023,7 +4271,7 @@
       "notes": "Clean home-to-errand loungewear option."
     },
     {
-      "id": "OUT-147",
+      "id": "OUT-156",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4050,7 +4298,7 @@
       "notes": "Crisp contrast between stone, ecru, and matte olive."
     },
     {
-      "id": "OUT-148",
+      "id": "OUT-157",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4076,7 +4324,7 @@
       "notes": "Timeless relaxed denim and heavyweight cotton tee."
     },
     {
-      "id": "OUT-149",
+      "id": "OUT-158",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4102,7 +4350,7 @@
       "notes": "Soft earth tones ideal for sunny 25C days."
     },
     {
-      "id": "OUT-150",
+      "id": "OUT-159",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4128,7 +4376,7 @@
       "notes": "Comfortable daily uniform with clean taper."
     },
     {
-      "id": "OUT-151",
+      "id": "OUT-160",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4154,7 +4402,7 @@
       "notes": "Relaxed silhouette that still looks sharp in public."
     },
     {
-      "id": "OUT-152",
+      "id": "OUT-161",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4180,7 +4428,7 @@
       "notes": "Textured cotton polo elevates quick errand runs."
     },
     {
-      "id": "OUT-153",
+      "id": "OUT-162",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4206,7 +4454,7 @@
       "notes": "Rich dark-top + warm-tan bottom pairing."
     },
     {
-      "id": "OUT-154",
+      "id": "OUT-163",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4232,7 +4480,7 @@
       "notes": "Dark denim base makes Bred sneakers the sole pop."
     },
     {
-      "id": "OUT-155",
+      "id": "OUT-164",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4258,7 +4506,7 @@
       "notes": "Crisp tailored shorts pairing for 36C errands."
     },
     {
-      "id": "OUT-156",
+      "id": "OUT-165",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4284,7 +4532,7 @@
       "notes": "Earthy sage + stone shorts keeps cool cleanly."
     },
     {
-      "id": "OUT-157",
+      "id": "OUT-166",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4310,7 +4558,7 @@
       "notes": "Walkable breathable casual summer formula."
     },
     {
-      "id": "OUT-158",
+      "id": "OUT-167",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4336,7 +4584,7 @@
       "notes": "Relaxed collar beats basic crewnecks in weekend heat."
     },
     {
-      "id": "OUT-159",
+      "id": "OUT-168",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4362,7 +4610,7 @@
       "notes": "Long-pant airflow when shorts aren’t preferred."
     },
     {
-      "id": "OUT-160",
+      "id": "OUT-169",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4388,7 +4636,7 @@
       "notes": "Minimal neutral top & shorts ground red low-tops."
     },
     {
-      "id": "OUT-161",
+      "id": "OUT-170",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4414,7 +4662,85 @@
       "notes": "Rolled-sleeve linen over crisp tailored stone shorts."
     },
     {
-      "id": "OUT-162",
+      "id": "OUT-171",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Casual / Everyday"
+      ],
+      "tempBand": "summer",
+      "weather": "28 to 38°C, hot & humid",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Green Bluorng Tee, Tailored Stone Short & White Sneaker",
+      "items": [
+        "TOP-023",
+        "BOT-011",
+        "SHO-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Relaxed forest green tee + crisp stone shorts for summer errands."
+    },
+    {
+      "id": "OUT-172",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Casual / Everyday"
+      ],
+      "tempBand": "summer",
+      "weather": "28 to 38°C, hot & humid",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Red & White Snitch Knit Polo, Navy Short & White Sneaker",
+      "items": [
+        "TOP-026",
+        "BOT-010",
+        "SHO-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Tailored navy shorts frame bold red-white knit cleanly."
+    },
+    {
+      "id": "OUT-173",
+      "section": "Campus & Everyday",
+      "occasion": [
+        "Casual / Everyday"
+      ],
+      "tempBand": "summer",
+      "weather": "28 to 38°C, hot & humid",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Sky-Blue Knitted Polo, Stone Short & White Sneaker",
+      "items": [
+        "TOP-025",
+        "BOT-011",
+        "SHO-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Breezy sky blue + cream-stone smart summer weekend look."
+    },
+    {
+      "id": "OUT-174",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4441,7 +4767,7 @@
       "notes": "Puddle-proof shorts + dark walking sneakers + shell."
     },
     {
-      "id": "OUT-163",
+      "id": "OUT-175",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4468,7 +4794,7 @@
       "notes": "Quick-dry drawstring keeps ankles clear of mud."
     },
     {
-      "id": "OUT-164",
+      "id": "OUT-176",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4495,7 +4821,7 @@
       "notes": "Rolled navy chino hides splashes cleanly."
     },
     {
-      "id": "OUT-165",
+      "id": "OUT-177",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4522,7 +4848,7 @@
       "notes": "Training shoe grip + dark shorts for sudden downpours."
     },
     {
-      "id": "OUT-166",
+      "id": "OUT-178",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4549,7 +4875,7 @@
       "notes": "Dark indigo/black jeans + weather-safe boots."
     },
     {
-      "id": "OUT-167",
+      "id": "OUT-179",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4576,7 +4902,7 @@
       "notes": "Earth-tone top under packable navy shell."
     },
     {
-      "id": "OUT-168",
+      "id": "OUT-180",
       "section": "Campus & Everyday",
       "occasion": [
         "Casual / Everyday"
@@ -4603,7 +4929,7 @@
       "notes": "Water-shedding synthetic zip jacket for casual errands."
     },
     {
-      "id": "OUT-169",
+      "id": "OUT-181",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4632,7 +4958,7 @@
       "notes": "Warmest transit stack: stretch drawstring + 3 light layers."
     },
     {
-      "id": "OUT-170",
+      "id": "OUT-182",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4660,7 +4986,7 @@
       "notes": "Easy zip-off jacket as trains/flights warm up."
     },
     {
-      "id": "OUT-171",
+      "id": "OUT-183",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4689,7 +5015,7 @@
       "notes": "Packable fleece layers cleanly on overnight journeys."
     },
     {
-      "id": "OUT-172",
+      "id": "OUT-184",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4718,7 +5044,7 @@
       "notes": "Airport-to-meeting winter travel coat over warm knit."
     },
     {
-      "id": "OUT-173",
+      "id": "OUT-185",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4747,7 +5073,7 @@
       "notes": "Compressible puffer doubles as pillow during winter travel."
     },
     {
-      "id": "OUT-174",
+      "id": "OUT-186",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4776,7 +5102,7 @@
       "notes": "Maximum cabin comfort in clean greyscale + navy."
     },
     {
-      "id": "OUT-175",
+      "id": "OUT-187",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4805,7 +5131,7 @@
       "notes": "Slip-on penny loafers make airport security effortless."
     },
     {
-      "id": "OUT-176",
+      "id": "OUT-188",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4832,7 +5158,7 @@
       "notes": "Compact Decathlon packable warmth over crisp tee."
     },
     {
-      "id": "OUT-177",
+      "id": "OUT-189",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4859,7 +5185,7 @@
       "notes": "Lightweight windblock for early cab rides."
     },
     {
-      "id": "OUT-178",
+      "id": "OUT-190",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4886,7 +5212,7 @@
       "notes": "Multi-pocket overshirt stores boarding pass & AirPods."
     },
     {
-      "id": "OUT-179",
+      "id": "OUT-191",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4914,7 +5240,7 @@
       "notes": "Flight-ready smart travel: loafer slip-on + soft cardigan."
     },
     {
-      "id": "OUT-180",
+      "id": "OUT-192",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4941,7 +5267,7 @@
       "notes": "Zero-wrinkle knit polo holds shape after long flights."
     },
     {
-      "id": "OUT-181",
+      "id": "OUT-193",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4968,7 +5294,7 @@
       "notes": "Core warmth without restricting arm movement driving."
     },
     {
-      "id": "OUT-182",
+      "id": "OUT-194",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -4995,7 +5321,7 @@
       "notes": "Classic clean travel uniform with neutral contrast."
     },
     {
-      "id": "OUT-183",
+      "id": "OUT-195",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5022,7 +5348,7 @@
       "notes": "Relaxed tailored comfort that cleans up upon arrival."
     },
     {
-      "id": "OUT-184",
+      "id": "OUT-196",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5049,7 +5375,7 @@
       "notes": "AC-proof cabin sweater that folds flat into a backpack."
     },
     {
-      "id": "OUT-185",
+      "id": "OUT-197",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5076,7 +5402,7 @@
       "notes": "Low-maintenance dark neutrals hide transit creases."
     },
     {
-      "id": "OUT-186",
+      "id": "OUT-198",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5102,7 +5428,7 @@
       "notes": "Rich navy-and-tobacco road trip staple."
     },
     {
-      "id": "OUT-187",
+      "id": "OUT-199",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5129,7 +5455,7 @@
       "notes": "Soft blazer elevates comfort trousers straight into dinner."
     },
     {
-      "id": "OUT-188",
+      "id": "OUT-200",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5156,7 +5482,7 @@
       "notes": "Smart transit look that never looks wrinkled."
     },
     {
-      "id": "OUT-189",
+      "id": "OUT-201",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5183,7 +5509,7 @@
       "notes": "Wind-and-AC shield for cross-city transit."
     },
     {
-      "id": "OUT-190",
+      "id": "OUT-202",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5210,7 +5536,7 @@
       "notes": "Crease-resistant knit + light chino for all-day movement."
     },
     {
-      "id": "OUT-191",
+      "id": "OUT-203",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5237,7 +5563,7 @@
       "notes": "Breathable 200gsm cotton stands up cleanly across travel days."
     },
     {
-      "id": "OUT-192",
+      "id": "OUT-204",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5264,7 +5590,7 @@
       "notes": "Collar holds structure under backpack straps."
     },
     {
-      "id": "OUT-193",
+      "id": "OUT-205",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5291,7 +5617,7 @@
       "notes": "Unrestricted waist comfort for 6-hour journeys."
     },
     {
-      "id": "OUT-194",
+      "id": "OUT-206",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5318,7 +5644,7 @@
       "notes": "Slip-on loafers + durable cotton Oxford."
     },
     {
-      "id": "OUT-195",
+      "id": "OUT-207",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5345,7 +5671,7 @@
       "notes": "Matte olive + charcoal stays sharp with minimal packing."
     },
     {
-      "id": "OUT-196",
+      "id": "OUT-208",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5372,7 +5698,7 @@
       "notes": "Easy 3-piece capsule combo for multi-day trips."
     },
     {
-      "id": "OUT-197",
+      "id": "OUT-209",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5399,7 +5725,7 @@
       "notes": "Natural linen wrinkles gracefully across humid summer flights."
     },
     {
-      "id": "OUT-198",
+      "id": "OUT-210",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5426,7 +5752,7 @@
       "notes": "Breathable blue-on-navy palette for long summer commutes."
     },
     {
-      "id": "OUT-199",
+      "id": "OUT-211",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5453,7 +5779,7 @@
       "notes": "Maximum airflow for coastal/resort road trips."
     },
     {
-      "id": "OUT-200",
+      "id": "OUT-212",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5480,7 +5806,7 @@
       "notes": "Packable camp shirt wears well straight out of luggage."
     },
     {
-      "id": "OUT-201",
+      "id": "OUT-213",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5507,7 +5833,7 @@
       "notes": "Full leg protection against airplane AC without heat buildup."
     },
     {
-      "id": "OUT-202",
+      "id": "OUT-214",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5534,7 +5860,7 @@
       "notes": "Lightweight cotton tee + breezy navy linen trousers."
     },
     {
-      "id": "OUT-203",
+      "id": "OUT-215",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5561,7 +5887,7 @@
       "notes": "Neat collared shorts outfit for summer weekends away."
     },
     {
-      "id": "OUT-204",
+      "id": "OUT-216",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5588,7 +5914,7 @@
       "notes": "Packable shell folds small between Mumbai train/cab transfers."
     },
     {
-      "id": "OUT-205",
+      "id": "OUT-217",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5615,7 +5941,7 @@
       "notes": "Dark-on-dark commuter set built to shrug off downpours."
     },
     {
-      "id": "OUT-206",
+      "id": "OUT-218",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5642,7 +5968,7 @@
       "notes": "Smart waterproof commute that dries fast indoors."
     },
     {
-      "id": "OUT-207",
+      "id": "OUT-219",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5669,7 +5995,7 @@
       "notes": "Quick-dry trousers + dark rubber-soled sneakers."
     },
     {
-      "id": "OUT-208",
+      "id": "OUT-220",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5696,7 +6022,7 @@
       "notes": "Zero puddle soak on flood-prone rainy streets."
     },
     {
-      "id": "OUT-209",
+      "id": "OUT-221",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5723,7 +6049,7 @@
       "notes": "Protected work-travel transition with Chelsea boots."
     },
     {
-      "id": "OUT-210",
+      "id": "OUT-222",
       "section": "Campus & Everyday",
       "occasion": [
         "Travel / Commute"
@@ -5750,7 +6076,7 @@
       "notes": "Clean smart-casual rain transit keeping socks dry."
     },
     {
-      "id": "OUT-211",
+      "id": "OUT-223",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -5780,7 +6106,7 @@
       "notes": "Camel high-neck framed by charcoal overcoat & Chelsea boots."
     },
     {
-      "id": "OUT-212",
+      "id": "OUT-224",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -5809,7 +6135,7 @@
       "notes": "Tactile knitwear + structured black leather — magnetic evening silhouette."
     },
     {
-      "id": "OUT-213",
+      "id": "OUT-225",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -5839,7 +6165,7 @@
       "notes": "Editorial Winter Layering: leather mid-layer under tailored wool coat."
     },
     {
-      "id": "OUT-214",
+      "id": "OUT-226",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -5868,7 +6194,7 @@
       "notes": "Moody wine/red knit pops softly beneath matte black leather."
     },
     {
-      "id": "OUT-215",
+      "id": "OUT-227",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -5898,7 +6224,7 @@
       "notes": "Rich Earth & Deep Sea luxury palette with brown loafers."
     },
     {
-      "id": "OUT-216",
+      "id": "OUT-228",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -5927,7 +6253,7 @@
       "notes": "Urban Minimalist winter date for outdoor rooftop heaters."
     },
     {
-      "id": "OUT-217",
+      "id": "OUT-229",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -5957,7 +6283,7 @@
       "notes": "Warm espresso brown + deep charcoal candlelight combination."
     },
     {
-      "id": "OUT-218",
+      "id": "OUT-230",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -5984,7 +6310,7 @@
       "notes": "Clean leather-over-turtleneck V-line sharpens a lean frame."
     },
     {
-      "id": "OUT-219",
+      "id": "OUT-231",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6013,7 +6339,7 @@
       "notes": "Soft luxury date night texture without a stiff dress shirt."
     },
     {
-      "id": "OUT-220",
+      "id": "OUT-232",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6041,7 +6367,7 @@
       "notes": "Timeless off-duty evening monochrome with Chelsea boots."
     },
     {
-      "id": "OUT-221",
+      "id": "OUT-233",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6070,7 +6396,7 @@
       "notes": "Sharp long coat + crisp Oxford collar + brown loafers."
     },
     {
-      "id": "OUT-222",
+      "id": "OUT-234",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6098,7 +6424,7 @@
       "notes": "Clean daytime/casual-evening date with subtle red echo."
     },
     {
-      "id": "OUT-223",
+      "id": "OUT-235",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6126,7 +6452,7 @@
       "notes": "Quiet understated contrast for candlelit bistros."
     },
     {
-      "id": "OUT-224",
+      "id": "OUT-236",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6155,7 +6481,7 @@
       "notes": "Warm olive + tobacco + espresso leather coffee date."
     },
     {
-      "id": "OUT-225",
+      "id": "OUT-237",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6184,7 +6510,7 @@
       "notes": "Editorial earth-and-navy layering for fine dining."
     },
     {
-      "id": "OUT-226",
+      "id": "OUT-238",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6213,7 +6539,7 @@
       "notes": "Sleek dark date uniform anchored by Chelsea boots."
     },
     {
-      "id": "OUT-227",
+      "id": "OUT-239",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6242,7 +6568,7 @@
       "notes": "Relaxed collar unbuttoned cleanly beneath matte overshirt."
     },
     {
-      "id": "OUT-228",
+      "id": "OUT-240",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6271,7 +6597,7 @@
       "notes": "Soft approachable textures for first coffee/dinner dates."
     },
     {
-      "id": "OUT-229",
+      "id": "OUT-241",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6300,7 +6626,7 @@
       "notes": "Day-to-dinner Earth & Sky smart casual palette."
     },
     {
-      "id": "OUT-230",
+      "id": "OUT-242",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6328,7 +6654,7 @@
       "notes": "Monochrome dark charcoal dinner elegance."
     },
     {
-      "id": "OUT-231",
+      "id": "OUT-243",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6355,7 +6681,7 @@
       "notes": "Clean minimal tonal blue for relaxed cinema/dinner nights."
     },
     {
-      "id": "OUT-232",
+      "id": "OUT-244",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6383,7 +6709,7 @@
       "notes": "Warm espresso knitwear reads effortlessly rich in dim lighting."
     },
     {
-      "id": "OUT-233",
+      "id": "OUT-245",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6411,7 +6737,7 @@
       "notes": "Moody monochrome open-collar dinner silhouette."
     },
     {
-      "id": "OUT-234",
+      "id": "OUT-246",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6439,7 +6765,7 @@
       "notes": "Classic Mediterranean evening palette: navy + tobacco + espresso."
     },
     {
-      "id": "OUT-235",
+      "id": "OUT-247",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6467,7 +6793,7 @@
       "notes": "Warm organic textures ideal for brunch or outdoor patio dates."
     },
     {
-      "id": "OUT-236",
+      "id": "OUT-248",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6495,7 +6821,7 @@
       "notes": "Refined blue-on-blue evening ease."
     },
     {
-      "id": "OUT-237",
+      "id": "OUT-249",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6522,7 +6848,7 @@
       "notes": "Unfussy clean daytime coffee date classic."
     },
     {
-      "id": "OUT-238",
+      "id": "OUT-250",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6550,7 +6876,62 @@
       "notes": "Clean warm-weather earth tones."
     },
     {
-      "id": "OUT-239",
+      "id": "OUT-251",
+      "section": "Dates & Nightlife",
+      "occasion": [
+        "Date / Dinner"
+      ],
+      "tempBand": "normal",
+      "weather": "22 to 28°C, normal",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Sky-Blue Knitted Polo, Stone Chino & Dark Brown Loafer",
+      "items": [
+        "TOP-025",
+        "BOT-004",
+        "SHO-002",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Soft sky knitwear + warm stone + dark brown penny loafers."
+    },
+    {
+      "id": "OUT-252",
+      "section": "Dates & Nightlife",
+      "occasion": [
+        "Date / Dinner"
+      ],
+      "tempBand": "normal",
+      "weather": "22 to 28°C, normal",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "name": "Red & White Snitch Knit Polo, Charcoal Trouser & White",
+      "items": [
+        "TOP-026",
+        "BOT-001",
+        "SHO-003",
+        "ACC-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Sharp knitted collar over tailored charcoal for relaxed evening cafés."
+    },
+    {
+      "id": "OUT-253",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6578,7 +6959,7 @@
       "notes": "Open camp collar + navy drape built for humid rooftop dates."
     },
     {
-      "id": "OUT-240",
+      "id": "OUT-254",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6606,7 +6987,7 @@
       "notes": "Moody dark top + breezy cream trouser contrast."
     },
     {
-      "id": "OUT-241",
+      "id": "OUT-255",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6633,7 +7014,7 @@
       "notes": "Light tonal summer sophistication for outdoor cafés."
     },
     {
-      "id": "OUT-242",
+      "id": "OUT-256",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6661,7 +7042,7 @@
       "notes": "Breathable evening greens & deep navy."
     },
     {
-      "id": "OUT-243",
+      "id": "OUT-257",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6689,7 +7070,7 @@
       "notes": "Sharp knitted collar over relaxed natural drape."
     },
     {
-      "id": "OUT-244",
+      "id": "OUT-258",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6716,7 +7097,7 @@
       "notes": "Fresh sunlit brunch or museum date palette."
     },
     {
-      "id": "OUT-245",
+      "id": "OUT-259",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6743,7 +7124,7 @@
       "notes": "Warm-evening contrast between dark collar and cream linen."
     },
     {
-      "id": "OUT-246",
+      "id": "OUT-260",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6772,7 +7153,7 @@
       "notes": "Dry puddle-proof Chelseas + sleek dark shell to dinner door."
     },
     {
-      "id": "OUT-247",
+      "id": "OUT-261",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6801,7 +7182,7 @@
       "notes": "Sharp restaurant-ready dark knit hidden under rain shell."
     },
     {
-      "id": "OUT-248",
+      "id": "OUT-262",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6830,7 +7211,7 @@
       "notes": "Splash-proof all-dark evening mood."
     },
     {
-      "id": "OUT-249",
+      "id": "OUT-263",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6858,7 +7239,7 @@
       "notes": "Casual monsoon coffee outfit that stays dry & crisp."
     },
     {
-      "id": "OUT-250",
+      "id": "OUT-264",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6887,7 +7268,7 @@
       "notes": "Deep espresso + navy evening texture."
     },
     {
-      "id": "OUT-251",
+      "id": "OUT-265",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6916,7 +7297,7 @@
       "notes": "Clean collar + water-safe dark boot for casual fine dining."
     },
     {
-      "id": "OUT-252",
+      "id": "OUT-266",
       "section": "Dates & Nightlife",
       "occasion": [
         "Date / Dinner"
@@ -6945,7 +7326,7 @@
       "notes": "Water-resistant dark layer with sleek Chelsea silhouette."
     },
     {
-      "id": "OUT-253",
+      "id": "OUT-267",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -6974,7 +7355,7 @@
       "notes": "Full stealth DJ look built to move behind decks without snags."
     },
     {
-      "id": "OUT-254",
+      "id": "OUT-268",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7002,7 +7383,7 @@
       "notes": "Standout white & black monochrome shed cleanly inside venues."
     },
     {
-      "id": "OUT-255",
+      "id": "OUT-269",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7030,7 +7411,7 @@
       "notes": "Black leather over red knit echoes Bred low-tops seamlessly."
     },
     {
-      "id": "OUT-256",
+      "id": "OUT-270",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7059,7 +7440,7 @@
       "notes": "Sharp lounge-club entrance coat over warm turtleneck."
     },
     {
-      "id": "OUT-257",
+      "id": "OUT-271",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7086,7 +7467,7 @@
       "notes": "High-energy statement red outer over monochrome black."
     },
     {
-      "id": "OUT-258",
+      "id": "OUT-272",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7115,7 +7496,7 @@
       "notes": "Warm charcoal merino under café racer handles late-night chill."
     },
     {
-      "id": "OUT-259",
+      "id": "OUT-273",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7143,7 +7524,7 @@
       "notes": "High-contrast crisp winter neutral + Bred sneaker hit."
     },
     {
-      "id": "OUT-260",
+      "id": "OUT-274",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7171,7 +7552,7 @@
       "notes": "Clean all-black rock-minimalist silhouette for DJ sets."
     },
     {
-      "id": "OUT-261",
+      "id": "OUT-275",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7198,7 +7579,7 @@
       "notes": "White/ecru under black leather breaks the dark line with Breds."
     },
     {
-      "id": "OUT-262",
+      "id": "OUT-276",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7225,7 +7606,7 @@
       "notes": "Matte charcoal twill dials back red knit for crowded clubs."
     },
     {
-      "id": "OUT-263",
+      "id": "OUT-277",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7253,7 +7634,7 @@
       "notes": "Breathable open collar inside booth + windproof shell outside."
     },
     {
-      "id": "OUT-264",
+      "id": "OUT-278",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7280,7 +7661,7 @@
       "notes": "Bold nightlife contrast balanced cleanly by charcoal & grey."
     },
     {
-      "id": "OUT-265",
+      "id": "OUT-279",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7308,7 +7689,7 @@
       "notes": "Elevated cocktail-bar palette in navy, beige, and black."
     },
     {
-      "id": "OUT-266",
+      "id": "OUT-280",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7336,7 +7717,7 @@
       "notes": "Lightweight merino never overheats inside crowded venues."
     },
     {
-      "id": "OUT-267",
+      "id": "OUT-281",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7364,7 +7745,7 @@
       "notes": "Rich dark-navy knit texture under fitted black leather."
     },
     {
-      "id": "OUT-268",
+      "id": "OUT-282",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7391,7 +7772,7 @@
       "notes": "Tonal dark greyscale lets Bred low-tops anchor the set."
     },
     {
-      "id": "OUT-269",
+      "id": "OUT-283",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7419,7 +7800,7 @@
       "notes": "Sleek all-dark tailoring with steel watch accent."
     },
     {
-      "id": "OUT-270",
+      "id": "OUT-284",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7447,7 +7828,7 @@
       "notes": "Breathable fine merino moves freely behind DJ gear."
     },
     {
-      "id": "OUT-271",
+      "id": "OUT-285",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7475,7 +7856,7 @@
       "notes": "Earthy dark olive over matte black."
     },
     {
-      "id": "OUT-272",
+      "id": "OUT-286",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7501,7 +7882,7 @@
       "notes": "Low-key late-night street set with Bred contrast."
     },
     {
-      "id": "OUT-273",
+      "id": "OUT-287",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7528,7 +7909,7 @@
       "notes": "Dark brown + indigo + black boots works smoothly in bars."
     },
     {
-      "id": "OUT-274",
+      "id": "OUT-288",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7555,7 +7936,7 @@
       "notes": "Primary DJ uniform: dark, breathable, zero delicate linen."
     },
     {
-      "id": "OUT-275",
+      "id": "OUT-289",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7581,7 +7962,7 @@
       "notes": "All-black base built for standing comfort & visual edge."
     },
     {
-      "id": "OUT-276",
+      "id": "OUT-290",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7608,7 +7989,7 @@
       "notes": "Rich dark-navy knitwear holds sweat better than thin shirts."
     },
     {
-      "id": "OUT-277",
+      "id": "OUT-291",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7635,7 +8016,7 @@
       "notes": "Polished late-night lounge look with dark espresso tones."
     },
     {
-      "id": "OUT-278",
+      "id": "OUT-292",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7662,7 +8043,7 @@
       "notes": "Muted olive & jet black for casual gig nights."
     },
     {
-      "id": "OUT-279",
+      "id": "OUT-293",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7688,7 +8069,7 @@
       "notes": "Crisp minimal late-night drinks without overheating."
     },
     {
-      "id": "OUT-280",
+      "id": "OUT-294",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7715,7 +8096,60 @@
       "notes": "Clean charcoal/grey monochrome for packed rooms."
     },
     {
-      "id": "OUT-281",
+      "id": "OUT-295",
+      "section": "Dates & Nightlife",
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "tempBand": "normal",
+      "weather": "22 to 28°C, normal",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "name": "Green Bluorng Tee, Black Straight Jean & White Sneaker",
+      "items": [
+        "TOP-023",
+        "BOT-009",
+        "SHO-003",
+        "ACC-003"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Deep forest green streetwear tee stands out cleanly against black denim."
+    },
+    {
+      "id": "OUT-296",
+      "section": "Dates & Nightlife",
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "tempBand": "cold",
+      "weather": "5 to 15°C, Delhi winter",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "name": "Maroon-Cream Flannel, Café Racer & Black Jean",
+      "items": [
+        "TOP-024",
+        "BOT-009",
+        "SHO-004",
+        "LAY-018",
+        "ACC-001"
+      ],
+      "cities": [
+        "Delhi",
+        "Mumbai"
+      ],
+      "reference": "https://technoabhishek.github.io/wardrobe-os/",
+      "notes": "Dark leather jacket over burgundy check for moody late-night gigs."
+    },
+    {
+      "id": "OUT-297",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7742,7 +8176,7 @@
       "notes": "Open camp collar gives maximum airflow in hot booths."
     },
     {
-      "id": "OUT-282",
+      "id": "OUT-298",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7768,7 +8202,7 @@
       "notes": "Breathable linen trouser keeps lower body cool all night."
     },
     {
-      "id": "OUT-283",
+      "id": "OUT-299",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7795,7 +8229,7 @@
       "notes": "Smart open-air terrace bar colour story."
     },
     {
-      "id": "OUT-284",
+      "id": "OUT-300",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7822,7 +8256,7 @@
       "notes": "Open-weave navy knit breathes while hiding perspiration."
     },
     {
-      "id": "OUT-285",
+      "id": "OUT-301",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7848,7 +8282,7 @@
       "notes": "Breathable cotton tee + dark denim for outdoor rooftops."
     },
     {
-      "id": "OUT-286",
+      "id": "OUT-302",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7875,7 +8309,7 @@
       "notes": "Warm upscale summer cocktail look."
     },
     {
-      "id": "OUT-287",
+      "id": "OUT-303",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7901,7 +8335,7 @@
       "notes": "Sleek monochromatic navy nightlife set."
     },
     {
-      "id": "OUT-288",
+      "id": "OUT-304",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7929,7 +8363,7 @@
       "notes": "Check rain shell at door; dark Chelseas laugh at puddles."
     },
     {
-      "id": "OUT-289",
+      "id": "OUT-305",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7957,7 +8391,7 @@
       "notes": "All-black wind/drizzle shield with zero splash marks."
     },
     {
-      "id": "OUT-290",
+      "id": "OUT-306",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -7985,7 +8419,7 @@
       "notes": "Crisp loungewear-free rain-safe club set."
     },
     {
-      "id": "OUT-291",
+      "id": "OUT-307",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -8012,7 +8446,7 @@
       "notes": "Grip-friendly grey walking sneakers on slick wet floors."
     },
     {
-      "id": "OUT-292",
+      "id": "OUT-308",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -8040,7 +8474,7 @@
       "notes": "Structured dark overshirt adds polish indoors."
     },
     {
-      "id": "OUT-293",
+      "id": "OUT-309",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -8068,7 +8502,7 @@
       "notes": "Dark olive & charcoal with weatherproof boots."
     },
     {
-      "id": "OUT-294",
+      "id": "OUT-310",
       "section": "Dates & Nightlife",
       "occasion": [
         "Nightlife / DJ"
@@ -8096,7 +8530,7 @@
       "notes": "Cocktail-bar poise built for rainy cab dropoffs."
     },
     {
-      "id": "OUT-295",
+      "id": "OUT-311",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8126,7 +8560,7 @@
       "notes": "Remove crisp white puffer inside hall to reveal ivory-stone monochrome."
     },
     {
-      "id": "OUT-296",
+      "id": "OUT-312",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8156,7 +8590,7 @@
       "notes": "Tailored charcoal overcoat over bandhgala Nehru for <5C barat."
     },
     {
-      "id": "OUT-297",
+      "id": "OUT-313",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8185,7 +8619,7 @@
       "notes": "Earthy sage & ivory layered warmly over thermal under-layer."
     },
     {
-      "id": "OUT-298",
+      "id": "OUT-314",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8215,7 +8649,7 @@
       "notes": "High contrast ivory & deep navy anchored by tan juttis."
     },
     {
-      "id": "OUT-299",
+      "id": "OUT-315",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8244,7 +8678,7 @@
       "notes": "Sleek winter fusion: high-neck knit under tailored Nehru."
     },
     {
-      "id": "OUT-300",
+      "id": "OUT-316",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8274,7 +8708,7 @@
       "notes": "Navy + stone contrast framed cleanly with brown loafers."
     },
     {
-      "id": "OUT-301",
+      "id": "OUT-317",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8304,7 +8738,7 @@
       "notes": "Warm sage + camel + ivory winter day puja look."
     },
     {
-      "id": "OUT-302",
+      "id": "OUT-318",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8332,7 +8766,7 @@
       "notes": "Crisp evening reception tonal navy + ivory balance."
     },
     {
-      "id": "OUT-303",
+      "id": "OUT-319",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8360,7 +8794,7 @@
       "notes": "Minimalist ivory-and-oatmeal wedding texture."
     },
     {
-      "id": "OUT-304",
+      "id": "OUT-320",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8388,7 +8822,7 @@
       "notes": "Sage and sand understated mehendi/festive palette."
     },
     {
-      "id": "OUT-305",
+      "id": "OUT-321",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8416,7 +8850,7 @@
       "notes": "High-contrast festive staple with leather penny loafers."
     },
     {
-      "id": "OUT-306",
+      "id": "OUT-322",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8444,7 +8878,7 @@
       "notes": "Contemporary winter festive turtleneck + Nehru pairing."
     },
     {
-      "id": "OUT-307",
+      "id": "OUT-323",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8472,7 +8906,7 @@
       "notes": "Sharp Indo-western evening wedding formula."
     },
     {
-      "id": "OUT-308",
+      "id": "OUT-324",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8500,7 +8934,7 @@
       "notes": "Tailored stone chino substitutes smoothly for formal festive evenings."
     },
     {
-      "id": "OUT-309",
+      "id": "OUT-325",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8528,7 +8962,7 @@
       "notes": "Daytime Diwali / puja clean minimal elegance."
     },
     {
-      "id": "OUT-310",
+      "id": "OUT-326",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8556,7 +8990,7 @@
       "notes": "Evening cocktail & sangeet monochrome navy."
     },
     {
-      "id": "OUT-311",
+      "id": "OUT-327",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8583,7 +9017,7 @@
       "notes": "Relaxed lightweight kurta without heavy jacket at 19C."
     },
     {
-      "id": "OUT-312",
+      "id": "OUT-328",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8611,7 +9045,7 @@
       "notes": "Classic crisp contrast framed by steel watch."
     },
     {
-      "id": "OUT-313",
+      "id": "OUT-329",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8639,7 +9073,7 @@
       "notes": "Modern smart-ethnic campus function look."
     },
     {
-      "id": "OUT-314",
+      "id": "OUT-330",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8666,7 +9100,7 @@
       "notes": "Clean straight linen trouser elevates simple cotton kurta."
     },
     {
-      "id": "OUT-315",
+      "id": "OUT-331",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8694,7 +9128,7 @@
       "notes": "Textured earth layering ideal for outdoor functions."
     },
     {
-      "id": "OUT-316",
+      "id": "OUT-332",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8721,7 +9155,7 @@
       "notes": "Timeless minimal kurta-pyjama with zero loud trim."
     },
     {
-      "id": "OUT-317",
+      "id": "OUT-333",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8748,7 +9182,7 @@
       "notes": "Evening family dinner & festive staple."
     },
     {
-      "id": "OUT-318",
+      "id": "OUT-334",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8775,7 +9209,7 @@
       "notes": "Cool earthy olive pairs effortlessly with tan leather."
     },
     {
-      "id": "OUT-319",
+      "id": "OUT-335",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8803,7 +9237,7 @@
       "notes": "Contemporary Indo-casual tailored silhouette."
     },
     {
-      "id": "OUT-320",
+      "id": "OUT-336",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8830,7 +9264,7 @@
       "notes": "Sage-on-sand understated day wedding styling."
     },
     {
-      "id": "OUT-321",
+      "id": "OUT-337",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8858,7 +9292,7 @@
       "notes": "Crisp contrast for indoor festive gatherings."
     },
     {
-      "id": "OUT-322",
+      "id": "OUT-338",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8886,7 +9320,7 @@
       "notes": "Casual campus traditional day without looking overdressed."
     },
     {
-      "id": "OUT-323",
+      "id": "OUT-339",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8913,7 +9347,7 @@
       "notes": "Pure breathable cotton keeps you cool in summer rituals."
     },
     {
-      "id": "OUT-324",
+      "id": "OUT-340",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8940,7 +9374,7 @@
       "notes": "Light handloom weave tailored cleanly for 36C venues."
     },
     {
-      "id": "OUT-325",
+      "id": "OUT-341",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8967,7 +9401,7 @@
       "notes": "Dark navy hides humidity perspiration nicely."
     },
     {
-      "id": "OUT-326",
+      "id": "OUT-342",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -8995,7 +9429,7 @@
       "notes": "Lightweight linen trouser breeze in daytime garden weddings."
     },
     {
-      "id": "OUT-327",
+      "id": "OUT-343",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9023,7 +9457,7 @@
       "notes": "Minimalist bandhgala vest over crisp open linen shirt."
     },
     {
-      "id": "OUT-328",
+      "id": "OUT-344",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9050,7 +9484,7 @@
       "notes": "Relaxed Indo-western breathable pairing."
     },
     {
-      "id": "OUT-329",
+      "id": "OUT-345",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9078,7 +9512,7 @@
       "notes": "Lightweight modern cocktail-wedding alternative."
     },
     {
-      "id": "OUT-330",
+      "id": "OUT-346",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9106,7 +9540,7 @@
       "notes": "Dark monsoon-safe ethnic bottoms + boots until indoors."
     },
     {
-      "id": "OUT-331",
+      "id": "OUT-347",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9134,7 +9568,7 @@
       "notes": "Cuffed navy chinos stay free of mud during wet arrivals."
     },
     {
-      "id": "OUT-332",
+      "id": "OUT-348",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9162,7 +9596,7 @@
       "notes": "Protect white/ivory hems by pairing with tailored navy wool."
     },
     {
-      "id": "OUT-333",
+      "id": "OUT-349",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9190,7 +9624,7 @@
       "notes": "Splash-proof dark tonal palette for monsoon pujas."
     },
     {
-      "id": "OUT-334",
+      "id": "OUT-350",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9218,7 +9652,7 @@
       "notes": "Festive jacket + kurta + rolled dark indigo for heavy rain."
     },
     {
-      "id": "OUT-335",
+      "id": "OUT-351",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9246,7 +9680,7 @@
       "notes": "Charcoal trouser anchors ivory top safely above wet floors."
     },
     {
-      "id": "OUT-336",
+      "id": "OUT-352",
       "section": "Ethnic & Festive",
       "occasion": [
         "Wedding / Ethnic"
@@ -9274,7 +9708,7 @@
       "notes": "Slip-resistant sole for wet marble courtyards."
     },
     {
-      "id": "OUT-337",
+      "id": "OUT-353",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9303,7 +9737,7 @@
       "notes": "Remove Garcia puffer in gym to train warm in black/charcoal set."
     },
     {
-      "id": "OUT-338",
+      "id": "OUT-354",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9332,7 +9766,7 @@
       "notes": "Sleek navy + charcoal warmth for freezing 6am runs."
     },
     {
-      "id": "OUT-339",
+      "id": "OUT-355",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9361,7 +9795,7 @@
       "notes": "Windproof shell stops freezing Delhi air during warmups."
     },
     {
-      "id": "OUT-340",
+      "id": "OUT-356",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9390,7 +9824,7 @@
       "notes": "Muted olive & dark charcoal cold-weather athletic block."
     },
     {
-      "id": "OUT-341",
+      "id": "OUT-357",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9418,7 +9852,7 @@
       "notes": "Warm Decathlon inner zip works smoothly over workout tees."
     },
     {
-      "id": "OUT-342",
+      "id": "OUT-358",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9447,7 +9881,7 @@
       "notes": "Heavy lift warmup set in greyscale + white puffer."
     },
     {
-      "id": "OUT-343",
+      "id": "OUT-359",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9476,7 +9910,7 @@
       "notes": "Breathable cotton sweatshirt layer over quick-dry tee."
     },
     {
-      "id": "OUT-344",
+      "id": "OUT-360",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9503,7 +9937,7 @@
       "notes": "Coordinated dark athletic monochrome."
     },
     {
-      "id": "OUT-345",
+      "id": "OUT-361",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9530,7 +9964,7 @@
       "notes": "Clean navy-charcoal winter training uniform."
     },
     {
-      "id": "OUT-346",
+      "id": "OUT-362",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9557,7 +9991,7 @@
       "notes": "Lightweight Decathlon zip layer for outdoor runs."
     },
     {
-      "id": "OUT-347",
+      "id": "OUT-363",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9584,7 +10018,7 @@
       "notes": "Clean tonal olive & charcoal athletic gear."
     },
     {
-      "id": "OUT-348",
+      "id": "OUT-364",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9611,7 +10045,7 @@
       "notes": "Indoor gym weights: shorts + warmup zip jacket."
     },
     {
-      "id": "OUT-349",
+      "id": "OUT-365",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9638,7 +10072,7 @@
       "notes": "Clean grey-charcoal indoor strength training kit."
     },
     {
-      "id": "OUT-350",
+      "id": "OUT-366",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9665,7 +10099,7 @@
       "notes": "Zip-off warmth between home and indoor gym."
     },
     {
-      "id": "OUT-351",
+      "id": "OUT-367",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9691,7 +10125,7 @@
       "notes": "Breathable single-layer outdoor jog set for 18C."
     },
     {
-      "id": "OUT-352",
+      "id": "OUT-368",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9718,7 +10152,7 @@
       "notes": "Warmup jacket peels cleanly after 10 minutes."
     },
     {
-      "id": "OUT-353",
+      "id": "OUT-369",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9744,7 +10178,7 @@
       "notes": "Minimal greyscale athletic clean lines."
     },
     {
-      "id": "OUT-354",
+      "id": "OUT-370",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9770,7 +10204,7 @@
       "notes": "Earthy matte olive over charcoal jogger."
     },
     {
-      "id": "OUT-355",
+      "id": "OUT-371",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9796,7 +10230,7 @@
       "notes": "All-black training efficiency."
     },
     {
-      "id": "OUT-356",
+      "id": "OUT-372",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9822,7 +10256,7 @@
       "notes": "Monochrome tonal navy running set."
     },
     {
-      "id": "OUT-357",
+      "id": "OUT-373",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9849,7 +10283,7 @@
       "notes": "Early morning track warmup combo."
     },
     {
-      "id": "OUT-358",
+      "id": "OUT-374",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9876,7 +10310,7 @@
       "notes": "Sleek zero-distraction monochrome gym kit."
     },
     {
-      "id": "OUT-359",
+      "id": "OUT-375",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9902,7 +10336,7 @@
       "notes": "Deep navy & charcoal performance pairing."
     },
     {
-      "id": "OUT-360",
+      "id": "OUT-376",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9928,7 +10362,7 @@
       "notes": "Clean neutral greyscale workout staple."
     },
     {
-      "id": "OUT-361",
+      "id": "OUT-377",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9954,7 +10388,7 @@
       "notes": "Olive-charcoal palette stands out quietly in gym."
     },
     {
-      "id": "OUT-362",
+      "id": "OUT-378",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -9980,7 +10414,7 @@
       "notes": "Matched tonal navy athletic set."
     },
     {
-      "id": "OUT-363",
+      "id": "OUT-379",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10006,7 +10440,7 @@
       "notes": "Matte black over charcoal — zero logos."
     },
     {
-      "id": "OUT-364",
+      "id": "OUT-380",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10032,7 +10466,7 @@
       "notes": "Classic light-top/navy-short track palette."
     },
     {
-      "id": "OUT-365",
+      "id": "OUT-381",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10058,7 +10492,7 @@
       "notes": "Moisture-wicking black hides sweat marks at 36C."
     },
     {
-      "id": "OUT-366",
+      "id": "OUT-382",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10084,7 +10518,7 @@
       "notes": "Featherweight quick-dry knit built for summer humidity."
     },
     {
-      "id": "OUT-367",
+      "id": "OUT-383",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10110,7 +10544,7 @@
       "notes": "Dark sweat-resistant training pair."
     },
     {
-      "id": "OUT-368",
+      "id": "OUT-384",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10136,7 +10570,7 @@
       "notes": "Deep dark neutrals for intense afternoon sessions."
     },
     {
-      "id": "OUT-369",
+      "id": "OUT-385",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10162,7 +10596,7 @@
       "notes": "Breathable poly-mesh cooling kit."
     },
     {
-      "id": "OUT-370",
+      "id": "OUT-386",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10188,7 +10622,7 @@
       "notes": "Two-tone dark quick-dry set."
     },
     {
-      "id": "OUT-371",
+      "id": "OUT-387",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10214,7 +10648,7 @@
       "notes": "Light morning summer brisk walk / mobility set."
     },
     {
-      "id": "OUT-372",
+      "id": "OUT-388",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10241,7 +10675,7 @@
       "notes": "Packable waterproof shell over fast-drying running kit."
     },
     {
-      "id": "OUT-373",
+      "id": "OUT-389",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10268,7 +10702,7 @@
       "notes": "Monsoon-safe dark training layers with anti-slip soles."
     },
     {
-      "id": "OUT-374",
+      "id": "OUT-390",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10295,7 +10729,7 @@
       "notes": "Water-shedding synthetic zip layer over olive tee."
     },
     {
-      "id": "OUT-375",
+      "id": "OUT-391",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10322,7 +10756,7 @@
       "notes": "Earthy wet-weather cardio set."
     },
     {
-      "id": "OUT-376",
+      "id": "OUT-392",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10349,7 +10783,7 @@
       "notes": "Windproof indoor-gym commute without soaking legs."
     },
     {
-      "id": "OUT-377",
+      "id": "OUT-393",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"
@@ -10376,7 +10810,7 @@
       "notes": "Fast-drying shorts clear wet puddles cleanly."
     },
     {
-      "id": "OUT-378",
+      "id": "OUT-394",
       "section": "Gym & Running",
       "occasion": [
         "Gym / Running"

@@ -19,7 +19,9 @@ type ColourTone =
   | 'beige'
   | 'brown'
   | 'olive'
+  | 'green'
   | 'red'
+  | 'maroon'
   | 'pink'
   | 'tan'
   | 'steel'
@@ -47,6 +49,10 @@ const CATEGORY_TONE_BY_ID: Record<string, ColourTone> = {
   'TOP-020': 'ivory',
   'TOP-021': 'olive',
   'TOP-022': 'ivory',
+  'TOP-023': 'green',
+  'TOP-024': 'maroon',
+  'TOP-025': 'light_blue',
+  'TOP-026': 'red',
   'CAS-001': 'grey',
   'CAS-002': 'navy',
   'CAS-003': 'charcoal',
@@ -119,7 +125,7 @@ const CATEGORY_TONE_BY_ID: Record<string, ColourTone> = {
 }
 
 const LIGHT_TONES = new Set<ColourTone>(['white', 'ivory', 'light_blue', 'pink', 'stone', 'beige', 'grey'])
-const DARK_TONES = new Set<ColourTone>(['navy', 'indigo', 'charcoal', 'black', 'brown'])
+const DARK_TONES = new Set<ColourTone>(['navy', 'indigo', 'charcoal', 'black', 'brown', 'green', 'maroon'])
 
 function itemTone(id: string): ColourTone {
   return CATEGORY_TONE_BY_ID[id] ?? 'grey'
@@ -235,7 +241,9 @@ function pairContrastAndSynergy(topTone: ColourTone, botTone: ColourTone): numbe
     score -= 14
   } else if (topTone === 'olive' && botTone === 'olive') {
     score -= 18
-  } else if (topTone === 'red' && botTone === 'olive') {
+  } else if ((topTone === 'green' || topTone === 'olive') && (botTone === 'olive' || topTone === botTone)) {
+    score -= 18
+  } else if ((topTone === 'red' || topTone === 'maroon') && (botTone === 'olive' || botTone === 'green')) {
     score -= 24
   } else {
     score += 4
@@ -243,6 +251,18 @@ function pairContrastAndSynergy(topTone: ColourTone, botTone: ColourTone): numbe
 
   const key = `${topTone}+${botTone}`
   const researchedCombos = new Set([
+    'green+stone',
+    'green+black',
+    'green+indigo',
+    'green+navy',
+    'green+mid_blue',
+    'green+charcoal',
+    'maroon+stone',
+    'maroon+charcoal',
+    'maroon+indigo',
+    'maroon+black',
+    'maroon+navy',
+    'maroon+grey',
     'white+charcoal',
     'white+navy',
     'white+olive',
@@ -398,6 +418,7 @@ export function computeAttractivenessScore(
     if (hasLoudNonNeutral) score -= 18
   }
   if (effectiveItems.includes('LAY-016') && effectiveItems.includes('LAY-012')) score -= 26
+  else if (effectiveItems.includes('TOP-026') && effectiveItems.includes('LAY-012')) score -= 26
   else if (redCount > 2) score -= 16
 
   // Never wear bulky puffer under a wool overcoat

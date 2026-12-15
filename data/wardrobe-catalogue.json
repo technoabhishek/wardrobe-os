@@ -1224,6 +1224,204 @@
       ]
     },
     {
+      "id": "TOP-023",
+      "category": "T-shirt",
+      "group": "Smart Casual & Everyday",
+      "season": "all_season",
+      "everyday": true,
+      "name": "Green Bluorng T-shirt",
+      "colour": "forest green",
+      "alternatives": [
+        "sage green"
+      ],
+      "fit": "tee_regular",
+      "fabric": "heavyweight 240+ gsm combed cotton jersey",
+      "qty": 1,
+      "visual": "phase3",
+      "style": "Statement forest green streetwear tee (already owned); anchor with stone, dark indigo, black or cream bottoms and white/grey sneakers.",
+      "occasions": [
+        "casual",
+        "campus",
+        "travel",
+        "nightlife",
+        "everyday"
+      ],
+      "brands": [
+        "Bluorng (Owned)"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "BOT-010",
+        "BOT-011",
+        "BOT-012",
+        "BOT-014",
+        "LAY-009",
+        "LAY-011",
+        "LAY-013",
+        "LAY-018",
+        "SHO-003",
+        "CAS-005"
+      ],
+      "avoid": "pairing with bright red outerwear or matching green chinos",
+      "sources": [
+        "phase3"
+      ]
+    },
+    {
+      "id": "TOP-024",
+      "category": "casual shirt",
+      "group": "Smart Casual & Everyday",
+      "season": "winter",
+      "everyday": true,
+      "name": "Maroon & cream-white flannel shirt",
+      "colour": "maroon / cream",
+      "alternatives": [
+        "burgundy check"
+      ],
+      "fit": "shirt_tailored",
+      "fabric": "brushed heavyweight cotton flannel check",
+      "qty": 1,
+      "visual": "phase3",
+      "style": "Rich maroon-and-cream check (already owned); horizontal pattern broadens lean 65kg shoulders. Wear buttoned under overcoats/puffer or open over ecru tee.",
+      "occasions": [
+        "campus",
+        "casual",
+        "date night",
+        "travel",
+        "winter"
+      ],
+      "brands": [
+        "Owned (User Wardrobe)"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "TOP-010",
+        "BOT-001",
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "BOT-012",
+        "BOT-014",
+        "LAY-011",
+        "LAY-013",
+        "LAY-018",
+        "LAY-019",
+        "SHO-002",
+        "SHO-003",
+        "SHO-004",
+        "SHO-007"
+      ],
+      "avoid": "olive bottoms or bright red jackets on top",
+      "sources": [
+        "phase3"
+      ]
+    },
+    {
+      "id": "TOP-025",
+      "category": "knit polo",
+      "group": "Smart Casual & Everyday",
+      "season": "all_season",
+      "everyday": true,
+      "name": "Sky-blue knitted polo",
+      "colour": "sky blue",
+      "alternatives": [
+        "light blue"
+      ],
+      "fit": "shirt_tailored",
+      "fabric": "fine-gauge breathable cotton knit",
+      "qty": 1,
+      "visual": "phase3",
+      "style": "Versatile smart-casual knitted polo (already owned); works solo over tailored trousers/chinos or under navy blazers, wool jackets and charcoal overcoats.",
+      "occasions": [
+        "smart casual",
+        "campus",
+        "date night",
+        "travel",
+        "casual"
+      ],
+      "brands": [
+        "Owned (User Wardrobe)"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "BOT-001",
+        "BOT-002",
+        "BOT-003",
+        "BOT-004",
+        "BOT-005",
+        "BOT-006",
+        "BOT-007",
+        "BOT-012",
+        "BOT-013",
+        "LAY-001",
+        "LAY-009",
+        "LAY-019",
+        "LAY-020",
+        "SHO-002",
+        "SHO-003",
+        "SHO-006"
+      ],
+      "avoid": "loud royal blue bottoms",
+      "sources": [
+        "phase3"
+      ]
+    },
+    {
+      "id": "TOP-026",
+      "category": "knit polo",
+      "group": "Smart Casual & Everyday",
+      "season": "summer_normal",
+      "everyday": true,
+      "name": "Red & white knitted polo (Snitch)",
+      "colour": "red / white",
+      "alternatives": [
+        "burgundy / cream"
+      ],
+      "fit": "shirt_tailored",
+      "fabric": "textured knitted cotton-blend",
+      "qty": 1,
+      "visual": "phase3",
+      "style": "Bold colourblocked knit polo (already owned); keep bottoms & layers strictly neutral (charcoal, black, indigo, navy or white) so the red/white knit shines cleanly.",
+      "occasions": [
+        "casual",
+        "campus",
+        "date night",
+        "nightlife",
+        "summer"
+      ],
+      "brands": [
+        "Snitch (Owned)"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "BOT-001",
+        "BOT-002",
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "BOT-010",
+        "BOT-012",
+        "BOT-014",
+        "LAY-009",
+        "LAY-013",
+        "LAY-018",
+        "SHO-003",
+        "SHO-007",
+        "CAS-005"
+      ],
+      "avoid": "olive trousers or pairing with the Monte Carlo red jacket",
+      "sources": [
+        "phase3"
+      ]
+    },
+    {
       "id": "BOT-001",
       "category": "formal trouser",
       "name": "Charcoal tailored trouser",

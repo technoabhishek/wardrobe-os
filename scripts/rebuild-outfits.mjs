@@ -11,6 +11,7 @@ const TONE = {
   'TOP-011': 'charcoal', 'TOP-012': 'charcoal', 'TOP-013': 'pink', 'TOP-014': 'white', 'TOP-015': 'light_blue',
   'TOP-016': 'olive', 'TOP-017': 'grey', 'TOP-018': 'navy', 'TOP-019': 'brown', 'TOP-020': 'ivory',
   'TOP-021': 'olive', 'TOP-022': 'ivory',
+  'TOP-023': 'green', 'TOP-024': 'maroon', 'TOP-025': 'light_blue', 'TOP-026': 'red',
   'CAS-001': 'grey', 'CAS-002': 'navy', 'CAS-003': 'charcoal', 'CAS-004': 'grey', 'CAS-005': 'grey',
   'CAS-006': 'navy', 'CAS-007': 'charcoal', 'CAS-008': 'navy',
   'BOT-001': 'charcoal', 'BOT-002': 'navy', 'BOT-003': 'grey', 'BOT-004': 'stone', 'BOT-005': 'olive',
@@ -198,6 +199,8 @@ const rawOutfits = [
   O(S.CAMPUS, 'Campus / Classes', 'extreme', T_ALL, 'White Puffer, Navy Sweatshirt & Charcoal Trouser', ['CAS-006', 'BOT-001', 'CAS-005', 'LAY-015', 'LAY-011'], 'Clean athletic-campus palette: white + navy + charcoal.'),
   O(S.CAMPUS, 'Campus / Classes', 'extreme', T_ALL, 'Dark-Beige High-Neck, Charcoal Overcoat & Black Jean', ['LAY-017', 'BOT-009', 'SHO-004', 'LAY-015', 'LAY-019', 'ACC-001'], 'Clean camel, charcoal & black editorial winter stack.'),
   O(S.CAMPUS, 'Campus / Classes', 'extreme', T_ALL, 'Charcoal Hoodie, Black Inner & Dark Indigo Jean', ['TOP-017', 'BOT-006', 'CAS-005', 'LAY-015', 'CAS-007', 'LAY-013'], 'Sleek greyscale + indigo everyday cold campus uniform.'),
+  O(S.CAMPUS, 'Campus / Classes', 'extreme', T_ALL, 'Maroon & Cream Flannel, Garcia White Puffer & Black Jean', ['TOP-024', 'BOT-009', 'SHO-003', 'LAY-015', 'LAY-011'], 'Owned maroon-cream flannel + white puffer + black jean cleanly balanced.'),
+  O(S.CAMPUS, 'Campus / Classes', 'extreme', T_ALL, 'Green Bluorng Tee, Black Inner, White Puffer & Black Jean', ['TOP-023', 'BOT-009', 'SHO-003', 'LAY-015', 'LAY-013', 'LAY-011'], 'Owned Bluorng green tee layered warmly under monochrome black/white outer.'),
 
   // cold
   O(S.CAMPUS, 'Campus / Classes', 'cold', T_ALL, 'Red Round-Neck Sweater, Black Inner & Black Jean', ['LAY-016', 'BOT-009', 'SHO-007', 'LAY-015', 'LAY-013'], 'Minimal Bred palette: red, black, and white midsoles only.'),
@@ -207,6 +210,8 @@ const rawOutfits = [
   O(S.CAMPUS, 'Campus / Classes', 'cold', T_ALL, 'Navy-Cream Flannel Check, Charcoal Jean & Sneaker', ['CAS-002', 'BOT-009', 'SHO-003', 'LAY-013'], 'Horizontal plaid check adds chest width for 178cm/65kg build.'),
   O(S.CAMPUS, 'Campus / Classes', 'cold', T_ALL, 'Black Café Racer, Ecru Tee & Mid-Blue Straight Jean', ['TOP-010', 'BOT-014', 'SHO-003', 'LAY-018'], 'Rugged mid-wash denim + sharp black leather jacket.'),
   O(S.CAMPUS, 'Campus / Classes', 'cold', T_ALL, 'Navy Sweatshirt, Olive Overshirt & Stone Chino', ['CAS-006', 'BOT-004', 'SHO-002', 'LAY-002', 'ACC-002'], 'Earthy campus palette: olive + navy + stone.'),
+  O(S.CAMPUS, 'Campus / Classes', 'cold', T_ALL, 'Maroon-Cream Flannel, Black Inner & Black Jean', ['TOP-024', 'BOT-009', 'SHO-007', 'LAY-013'], 'Buttoned maroon check over black jeans echoes Bred sneakers subtly.'),
+  O(S.CAMPUS, 'Campus / Classes', 'cold', T_ALL, 'Sky-Blue Knitted Polo, Navy Merino & Charcoal Trouser', ['TOP-025', 'BOT-001', 'SHO-002', 'LAY-007', 'ACC-002', 'ACC-003'], 'Crisp knit collar layered smoothly under fine navy merino.'),
 
   // cool
   O(S.CAMPUS, 'Campus / Classes', 'cool', T_ALL, 'Heather Grey Sweatshirt, Black Straight Jean & White', ['CAS-001', 'BOT-009', 'SHO-003', 'ACC-003'], 'Clean Scandi minimal 3-tone combo for 18C mornings.'),
@@ -216,6 +221,8 @@ const rawOutfits = [
   O(S.CAMPUS, 'Campus / Classes', 'cool', T_ALL, 'Ecru Long-Sleeve Tee, Olive Overshirt & Indigo Jean', ['TOP-020', 'BOT-006', 'SHO-003', 'LAY-002'], 'Relaxed campus earth tones with clean white sneakers.'),
   O(S.CAMPUS, 'Campus / Classes', 'cool', T_ALL, 'Charcoal Merino Crew, Dark Indigo & Jordan 1 Bred', ['BOT-006', 'SHO-007', 'LAY-003', 'ACC-003'], 'Fine charcoal knit elevates Bred lows cleanly for lectures.'),
   O(S.CAMPUS, 'Campus / Classes', 'cool', T_ALL, 'White OCBD, Olive Liner Vest & Dark Indigo Jean', ['TOP-004', 'BOT-006', 'SHO-002', 'LAY-010', 'ACC-002'], 'Lightweight sleeveless quilt keeps core warm in breezy halls.'),
+  O(S.CAMPUS, 'Campus / Classes', 'cool', T_ALL, 'Maroon & Cream Flannel, Ecru Tee & Dark Indigo Jean', ['TOP-024', 'BOT-006', 'SHO-003', 'ACC-003'], 'Rich burgundy check worn open over clean ecru tee & straight indigo.'),
+  O(S.CAMPUS, 'Campus / Classes', 'cool', T_ALL, 'Green Bluorng Tee, Charcoal Hoodie & Charcoal Jean', ['TOP-023', 'BOT-001', 'SHO-003', 'CAS-007'], 'Statement forest green tee framed by charcoal zip hoodie & white soles.'),
 
   // normal
   O(S.CAMPUS, 'Campus / Classes', 'normal', T_ALL, 'Ecru Heavyweight Tee, Dark Indigo & White Sneaker', ['TOP-010', 'BOT-006', 'SHO-003', 'ACC-003'], 'Minimalist staple formula with zero logos.'),
@@ -225,6 +232,9 @@ const rawOutfits = [
   O(S.CAMPUS, 'Campus / Classes', 'normal', T_ALL, 'Light-Blue OCBD, Tobacco Chino & White Sneaker', ['TOP-005', 'BOT-013', 'SHO-003', 'ACC-003'], 'Warm tobacco chino pairs brightly with crisp blue Oxford.'),
   O(S.CAMPUS, 'Campus / Classes', 'normal', T_ALL, 'Charcoal Tee, Mid-Blue Jean & Grey Walking Sneaker', ['TOP-011', 'BOT-014', 'CAS-005', 'ACC-003'], 'All-day walking comfort between campus blocks.'),
   O(S.CAMPUS, 'Campus / Classes', 'normal', T_ALL, 'Olive Heavyweight Tee, Navy Chino & White Sneaker', ['TOP-021', 'BOT-012', 'SHO-003', 'ACC-003'], 'Earthy olive + navy + white sneaker 3-colour trio.'),
+  O(S.CAMPUS, 'Campus / Classes', 'normal', T_ALL, 'Green Bluorng Tee, Stone Chino & White Sneaker', ['TOP-023', 'BOT-004', 'SHO-003', 'ACC-003'], 'Clean forest green + stone contrast for everyday lectures.'),
+  O(S.CAMPUS, 'Campus / Classes', 'normal', T_ALL, 'Sky-Blue Knitted Polo, Navy Chino & White Sneaker', ['TOP-025', 'BOT-012', 'SHO-003', 'ACC-003'], 'Light-to-dark analogous blue knit & chino with minimal sneakers.'),
+  O(S.CAMPUS, 'Campus / Classes', 'normal', T_ALL, 'Red & White Snitch Knit Polo, Black Jean & Jordan 1 Bred', ['TOP-026', 'BOT-009', 'SHO-007', 'ACC-003'], 'Snitch colourblock red/white knit links straight to Jordan 1 Bred.'),
 
   // summer
   O(S.CAMPUS, 'Campus / Classes', 'summer', T_ALL, 'Ecru Linen Shirt, Navy Chino & White Sneaker', ['TOP-006', 'BOT-012', 'SHO-003', 'ACC-003'], 'Breathable linen keeps sweat marks down in lecture halls.'),
@@ -291,6 +301,9 @@ const rawOutfits = [
   O(S.CAMPUS, 'Casual / Everyday', 'summer', T_ALL, 'Charcoal Tee, Navy Linen Trouser & White Sneaker', ['TOP-011', 'BOT-008', 'SHO-003'], 'Long-pant airflow when shorts aren’t preferred.'),
   O(S.CAMPUS, 'Casual / Everyday', 'summer', T_ALL, 'Heather Grey Tee, Navy Short & Jordan 1 Bred', ['TOP-017', 'BOT-010', 'SHO-007'], 'Minimal neutral top & shorts ground red low-tops.'),
   O(S.CAMPUS, 'Casual / Everyday', 'summer', T_ALL, 'Dusty-Blue Linen Shirt, Stone Short & White Sneaker', ['TOP-015', 'BOT-011', 'SHO-003'], 'Rolled-sleeve linen over crisp tailored stone shorts.'),
+  O(S.CAMPUS, 'Casual / Everyday', 'summer', T_ALL, 'Green Bluorng Tee, Tailored Stone Short & White Sneaker', ['TOP-023', 'BOT-011', 'SHO-003'], 'Relaxed forest green tee + crisp stone shorts for summer errands.'),
+  O(S.CAMPUS, 'Casual / Everyday', 'summer', T_ALL, 'Red & White Snitch Knit Polo, Navy Short & White Sneaker', ['TOP-026', 'BOT-010', 'SHO-003'], 'Tailored navy shorts frame bold red-white knit cleanly.'),
+  O(S.CAMPUS, 'Casual / Everyday', 'summer', T_ALL, 'Sky-Blue Knitted Polo, Stone Short & White Sneaker', ['TOP-025', 'BOT-011', 'SHO-003'], 'Breezy sky blue + cream-stone smart summer weekend look.'),
 
   // rain
   O(S.CAMPUS, 'Casual / Everyday', 'rain', T_ALL, 'Rain Shell, Charcoal Tee & Navy Short', ['TOP-011', 'BOT-010', 'CAS-005', 'LAY-005'], 'Puddle-proof shorts + dark walking sneakers + shell.'),
@@ -396,6 +409,8 @@ const rawOutfits = [
   O(S.DATES, 'Date / Dinner', 'normal', T_ALL, 'Dusty-Blue Linen Shirt, Navy Chino & Brown Loafer', ['TOP-015', 'BOT-012', 'SHO-002', 'ACC-002', 'ACC-003'], 'Refined blue-on-blue evening ease.'),
   O(S.DATES, 'Date / Dinner', 'normal', T_ALL, 'White OCBD, Dark Indigo Jean & Minimal White Sneaker', ['TOP-004', 'BOT-006', 'SHO-003', 'ACC-003'], 'Unfussy clean daytime coffee date classic.'),
   O(S.DATES, 'Date / Dinner', 'normal', T_ALL, 'Olive Linen Shirt, Stone Chino & Dark Brown Loafer', ['TOP-007', 'BOT-004', 'SHO-002', 'ACC-002', 'ACC-003'], 'Clean warm-weather earth tones.'),
+  O(S.DATES, 'Date / Dinner', 'normal', T_ALL, 'Sky-Blue Knitted Polo, Stone Chino & Dark Brown Loafer', ['TOP-025', 'BOT-004', 'SHO-002', 'ACC-002', 'ACC-003'], 'Soft sky knitwear + warm stone + dark brown penny loafers.'),
+  O(S.DATES, 'Date / Dinner', 'normal', T_ALL, 'Red & White Snitch Knit Polo, Charcoal Trouser & White', ['TOP-026', 'BOT-001', 'SHO-003', 'ACC-003'], 'Sharp knitted collar over tailored charcoal for relaxed evening cafés.'),
 
   // summer
   O(S.DATES, 'Date / Dinner', 'summer', T_ALL, 'Off-White Linen SS Shirt, Navy Linen Trouser & Loafer', ['TOP-022', 'BOT-008', 'SHO-002', 'ACC-002', 'ACC-003'], 'Open camp collar + navy drape built for humid rooftop dates.'),
@@ -453,6 +468,8 @@ const rawOutfits = [
   O(S.DATES, 'Nightlife / DJ', 'normal', T_NIGHT, 'Olive Tee, Black Straight Jean & Black Boot', ['TOP-021', 'BOT-009', 'SHO-004', 'ACC-001', 'ACC-003'], 'Muted olive & jet black for casual gig nights.'),
   O(S.DATES, 'Nightlife / DJ', 'normal', T_NIGHT, 'Navy Heavyweight Tee, Dark Indigo & White Sneaker', ['TOP-018', 'BOT-006', 'SHO-003', 'ACC-003'], 'Crisp minimal late-night drinks without overheating.'),
   O(S.DATES, 'Nightlife / DJ', 'normal', T_NIGHT, 'Heather Grey Tee, Black Jean & Black Chelsea Boot', ['TOP-017', 'BOT-009', 'SHO-004', 'ACC-001', 'ACC-003'], 'Clean charcoal/grey monochrome for packed rooms.'),
+  O(S.DATES, 'Nightlife / DJ', 'normal', T_NIGHT, 'Green Bluorng Tee, Black Straight Jean & White Sneaker', ['TOP-023', 'BOT-009', 'SHO-003', 'ACC-003'], 'Deep forest green streetwear tee stands out cleanly against black denim.'),
+  O(S.DATES, 'Nightlife / DJ', 'cold', T_NIGHT, 'Maroon-Cream Flannel, Café Racer & Black Jean', ['TOP-024', 'BOT-009', 'SHO-004', 'LAY-018', 'ACC-001'], 'Dark leather jacket over burgundy check for moody late-night gigs.'),
 
   // summer
   O(S.DATES, 'Nightlife / DJ', 'summer', T_NIGHT, 'Charcoal Camp-Collar, Charcoal Trouser & Black Boot', ['TOP-012', 'BOT-001', 'SHO-004', 'ACC-001', 'ACC-003'], 'Open camp collar gives maximum airflow in hot booths.'),
@@ -624,6 +641,7 @@ const formatted = rawOutfits.map((o, idx) => {
 
   // Never red sweater + red jacket or puffer + overcoat
   if (o.items.includes('LAY-016') && o.items.includes('LAY-012')) errors.push(`Double red layers in ${id}`)
+  if (o.items.includes('TOP-026') && o.items.includes('LAY-012')) errors.push(`Double red layers in ${id}`)
   if (o.items.includes('LAY-011') && o.items.includes('LAY-019')) errors.push(`Puffer + Overcoat in ${id}`)
 
   // Belt <-> Shoe check

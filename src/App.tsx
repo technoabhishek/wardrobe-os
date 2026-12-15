@@ -9,10 +9,20 @@ import {
   sortOutfitItemsForDisplay,
   weatherPill,
 } from './outfitLogic'
+import {
+  buildColorWheelPalettes,
+  colourDistance,
+  describeHexColour,
+  hexToHsl,
+  hslToHex,
+  WHEEL_QUICK_SWATCHES,
+  type DressSlotRole,
+  type PaletteVibe,
+} from './colorTheory'
 
 type Item = (typeof catalogueData.items)[number]
 type Status = 'owned' | 'missing' | 'partial' | 'not_interested'
-type Screen = 'home' | 'wardrobe' | 'outfits' | 'buy'
+type Screen = 'home' | 'wardrobe' | 'outfits' | 'buy' | 'color'
 type Readiness = 'all' | 'ready' | 'almost'
 type TimeKey = 'any' | 'morning_day' | 'evening' | 'late_night'
 type SeasonFilter = 'all' | 'everyday' | 'winter' | 'all_season' | 'summer_normal' | 'rainy'
@@ -22,7 +32,7 @@ const fitProfiles = catalogueData.fit_profiles as Record<string, string>
 const groupOrder = catalogueData.groups as string[]
 const outfitSections = outfitData.sections as string[]
 
-// Pre-seeded winter items explicitly confirmed as owned by the user
+// Pre-seeded items explicitly confirmed as owned by the user
 const STARTER_OWNED: Record<string, Status> = {
   'LAY-011': 'owned', // Garcia white -5°C puffer jacket
   'LAY-012': 'owned', // Monte Carlo red jacket (white accents)
@@ -32,6 +42,10 @@ const STARTER_OWNED: Record<string, Status> = {
   'LAY-016': 'owned', // Red round-neck sweater
   'LAY-017': 'owned', // Dark-beige high-neck sweater
   'SHO-007': 'owned', // Jordan 1 Low (Red & Black)
+  'TOP-023': 'owned', // Green Bluorng T-shirt
+  'TOP-024': 'owned', // Maroon & cream-white flannel shirt
+  'TOP-025': 'owned', // Sky-blue knitted polo
+  'TOP-026': 'owned', // Red & white knitted polo (Snitch)
 }
 
 const FIT_SHORT_LABEL: Record<string, string> = {
@@ -71,6 +85,10 @@ const ITEM_HEX: Record<string, string> = {
   'TOP-020': '#e8e0d0',
   'TOP-021': '#5e6844',
   'TOP-022': '#eae4d6',
+  'TOP-023': '#2e6f40',
+  'TOP-024': '#6e242c',
+  'TOP-025': '#7eb6df',
+  'TOP-026': '#b8262a',
   'BOT-001': '#3d4042',
   'BOT-002': '#1f2c40',
   'BOT-003': '#85888a',
@@ -254,7 +272,9 @@ type TopColourKey =
   | 'charcoal_black'
   | 'grey'
   | 'olive'
+  | 'green'
   | 'red'
+  | 'maroon'
   | 'beige'
   | 'pink'
   | 'brown'
@@ -262,12 +282,14 @@ type TopColourKey =
 const TOP_COLOUR_OPTIONS: [TopColourKey, string][] = [
   ['any', 'Any top colour'],
   ['white', 'White / Ecru / Ivory'],
-  ['light_blue', 'Light Blue / Dusty Blue'],
+  ['light_blue', 'Light / Sky Blue'],
   ['navy', 'Navy'],
   ['charcoal_black', 'Charcoal / Black'],
   ['grey', 'Heather Grey'],
   ['olive', 'Olive'],
+  ['green', 'Forest Green'],
   ['red', 'Red'],
+  ['maroon', 'Maroon / Burgundy'],
   ['beige', 'Dark Beige / Camel'],
   ['pink', 'Pale Pink'],
   ['brown', 'Espresso / Dark Brown'],
@@ -388,6 +410,37 @@ const TOP_COLOUR_GUIDE: Record<
     ],
     avoid: 'Matching olive chinos with an olive shirt (keep contrast between top and bottom).',
   },
+  green: {
+    label: 'Forest Green',
+    bottoms: [
+      { name: 'Stone', hex: '#cfc2ac' },
+      { name: 'Black Jeans', hex: '#1d1f20' },
+      { name: 'Dark Indigo', hex: '#28364d' },
+      { name: 'Charcoal', hex: '#3d4042' },
+    ],
+    accessories: [
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+      { name: 'Grey Walking Sneaker', hex: '#d6d4ce' },
+      { name: 'Dark-Brown Loafer + Brown Belt', hex: '#4c3224' },
+    ],
+    avoid: 'Bright red outer layers or matching green/olive chinos.',
+  },
+  maroon: {
+    label: 'Maroon / Burgundy',
+    bottoms: [
+      { name: 'Black Jeans', hex: '#1d1f20' },
+      { name: 'Charcoal', hex: '#3d4042' },
+      { name: 'Stone', hex: '#cfc2ac' },
+      { name: 'Dark Indigo', hex: '#28364d' },
+      { name: 'Navy', hex: '#1f2c40' },
+    ],
+    accessories: [
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+      { name: 'Black Chelsea Boot', hex: '#1e1f21' },
+      { name: 'Dark-Brown Loafer', hex: '#4c3224' },
+    ],
+    avoid: 'Bright orange-red jackets or olive trousers.',
+  },
   red: {
     label: 'Red',
     bottoms: [
@@ -479,6 +532,10 @@ const ITEM_TOP_COLOUR: Record<string, TopColourKey> = {
   'TOP-020': 'white',
   'TOP-021': 'olive',
   'TOP-022': 'white',
+  'TOP-023': 'green',
+  'TOP-024': 'maroon',
+  'TOP-025': 'light_blue',
+  'TOP-026': 'red',
   'CAS-001': 'grey',
   'CAS-002': 'navy',
   'CAS-004': 'grey',
@@ -523,6 +580,9 @@ export default function App() {
   const [buySeason, setBuySeason] = useState<SeasonFilter>('all')
   const [showMoreFilters, setShowMoreFilters] = useState(false)
   const [visibleLimit, setVisibleLimit] = useState(24)
+  const [wheelHex, setWheelHex] = useState('#2e6f40')
+  const [wheelRole, setWheelRole] = useState<DressSlotRole>('top')
+  const [wheelVibe, setWheelVibe] = useState<PaletteVibe>('smart')
   const [inspectContext, setInspectContext] = useState<{
     item: Item
     outfitId?: string
@@ -1393,17 +1453,210 @@ export default function App() {
         </section>
       )}
 
+      {screen === 'color' && (() => {
+        const hsl = hexToHsl(wheelHex)
+        const palettes = buildColorWheelPalettes(wheelHex, wheelRole, wheelVibe)
+        const colorName = describeHexColour(wheelHex)
+
+        const closestForSlot = (targetHex: string, slot: 'Top' | 'Bottom' | 'Layer' | 'Shoes' | 'Acc') => {
+          return catalogueData.items
+            .filter(item => {
+              const s = getVisualSlot(item.id, [item.id])
+              if (slot === 'Layer') return item.id.startsWith('LAY-') || s === 'Layer'
+              return s === slot
+            })
+            .map(item => {
+              const hex = ITEM_HEX[item.id] ?? '#888888'
+              const dist = colourDistance(targetHex, hex) - (isOwned(item.id) ? 14 : 0)
+              return { item, hex, dist, owned: isOwned(item.id) }
+            })
+            .sort((a, b) => a.dist - b.dist)
+            .slice(0, 2)
+        }
+
+        return (
+          <section className="screen">
+            <div className="outfits-head">
+              <div>
+                <h2>Color Match</h2>
+              </div>
+              <span className="wheel-live-pill">
+                <span className="palette-swatch" style={{ backgroundColor: wheelHex }} />
+                {colorName}
+              </span>
+            </div>
+
+            <div className="panel" style={{ marginTop: 6 }}>
+              <div className="wheel-top-grid">
+                <ColorWheelPicker hex={wheelHex} onChange={setWheelHex} />
+                <div className="wheel-controls">
+                  <label className="wheel-slider-label">
+                    Shade brightness ({hsl.l}%)
+                    <input
+                      type="range"
+                      min={14}
+                      max={90}
+                      value={hsl.l}
+                      onChange={e => setWheelHex(hslToHex(hsl.h, hsl.s, Number(e.target.value)))}
+                    />
+                  </label>
+                  <label className="wheel-native-picker">
+                    <span>Exact shade</span>
+                    <input
+                      type="color"
+                      value={wheelHex}
+                      onChange={e => setWheelHex(e.target.value)}
+                      aria-label="Pick custom hex colour"
+                    />
+                  </label>
+                  <div className="wheel-role-group">
+                    <span>Piece is</span>
+                    <div className="wheel-mini-pills">
+                      {(
+                        [
+                          ['top', 'Top'],
+                          ['outer', 'Jacket'],
+                          ['bottom', 'Bottom'],
+                          ['shoe', 'Shoes'],
+                        ] as [DressSlotRole, string][]
+                      ).map(([val, label]) => (
+                        <button
+                          key={val}
+                          type="button"
+                          className={wheelRole === val ? 'active' : ''}
+                          onClick={() => setWheelRole(val)}
+                        >
+                          {label}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="chips" style={{ paddingBottom: 2, paddingTop: 10 }}>
+                {WHEEL_QUICK_SWATCHES.map(sw => (
+                  <button
+                    type="button"
+                    key={sw.name}
+                    className={wheelHex.toLowerCase() === sw.hex.toLowerCase() ? 'active' : ''}
+                    onClick={() => setWheelHex(sw.hex)}
+                    style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
+                  >
+                    <span
+                      className="palette-swatch"
+                      style={{ backgroundColor: sw.hex, width: 10, height: 10, flexBasis: 10 }}
+                    />
+                    {sw.name}
+                  </button>
+                ))}
+              </div>
+
+              <div className="chips" style={{ paddingTop: 6, paddingBottom: 0 }}>
+                {(
+                  [
+                    ['smart', 'Smart Casual'],
+                    ['formal', 'Formal'],
+                    ['casual', 'Street / Casual'],
+                    ['date', 'Date / Night'],
+                    ['ethnic', 'Ethnic'],
+                  ] as [PaletteVibe, string][]
+                ).map(([v, label]) => (
+                  <button
+                    type="button"
+                    key={v}
+                    className={wheelVibe === v ? 'active' : ''}
+                    onClick={() => setWheelVibe(v)}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="outfit-results" style={{ marginTop: 12 }}>
+              {palettes.map(pal => (
+                <article className="outfit-card-clean" key={pal.id}>
+                  <h3 style={{ marginTop: 0 }}>{pal.title}</h3>
+                  <p className="muted" style={{ marginTop: 0, marginBottom: 10, fontSize: 11 }}>
+                    {pal.rule}
+                  </p>
+
+                  <div className="palette-bar-wrap">
+                    <div className="palette-bar">
+                      {pal.pieces.map((p, idx) => (
+                        <span
+                          key={`${pal.id}-${idx}`}
+                          className={`palette-seg ${idx === 0 ? 'is-top' : ''}`}
+                          style={{ backgroundColor: p.hex }}
+                          title={`${p.role}: ${p.label}`}
+                        />
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="wheel-palette-slots">
+                    {pal.pieces.map((p, idx) => {
+                      const matches = closestForSlot(p.hex, p.searchSlot)
+                      return (
+                        <div className="wheel-slot-box" key={`${p.role}-${idx}`}>
+                          <div className="wheel-slot-head">
+                            <span
+                              className="palette-swatch"
+                              style={{ backgroundColor: p.hex, width: 14, height: 14, flexBasis: 14 }}
+                            />
+                            <div>
+                              <small>{p.role}</small>
+                              <strong>{p.label}</strong>
+                            </div>
+                          </div>
+                          {matches.length > 0 && (
+                            <div className="wheel-slot-items">
+                              {matches.map(m => (
+                                <button
+                                  type="button"
+                                  key={m.item.id}
+                                  className="wheel-item-chip"
+                                  onClick={() => openItemModal(m.item)}
+                                >
+                                  <img src={itemImage(m.item)} alt={m.item.name} loading="lazy" />
+                                  <span>
+                                    {m.owned ? '✓ ' : ''}
+                                    {compactPieceName(m.item.name)}
+                                  </span>
+                                </button>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      )
+                    })}
+                  </div>
+
+                  <p className="outfit-need-line" style={{ marginTop: 8 }}>
+                    <b>Avoid:</b> {pal.avoid}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </section>
+        )
+      })()}
+
       <nav>
         {(
           [
             ['home', 'Home'],
             ['wardrobe', 'Wardrobe'],
             ['outfits', 'Outfits'],
-            ['buy', 'Buy mode'],
+            ['buy', 'Buy'],
+            ['color', 'Color'],
           ] as [Screen, string][]
         ).map(([id, label]) => (
           <button key={id} className={screen === id ? 'active' : ''} onClick={() => setScreen(id)}>
-            <span>{id === 'home' ? '◈' : id === 'wardrobe' ? '▦' : id === 'outfits' ? '✦' : '↗'}</span>
+            <span>
+              {id === 'home' ? '◈' : id === 'wardrobe' ? '▦' : id === 'outfits' ? '✦' : id === 'buy' ? '↗' : '◔'}
+            </span>
             {label}
           </button>
         ))}
@@ -1727,5 +1980,55 @@ function VisualPiece({
         <strong>{compactPieceName(item.name)}</strong>
       </div>
     </button>
+  )
+}
+
+function ColorWheelPicker({ hex, onChange }: { hex: string; onChange: (nextHex: string) => void }) {
+  const hsl = hexToHsl(hex)
+
+  const handlePoint = (clientX: number, clientY: number, el: HTMLDivElement) => {
+    const rect = el.getBoundingClientRect()
+    const cx = rect.left + rect.width / 2
+    const cy = rect.top + rect.height / 2
+    const dx = clientX - cx
+    const dy = clientY - cy
+    const radius = rect.width / 2
+    const dist = Math.min(radius, Math.sqrt(dx * dx + dy * dy))
+    const angleDeg = ((Math.atan2(dy, dx) * 180) / Math.PI + 360) % 360
+    const sat = Math.round((dist / radius) * 100)
+    onChange(hslToHex(angleDeg, sat, hsl.l))
+  }
+
+  const rad = (hsl.h * Math.PI) / 180
+  const rPct = (hsl.s / 100) * 50
+  const dotLeft = 50 + rPct * Math.cos(rad)
+  const dotTop = 50 + rPct * Math.sin(rad)
+
+  return (
+    <div
+      className="color-wheel-surface"
+      role="slider"
+      aria-label="Color wheel hue and saturation picker"
+      aria-valuetext={hex}
+      onPointerDown={e => {
+        e.currentTarget.setPointerCapture(e.pointerId)
+        handlePoint(e.clientX, e.clientY, e.currentTarget)
+      }}
+      onPointerMove={e => {
+        if (e.buttons !== 1 && e.pointerType === 'mouse') return
+        if (e.currentTarget.hasPointerCapture(e.pointerId) || e.buttons === 1) {
+          handlePoint(e.clientX, e.clientY, e.currentTarget)
+        }
+      }}
+    >
+      <div
+        className="color-wheel-thumb"
+        style={{
+          left: `${dotLeft}%`,
+          top: `${dotTop}%`,
+          backgroundColor: hex,
+        }}
+      />
+    </div>
   )
 }
