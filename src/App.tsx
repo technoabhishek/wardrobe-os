@@ -1,6 +1,14 @@
 import { useEffect, useMemo, useState, type ChangeEvent } from 'react'
 import catalogueData from '../data/wardrobe-catalogue.json'
 import outfitData from '../data/outfit-library.json'
+import {
+  compactPieceName,
+  computeAttractivenessScore,
+  getReplacementOptions,
+  getVisualSlot,
+  sortOutfitItemsForDisplay,
+  weatherPill,
+} from './outfitLogic'
 
 type Item = (typeof catalogueData.items)[number]
 type Status = 'owned' | 'missing' | 'partial' | 'not_interested'
@@ -135,28 +143,18 @@ const ITEM_HEX: Record<string, string> = {
 }
 
 function itemSlot(id: string, allItems: string[]): 'Top' | 'Bottom' | 'Shoes' | 'Layer' | 'Acc' {
-  if (
-    id.startsWith('TOP-') ||
-    ['ETH-001', 'ETH-003', 'ETH-005', 'GYM-001', 'GYM-005', 'GYM-006', 'GYM-007', 'CAS-002', 'CAS-004'].includes(id)
-  ) {
-    return 'Top'
+  return getVisualSlot(id, allItems)
+}
+
+function loadInitialSwaps(): Record<string, Record<string, string>> {
+  try {
+    const raw = localStorage.getItem('wardrobe-outfit-swaps')
+    if (!raw) return {}
+    const parsed = JSON.parse(raw)
+    return parsed && typeof parsed === 'object' ? parsed : {}
+  } catch {
+    return {}
   }
-  const hasBaseTop = allItems.some(
-    x =>
-      x.startsWith('TOP-') ||
-      ['ETH-001', 'ETH-003', 'ETH-005', 'GYM-001', 'GYM-005', 'GYM-006', 'GYM-007', 'CAS-002', 'CAS-004'].includes(x)
-  )
-  if (!hasBaseTop && ['LAY-003', 'LAY-007', 'LAY-016', 'LAY-017', 'LAY-004', 'CAS-001', 'CAS-006', 'CAS-007'].includes(id)) {
-    return 'Top'
-  }
-  if (id.startsWith('BOT-') || ['ETH-002', 'GYM-002', 'GYM-003', 'GYM-008', 'GYM-009', 'CAS-003', 'CAS-008'].includes(id)) {
-    return 'Bottom'
-  }
-  if (id.startsWith('SHO-') || ['GYM-004', 'CAS-005'].includes(id)) {
-    return 'Shoes'
-  }
-  if (id.startsWith('ACC-')) return 'Acc'
-  return 'Layer'
 }
 
 const statusLabel: Record<Status, string> = {
@@ -470,6 +468,7 @@ function topColourMatches(items: string[], filter: TopColourKey) {
 export default function App() {
   const [screen, setScreen] = useState<Screen>('home')
   const [statuses, setStatuses] = useState<Record<string, Status>>(loadInitialStatuses)
+  const [outfitSwaps, setOutfitSwaps] = useState<Record<string, Record<string, string>>>(loadInitialSwaps)
   const [query, setQuery] = useState('')
   const [selectedGroup, setSelectedGroup] = useState('all')
   const [statusFilter, setStatusFilter] = useState<'all' | Status>('all')
@@ -483,7 +482,13 @@ export default function App() {
   const [buyGroup, setBuyGroup] = useState('all')
   const [buySeason, setBuySeason] = useState<SeasonFilter>('all')
   const [showMoreFilters, setShowMoreFilters] = useState(false)
-  const [inspectItem, setInspectItem] = useState<Item | null>(null)
+  const [inspectContext, setInspectContext] = useState<{
+    item: Item
+    outfitId?: string
+    originalId?: string
+  } | null>(null)
+  const [swapOwnedOnly, setSwapOwnedOnly] = useState(false)
+  const [showItemSpecs, setShowItemSpecs] = useState(false)
   const [showProfile, setShowProfile] = useState(false)
   const [importText, setImportText] = useState('')
   const [syncNote, setSyncNote] = useState('')
@@ -495,6 +500,14 @@ export default function App() {
       // Ignore storage quota errors
     }
   }, [statuses])
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('wardrobe-outfit-swaps', JSON.stringify(outfitSwaps))
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [outfitSwaps])
 
   useEffect(() => {
     if (navigator.storage?.persist) {
@@ -543,43 +556,74 @@ export default function App() {
     return groups
   }, [visibleItems, statuses])
 
+  const openItemModal = (item: Item, outfitId?: string, originalId?: string) => {
+    setSwapOwnedOnly(false)
+    setShowItemSpecs(!outfitId)
+    setInspectContext({ item, outfitId, originalId })
+  }
+
+  const applySwap = (outfitId: string, originalId: string, replacementId: string) => {
+    setOutfitSwaps(current => {
+      const nextForOutfit = { ...(current[outfitId] ?? {}) }
+      if (replacementId === originalId) {
+        delete nextForOutfit[originalId]
+      } else {
+        nextForOutfit[originalId] = replacementId
+      }
+      if (Object.keys(nextForOutfit).length === 0) {
+        const next = { ...current }
+        delete next[outfitId]
+        return next
+      }
+      return { ...current, [outfitId]: nextForOutfit }
+    })
+    setInspectContext(null)
+  }
+
+  const resetOutfitSwaps = (outfitId: string) => {
+    setOutfitSwaps(current => {
+      const next = { ...current }
+      delete next[outfitId]
+      return next
+    })
+  }
+
   const baseOutfits = useMemo(
     () =>
       outfitData.outfits
+        .map(outfit => {
+          const swaps = outfitSwaps[outfit.id] ?? {}
+          const swappedEntries = outfit.items.map(origId => ({
+            origId,
+            activeId: swaps[origId] ?? origId,
+          }))
+          const orderedIds = sortOutfitItemsForDisplay(swappedEntries.map(e => e.activeId))
+          const origByActive = new Map(swappedEntries.map(e => [e.activeId, e.origId]))
+          const attractiveness = computeAttractivenessScore(outfit, orderedIds, itemMap)
+          const missing = orderedIds.filter(id => !isOwned(id))
+
+          return {
+            outfit,
+            effectiveItems: orderedIds,
+            origByActive,
+            hasSwaps: Object.keys(swaps).length > 0,
+            missing,
+            ownedCount: orderedIds.length - missing.length,
+            attractiveness,
+          }
+        })
         .filter(
-          outfit =>
+          ({ outfit, effectiveItems }) =>
             (outfitSection === 'all' || outfit.section === outfitSection) &&
             (occasion === 'any' || outfit.occasion.includes(occasion)) &&
             weatherMatches(outfit.tempBand, weather) &&
             (timeOfDay === 'any' || outfit.time.includes(timeOfDay)) &&
-            topColourMatches(outfit.items, topColour) &&
-            (selectedId === 'all' || outfit.items.includes(selectedId))
+            topColourMatches(effectiveItems, topColour) &&
+            (selectedId === 'all' || effectiveItems.includes(selectedId))
         )
-        .map(outfit => {
-          const missing = outfit.items.filter(id => !isOwned(id))
-          const substitutions = missing
-            .map(missingId => {
-              const missingItem = itemMap.get(missingId)
-              if (!missingItem) return null
-              const ownedAlt = catalogueData.items.find(
-                cand =>
-                  cand.id !== missingId &&
-                  isOwned(cand.id) &&
-                  (cand.category === missingItem.category || missingItem.compatible.includes(cand.id))
-              )
-              return ownedAlt ? `${missingItem.name} → ${ownedAlt.name}` : null
-            })
-            .filter((entry): entry is string => Boolean(entry))
-
-          return {
-            outfit,
-            missing,
-            substitutions,
-            availability: Math.round(((outfit.items.length - missing.length) / outfit.items.length) * 100),
-          }
-        })
-        .sort((a, b) => b.availability - a.availability),
-    [outfitSection, occasion, weather, timeOfDay, topColour, selectedId, statuses]
+        // Always ranked descending by hidden attractiveness score (never exposed in UI)
+        .sort((a, b) => b.attractiveness - a.attractiveness || a.outfit.id.localeCompare(b.outfit.id)),
+    [outfitSection, occasion, weather, timeOfDay, topColour, selectedId, statuses, outfitSwaps]
   )
 
   const readyCount = useMemo(() => baseOutfits.filter(entry => entry.missing.length === 0).length, [baseOutfits])
@@ -677,7 +721,6 @@ export default function App() {
         <div className="brand">
           <span>W</span>
           <div>
-            <p>PERSONAL SYSTEM</p>
             <h1>Wardrobe OS</h1>
           </div>
         </div>
@@ -691,13 +734,13 @@ export default function App() {
               setQuery('')
               setScreen('wardrobe')
             }}
-            title="Jump to all clothes you already own"
+            title="View owned items"
           >
             <span className="save-dot" />
-            My Owned ({owned})
+            Owned ({owned})
           </button>
           <button className="avatar" aria-label="Wardrobe settings and backup" onClick={() => setShowProfile(true)}>
-            A
+            ⚙︎
           </button>
         </div>
       </header>
@@ -705,15 +748,13 @@ export default function App() {
       {screen === 'home' && (
         <section className="screen">
           <div className="hero">
-            <p className="eyebrow">DAILY WARDROBE</p>
-            <h2>Dress like you planned it.</h2>
+            <h2>Dress effortlessly.</h2>
             <p>
-              {owned} items marked owned across {outfitData.outfits.length} outfits. Tap any garment to mark owned or
-              inspect its fit.
+              {owned} owned · {readyCount} ready to wear across {outfitData.outfits.length} outfits.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, position: 'relative', zIndex: 1 }}>
               <button onClick={() => setScreen('wardrobe')}>
-                1. Mark what you own <span>→</span>
+                Mark owned <span>→</span>
               </button>
               <button
                 onClick={() => setScreen('outfits')}
@@ -723,7 +764,7 @@ export default function App() {
                   border: '1px solid rgba(229,231,203,0.35)',
                 }}
               >
-                2. See {outfitData.outfits.length} outfits
+                Browse outfits
               </button>
             </div>
           </div>
@@ -731,23 +772,22 @@ export default function App() {
           <div className="metric-grid">
             <article>
               <strong>{owned}</strong>
-              <span>items owned</span>
+              <span>Owned</span>
             </article>
             <article>
               <strong>{readyCount}</strong>
-              <span>ready outfits</span>
+              <span>Ready</span>
             </article>
             <article>
               <strong>{outfitData.outfits.length}</strong>
-              <span>total outfits</span>
+              <span>Outfits</span>
             </article>
           </div>
 
           <section className="panel">
             <div className="section-title">
               <div>
-                <p className="eyebrow">YOUR CLOSET ({owned} OWNED)</p>
-                <h3>Clothes you already own</h3>
+                <h3>My Owned</h3>
               </div>
               <button
                 className="text-button"
@@ -758,7 +798,7 @@ export default function App() {
                   setScreen('wardrobe')
                 }}
               >
-                Manage owned
+                Manage
               </button>
             </div>
             <div className="owned-shelf-row">
@@ -767,7 +807,7 @@ export default function App() {
                   type="button"
                   key={item.id}
                   className="owned-shelf-pill"
-                  onClick={() => setInspectItem(item)}
+                  onClick={() => openItemModal(item)}
                 >
                   <img src={itemImage(item)} alt={item.name} loading="lazy" />
                   <span>{item.name.split(' ').slice(0, 2).join(' ')}</span>
@@ -779,22 +819,20 @@ export default function App() {
           <section className="panel">
             <div className="section-title">
               <div>
-                <p className="eyebrow">BUY MODE · WINTER → SUMMER → RAINY</p>
-                <h3>Highest-versatility next buys</h3>
+                <h3>Next Priority Buys</h3>
               </div>
               <button className="text-button" onClick={() => setScreen('buy')}>
-                Open
+                View all
               </button>
             </div>
             <div className="purchase-list">
-              {priorities.slice(0, 4).map(({ item, coverage, completes }) => (
-                <div key={item.id} onClick={() => setInspectItem(item)}>
+              {priorities.slice(0, 4).map(({ item, coverage }) => (
+                <div key={item.id} onClick={() => openItemModal(item)}>
                   <img className="purchase-thumb" src={itemImage(item)} alt={item.name} loading="lazy" />
                   <div>
                     <strong>{item.name}</strong>
                     <small>
-                      {seasonLabel[item.season]} · unlocks {coverage} outfits
-                      {completes ? ` · completes ${completes}` : ''} · ₹{item.price}
+                      {coverage} outfits · ₹{item.price}
                     </small>
                   </div>
                 </div>
@@ -806,57 +844,27 @@ export default function App() {
 
       {screen === 'wardrobe' && (
         <section className="screen">
-          <div className="page-head">
-            <p className="eyebrow">VISUAL WARDROBE · {catalogueData.items.length} ITEMS</p>
-            <h2>Mark everything you own.</h2>
-          </div>
-
-          {ownedItems.length > 0 && (
-            <div className="owned-shelf">
-              <div className="section-title" style={{ marginBottom: 4 }}>
-                <span className="eyebrow">MY OWNED CLOTHES ({ownedItems.length})</span>
-                <button
-                  type="button"
-                  className="text-button"
-                  onClick={() => {
-                    setStatusFilter(statusFilter === 'owned' ? 'all' : 'owned')
-                    setSelectedGroup('all')
-                  }}
-                >
-                  {statusFilter === 'owned' ? 'Show all' : 'Filter owned'}
-                </button>
-              </div>
-              <div className="owned-shelf-row">
-                {ownedItems.map(item => (
-                  <button
-                    type="button"
-                    key={item.id}
-                    className="owned-shelf-pill"
-                    onClick={() => setInspectItem(item)}
-                  >
-                    <img src={itemImage(item)} alt={item.name} loading="lazy" />
-                    <span>{item.name.split(' ').slice(0, 2).join(' ')}</span>
-                  </button>
-                ))}
-              </div>
+          <div className="outfits-head">
+            <div>
+              <h2>Wardrobe · {catalogueData.items.length}</h2>
             </div>
-          )}
+            <span className="outfit-avail-pill is-ready">{owned} owned</span>
+          </div>
 
           <input
             className="search"
-            style={{ marginTop: 12 }}
             value={query}
             onChange={event => setQuery(event.target.value)}
-            placeholder="Search shirts, fits, sweaters, puffers, gym tees..."
+            placeholder="Search shirts, jeans, shoes, jackets..."
           />
 
           <div className="chips" style={{ paddingBottom: 4 }}>
             {(
               [
                 ['all', `All (${catalogueData.items.length})`],
-                ['owned', `My Owned (${owned})`],
+                ['owned', `Owned (${owned})`],
                 ['partial', `Partly (${partialCount})`],
-                ['missing', `Still Need (${missingCount})`],
+                ['missing', `Need (${missingCount})`],
               ] as ['all' | Status, string][]
             ).map(([val, label]) => (
               <button
@@ -874,7 +882,7 @@ export default function App() {
 
           <div className="chips" style={{ paddingTop: 4 }}>
             <button className={selectedGroup === 'all' ? 'active' : ''} onClick={() => setSelectedGroup('all')}>
-              All sections
+              All
             </button>
             {groupOrder.map(g => (
               <button className={selectedGroup === g ? 'active' : ''} onClick={() => setSelectedGroup(g)} key={g}>
@@ -889,7 +897,7 @@ export default function App() {
                 <div className="group-header">
                   <h3>{group.name}</h3>
                   <span>
-                    {group.ownedCount}/{catalogueData.items.filter(i => i.group === group.name).length} owned
+                    {group.ownedCount}/{catalogueData.items.filter(i => i.group === group.name).length}
                   </span>
                 </div>
                 <div className="catalogue-grid">
@@ -897,9 +905,8 @@ export default function App() {
                     const st = statusOf(item.id)
                     return (
                       <article className="item-card" key={item.id}>
-                        <div className="item-photo" onClick={() => setInspectItem(item)}>
+                        <div className="item-photo" onClick={() => openItemModal(item)}>
                           <img src={itemImage(item)} alt={item.name} loading="lazy" />
-                          <span className="item-badge-id">{item.id}</span>
                           <span className={`item-badge-status status-${st}`}>{shortStatus[st]}</span>
                         </div>
                         <div className="item-copy">
@@ -908,16 +915,15 @@ export default function App() {
                               className="palette-swatch"
                               style={{
                                 backgroundColor: ITEM_HEX[item.id] ?? '#c7c3b3',
-                                width: 10,
-                                height: 10,
-                                flexBasis: 10,
+                                width: 9,
+                                height: 9,
+                                flexBasis: 9,
                               }}
                             />
                             {item.colour}
                           </p>
                           <h3>{item.name}</h3>
-                          <small>{item.fabric}</small>
-                          <span className="fit-line">Fit: {shortFit(item.fit)}</span>
+                          <span className="fit-line">{shortFit(item.fit)}</span>
                           <div className="item-bottom">
                             <span>{item.price === 'Owned' ? 'Owned' : `₹${item.price}`}</span>
                             <button
@@ -925,7 +931,7 @@ export default function App() {
                               className={`quick-own-btn ${st === 'owned' ? 'is-owned' : ''}`}
                               onClick={() => toggleOwned(item.id)}
                             >
-                              {st === 'owned' ? '✓ Owned' : '+ Owned'}
+                              {st === 'owned' ? '✓ Owned' : '+ Own'}
                             </button>
                           </div>
                         </div>
@@ -937,7 +943,7 @@ export default function App() {
             ))
           ) : (
             <div className="empty" style={{ marginTop: 12 }}>
-              <p>No items match this filter combination.</p>
+              <p>No matching items.</p>
               <button
                 className="secondary-action"
                 onClick={() => {
@@ -946,7 +952,7 @@ export default function App() {
                   setQuery('')
                 }}
               >
-                Show all {catalogueData.items.length} items
+                Show all
               </button>
             </div>
           )}
@@ -957,21 +963,20 @@ export default function App() {
         <section className="screen">
           <div className="outfits-head">
             <div>
-              <p className="eyebrow">OUTFITS · {outfitResults.length} SHOWN</p>
-              <h2>Pick &amp; swipe.</h2>
+              <h2>Outfits · {outfitResults.length}</h2>
             </div>
             <button
               type="button"
               className={`filter-toggle-btn ${showMoreFilters || timeOfDay !== 'any' || selectedId !== 'all' ? 'active' : ''}`}
               onClick={() => setShowMoreFilters(v => !v)}
             >
-              {showMoreFilters ? 'Hide filters ▴' : 'More filters ▾'}
+              {showMoreFilters ? 'Less ▴' : 'Filters ▾'}
             </button>
           </div>
 
           <div className="chips" style={{ paddingTop: 0, paddingBottom: 8 }}>
             <button className={outfitSection === 'all' ? 'active' : ''} onClick={() => setOutfitSection('all')}>
-              All ({outfitData.outfits.length})
+              All
             </button>
             {outfitSections.map(sec => (
               <button
@@ -996,12 +1001,12 @@ export default function App() {
 
             <select aria-label="Weather" value={weather} onChange={event => setWeather(event.target.value)}>
               <option value="any">Temp: All</option>
-              <option value="extreme">Extreme (&lt;5°C)</option>
-              <option value="cold">Cold (5–15°C)</option>
-              <option value="cool">Cool (15–22°C)</option>
-              <option value="normal">Normal (22–28°C)</option>
-              <option value="summer">Summer (28–38°C)</option>
-              <option value="rain">Rainy</option>
+              <option value="extreme">❄️ &lt;5°C</option>
+              <option value="cold">🧥 5–15°C</option>
+              <option value="cool">🌤️ 15–22°C</option>
+              <option value="normal">☀️ 22–28°C</option>
+              <option value="summer">🔥 28–38°C</option>
+              <option value="rain">🌧️ Rainy</option>
             </select>
 
             <select
@@ -1020,19 +1025,19 @@ export default function App() {
           {showMoreFilters && (
             <div className="extra-filters">
               <label>
-                Time of day
+                Time
                 <select value={timeOfDay} onChange={event => setTimeOfDay(event.target.value as TimeKey)}>
                   <option value="any">Any time</option>
-                  <option value="morning_day">Morning / Daytime</option>
-                  <option value="evening">Evening / Dinner</option>
+                  <option value="morning_day">Morning / Day</option>
+                  <option value="evening">Evening</option>
                   <option value="late_night">Late Night</option>
                 </select>
               </label>
 
               <label>
-                Build around item
+                Anchor piece
                 <select value={selectedId} onChange={event => setSelectedId(event.target.value)}>
-                  <option value="all">Any garment</option>
+                  <option value="all">Any piece</option>
                   {catalogueData.items.map(item => (
                     <option value={item.id} key={item.id}>
                       {item.name}
@@ -1049,7 +1054,7 @@ export default function App() {
                 All ({baseOutfits.length})
               </button>
               <button className={readiness === 'ready' ? 'active' : ''} onClick={() => setReadiness('ready')}>
-                Ready now ({readyCount})
+                ✓ Ready ({readyCount})
               </button>
               <button className={readiness === 'almost' ? 'active' : ''} onClick={() => setReadiness('almost')}>
                 1 away ({almostCount})
@@ -1082,8 +1087,7 @@ export default function App() {
 
           {topColour !== 'any' && (
             <div className="colour-guide-card">
-              <span className="eyebrow">BEST MATCHES FOR {TOP_COLOUR_GUIDE[topColour].label.toUpperCase()}</span>
-              <div className="colour-guide-row">
+              <div className="colour-guide-row" style={{ marginTop: 0 }}>
                 <b>Bottoms:</b>
                 {TOP_COLOUR_GUIDE[topColour].bottoms.map(b => (
                   <span key={b.name} className="palette-chip">
@@ -1093,7 +1097,7 @@ export default function App() {
                 ))}
               </div>
               <div className="colour-guide-row">
-                <b>Shoes/Acc:</b>
+                <b>Shoes / Acc:</b>
                 {TOP_COLOUR_GUIDE[topColour].accessories.map(a => (
                   <span key={a.name} className="palette-chip">
                     <span className="palette-swatch" style={{ backgroundColor: a.hex }} />
@@ -1101,79 +1105,74 @@ export default function App() {
                   </span>
                 ))}
               </div>
-              <p className="muted" style={{ marginTop: 6, fontSize: 11 }}>
-                <b>Avoid:</b> {TOP_COLOUR_GUIDE[topColour].avoid}
+              <p className="muted" style={{ marginTop: 5, fontSize: 10.5 }}>
+                <b>Skip:</b> {TOP_COLOUR_GUIDE[topColour].avoid}
               </p>
             </div>
           )}
 
           <div className="outfit-results">
             {outfitResults.length ? (
-              outfitResults.map(({ outfit, availability, missing, substitutions }) => {
-                const paletteSummary = outfit.items
-                  .slice(0, 4)
-                  .map(id => itemMap.get(id)?.colour.split('/')[0].trim())
-                  .filter(Boolean)
-                  .join(' · ')
+              outfitResults.map(({ outfit, effectiveItems, origByActive, hasSwaps, missing, ownedCount }) => {
+                const ready = missing.length === 0
                 return (
                   <article className="outfit-card-clean" key={outfit.id}>
                     <div className="outfit-top">
-                      <span>
-                        {outfit.id} · {outfit.weather}
-                      </span>
-                      <span className={`outfit-avail-pill ${availability === 100 ? 'is-ready' : ''}`}>
-                        {availability === 100 ? 'Ready · 100%' : `${availability}% owned`}
-                      </span>
+                      <span className="weather-chip">{weatherPill(outfit.tempBand)}</span>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                        {hasSwaps && (
+                          <button
+                            type="button"
+                            className="swap-reset-chip"
+                            onClick={() => resetOutfitSwaps(outfit.id)}
+                            title="Restore original pieces"
+                          >
+                            ↺ Original
+                          </button>
+                        )}
+                        <span className={`outfit-avail-pill ${ready ? 'is-ready' : ''}`}>
+                          {ready ? '✓ Ready' : `${ownedCount}/${effectiveItems.length} owned`}
+                        </span>
+                      </div>
                     </div>
                     <h3>{outfit.name}</h3>
 
                     <div className="palette-bar-wrap" aria-label="Outfit colour palette">
                       <div className="palette-bar">
-                        {outfit.items.map((id, idx) => (
+                        {effectiveItems.map((id, idx) => (
                           <span
                             key={`${id}-${idx}`}
                             className={`palette-seg ${idx === 0 ? 'is-top' : ''}`}
                             style={{ backgroundColor: ITEM_HEX[id] ?? '#c7c3b3' }}
-                            title={`${itemSlot(id, outfit.items)}: ${itemMap.get(id)?.colour ?? ''}`}
+                            title={itemMap.get(id)?.colour ?? ''}
                           />
                         ))}
                       </div>
-                      <span className="palette-names">{paletteSummary}</span>
                     </div>
 
                     <div className="visual-outfit-board">
-                      {outfit.items.map(id => {
+                      {effectiveItems.map(id => {
                         const item = itemMap.get(id)
                         if (!item) return null
+                        const origId = origByActive.get(id) ?? id
                         return (
                           <VisualPiece
-                            key={id}
+                            key={`${id}-${origId}`}
                             item={item}
-                            slot={itemSlot(id, outfit.items)}
+                            slot={itemSlot(id, effectiveItems)}
                             status={statusOf(id)}
-                            onSelect={() => setInspectItem(item)}
+                            swapped={origId !== id}
+                            onSelect={() => openItemModal(item, outfit.id, origId)}
                           />
                         )
                       })}
                     </div>
-
-                    <p className="outfit-note-line">{outfit.notes}</p>
-                    {missing.length > 0 && (
-                      <p className="outfit-need-line">
-                        <b>Need ({missing.length}):</b> {missing.map(id => itemMap.get(id)?.name).join(' · ')}
-                      </p>
-                    )}
-                    {substitutions.length > 0 && (
-                      <p className="outfit-swap-line">
-                        <b>Owned swaps:</b> {substitutions.join(' · ')}
-                      </p>
-                    )}
                   </article>
                 )
               })
             ) : (
               <div className="empty">
-                <p>No outfit matches that exact combination of filters.</p>
+                <p>No matching outfits.</p>
                 <button
                   className="secondary-action"
                   onClick={() => {
@@ -1186,7 +1185,7 @@ export default function App() {
                     setReadiness('all')
                   }}
                 >
-                  Reset outfit filters
+                  Reset filters
                 </button>
               </div>
             )}
@@ -1196,24 +1195,22 @@ export default function App() {
 
       {screen === 'buy' && (
         <section className="screen">
-          <div className="page-head">
-            <p className="eyebrow">BUY MODE · ALL {priorities.length} UNOWNED ITEMS</p>
-            <h2>Buy versatility first.</h2>
-            <p className="muted">
-              Showing every item you don&apos;t own yet ({priorities.length} items) — ranked from highest outfit
-              versatility down to single-outfit pieces, prioritizing Winter &amp; Everyday → Summer &amp; Normal → Rainy.
-            </p>
+          <div className="outfits-head">
+            <div>
+              <h2>Buy Queue · {priorities.length}</h2>
+            </div>
+            <span className="outfit-avail-pill">Winter → Summer → Rainy</span>
           </div>
 
           <div className="chips" style={{ paddingBottom: 4 }}>
             {(
               [
-                ['all', 'All priorities'],
-                ['everyday', 'Everyday casual'],
-                ['winter', '1. Winter'],
-                ['all_season', 'Core basics'],
-                ['summer_normal', '2. Summer & Normal'],
-                ['rainy', '3. Rainy (least need)'],
+                ['all', 'All'],
+                ['everyday', 'Everyday'],
+                ['winter', 'Winter'],
+                ['all_season', 'Core'],
+                ['summer_normal', 'Summer'],
+                ['rainy', 'Rainy'],
               ] as [SeasonFilter, string][]
             ).map(([val, label]) => (
               <button key={val} className={buySeason === val ? 'active' : ''} onClick={() => setBuySeason(val)}>
@@ -1224,7 +1221,7 @@ export default function App() {
 
           <div className="chips" style={{ paddingTop: 4 }}>
             <button className={buyGroup === 'all' ? 'active' : ''} onClick={() => setBuyGroup('all')}>
-              All categories
+              All
             </button>
             {groupOrder.map(g => (
               <button className={buyGroup === g ? 'active' : ''} onClick={() => setBuyGroup(g)} key={g}>
@@ -1241,33 +1238,29 @@ export default function App() {
                   className="buy-thumb"
                   src={itemImage(item)}
                   alt={item.name}
-                  onClick={() => setInspectItem(item)}
+                  onClick={() => openItemModal(item)}
                   loading="lazy"
                 />
-                <div onClick={() => setInspectItem(item)} style={{ cursor: 'pointer' }}>
+                <div onClick={() => openItemModal(item)} style={{ cursor: 'pointer' }}>
                   <p style={{ display: 'flex', alignItems: 'center', gap: 5, flexWrap: 'wrap' }}>
                     <span
                       className="palette-swatch"
-                      style={{ backgroundColor: ITEM_HEX[item.id] ?? '#c7c3b3', width: 10, height: 10, flexBasis: 10 }}
+                      style={{ backgroundColor: ITEM_HEX[item.id] ?? '#c7c3b3', width: 9, height: 9, flexBasis: 9 }}
                     />
                     <span>
-                      {item.colour} · {item.group} · {seasonLabel[item.season]}
-                      {item.everyday ? ' · Everyday' : ''}
+                      {item.colour} · {seasonLabel[item.season]}
                     </span>
                   </p>
                   <h3>{item.name}</h3>
-                  <p className="buy-meta-line">
-                    <b>Fit:</b> {fitDescription(item.fit)}
-                  </p>
-                  <p className="buy-meta-line">
-                    <b>Best value brands:</b> {item.brands.join(', ')}
-                  </p>
-                  <span className="versatility-tag">
-                    Unlocks {coverage} outfits{completes ? ` · completes ${completes} now` : ''}
-                  </span>
-                  <strong>{item.price === 'Owned' ? 'Owned' : `Ideal range: ₹${item.price}`}</strong>
+                  <p className="buy-meta-line">{shortFit(item.fit)} · {item.brands.slice(0, 3).join(', ')}</p>
+                  <div className="buy-bottom-chips">
+                    <span className="versatility-tag">
+                      +{coverage} outfits{completes ? ` (${completes} ready now)` : ''}
+                    </span>
+                    <span className="price-tag">₹{item.price}</span>
+                  </div>
                 </div>
-                <button onClick={() => mark(item.id, 'owned')}>Mark owned</button>
+                <button onClick={() => mark(item.id, 'owned')}>✓ Own</button>
               </article>
             ))}
           </div>
@@ -1290,81 +1283,204 @@ export default function App() {
         ))}
       </nav>
 
-      {inspectItem && (
-        <div className="modal-backdrop" onClick={() => setInspectItem(null)}>
-          <div className="detail-modal" onClick={e => e.stopPropagation()}>
-            <div className="detail-header">
-              <span className="eyebrow">
-                {inspectItem.id} · {inspectItem.group.toUpperCase()}
-              </span>
-              <button className="close-btn" aria-label="Close item details" onClick={() => setInspectItem(null)}>
-                ✕
-              </button>
-            </div>
-            <div className="detail-hero">
-              <img src={itemImage(inspectItem)} alt={inspectItem.name} />
-            </div>
-            <h2>{inspectItem.name}</h2>
-            <p className="muted">
-              Colour: {inspectItem.colour}
-              {inspectItem.alternatives.length ? ` (alt: ${inspectItem.alternatives.join(', ')})` : ''} ·{' '}
-              {inspectItem.price === 'Owned' ? 'Already owned' : `₹${inspectItem.price}`}
-            </p>
+      {inspectContext && (() => {
+        const currentItem = inspectContext.item
+        const contextOutfitEntry = inspectContext.outfitId
+          ? baseOutfits.find(e => e.outfit.id === inspectContext.outfitId)
+          : undefined
+        const replacementsAll =
+          contextOutfitEntry && inspectContext.originalId
+            ? getReplacementOptions(
+                contextOutfitEntry.outfit,
+                currentItem.id,
+                contextOutfitEntry.effectiveItems,
+                catalogueData.items,
+                itemMap,
+                statuses
+              )
+            : []
+        const replacements = swapOwnedOnly ? replacementsAll.filter(r => r.isOwned) : replacementsAll
+        const isSwapped = Boolean(
+          inspectContext.outfitId &&
+            inspectContext.originalId &&
+            inspectContext.originalId !== currentItem.id
+        )
 
-            <div className="status-pills">
-              {(Object.entries(statusLabel) as [Status, string][]).map(([value, label]) => (
+        return (
+          <div className="modal-backdrop" onClick={() => setInspectContext(null)}>
+            <div className="detail-modal" onClick={e => e.stopPropagation()}>
+              <div className="detail-header">
+                <span className="eyebrow">
+                  {inspectContext.outfitId ? 'SWAP OR TOGGLE PIECE' : currentItem.group.toUpperCase()}
+                </span>
                 <button
-                  key={value}
-                  className={statusOf(inspectItem.id) === value ? 'active' : ''}
-                  onClick={() => mark(inspectItem.id, value)}
+                  className="close-btn"
+                  aria-label="Close sheet"
+                  onClick={() => setInspectContext(null)}
                 >
-                  {label}
+                  ✕
                 </button>
-              ))}
-            </div>
+              </div>
 
-            <div className="detail-specs">
-              <div className="detail-spec">
-                <strong>Fit rule</strong>
-                <p>{fitDescription(inspectItem.fit)}</p>
-              </div>
-              <div className="detail-spec">
-                <strong>Fabric</strong>
-                <p>{inspectItem.fabric}</p>
-              </div>
-              <div className="detail-spec">
-                <strong>How to wear</strong>
-                <p>{inspectItem.style}</p>
-              </div>
-              <div className="detail-spec">
-                <strong>Recommended brands</strong>
-                <p>{inspectItem.brands.join(' · ')}</p>
-              </div>
-              <div className="detail-spec">
-                <strong>Avoid</strong>
-                <p>{inspectItem.avoid}</p>
-              </div>
-            </div>
+              {inspectContext.outfitId ? (
+                <div className="sheet-compact-item">
+                  <img src={itemImage(currentItem)} alt={currentItem.name} />
+                  <div>
+                    <h3>{currentItem.name}</h3>
+                    <p>
+                      {currentItem.colour} · {currentItem.price === 'Owned' ? 'Owned' : `₹${currentItem.price}`}
+                    </p>
+                  </div>
+                </div>
+              ) : (
+                <>
+                  <div className="detail-hero">
+                    <img src={itemImage(currentItem)} alt={currentItem.name} />
+                  </div>
+                  <h2>{currentItem.name}</h2>
+                  <p className="muted">
+                    {currentItem.colour} · {currentItem.price === 'Owned' ? 'Owned' : `₹${currentItem.price}`}
+                  </p>
+                </>
+              )}
 
-            <button
-              className="primary-action"
-              onClick={() => {
-                setSelectedId(inspectItem.id)
-                setOutfitSection('all')
-                setOccasion('any')
-                setWeather('any')
-                setTimeOfDay('any')
-                setTopColour('any')
-                setReadiness('all')
-                setInspectItem(null)
-                setScreen('outfits')
-              }}
-            >
-              See outfits using this item
-            </button>
+              <div className="status-pills">
+                {(Object.entries(statusLabel) as [Status, string][]).map(([value, label]) => (
+                  <button
+                    key={value}
+                    className={statusOf(currentItem.id) === value ? 'active' : ''}
+                    onClick={() => mark(currentItem.id, value)}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+
+              {inspectContext.outfitId && inspectContext.originalId && (
+                <div className="swap-section">
+                  <div className="swap-section-head">
+                    <div>
+                      <strong>Best replacements (Best → Worst)</strong>
+                    </div>
+                    <div style={{ display: 'flex', gap: 5 }}>
+                      {isSwapped && (
+                        <button
+                          type="button"
+                          className="swap-filter-pill"
+                          onClick={() =>
+                            applySwap(
+                              inspectContext.outfitId!,
+                              inspectContext.originalId!,
+                              inspectContext.originalId!
+                            )
+                          }
+                        >
+                          ↺ Original
+                        </button>
+                      )}
+                      <button
+                        type="button"
+                        className={`swap-filter-pill ${swapOwnedOnly ? 'active' : ''}`}
+                        onClick={() => setSwapOwnedOnly(v => !v)}
+                      >
+                        Owned only
+                      </button>
+                    </div>
+                  </div>
+
+                  {replacements.length > 0 ? (
+                    <div className="swap-options-list">
+                      {replacements.map((opt, idx) => (
+                        <button
+                          type="button"
+                          key={opt.item.id}
+                          className="swap-option-row"
+                          onClick={() =>
+                            applySwap(
+                              inspectContext.outfitId!,
+                              inspectContext.originalId!,
+                              opt.item.id
+                            )
+                          }
+                        >
+                          <img src={itemImage(opt.item)} alt={opt.item.name} />
+                          <div className="swap-option-copy">
+                            <div className="swap-option-badges">
+                              <span className={`swap-rank-pill ${idx === 0 ? 'is-best' : ''}`}>
+                                {idx === 0 ? 'Best match' : `#${idx + 1}`}
+                              </span>
+                              {opt.isOwned && <span className="swap-owned-pill">✓ Owned</span>}
+                            </div>
+                            <strong>{opt.item.name}</strong>
+                            <span>{opt.reason}</span>
+                          </div>
+                          <span className="swap-use-cta">Use</span>
+                        </button>
+                      ))}
+                    </div>
+                  ) : (
+                    <p className="muted" style={{ marginTop: 6 }}>
+                      No owned matches for this slot yet. Turn off &ldquo;Owned only&rdquo; to browse all options.
+                    </p>
+                  )}
+
+                  <button
+                    type="button"
+                    className="secondary-action"
+                    onClick={() => setShowItemSpecs(v => !v)}
+                  >
+                    {showItemSpecs ? 'Hide fit & brand specs ▴' : 'Fit, fabric & brand specs ▾'}
+                  </button>
+                </div>
+              )}
+
+              {showItemSpecs && (
+                <div className="detail-specs">
+                  <div className="detail-spec">
+                    <strong>Fit</strong>
+                    <p>{fitDescription(currentItem.fit)}</p>
+                  </div>
+                  <div className="detail-spec">
+                    <strong>Fabric</strong>
+                    <p>{currentItem.fabric}</p>
+                  </div>
+                  <div className="detail-spec">
+                    <strong>Styling</strong>
+                    <p>{currentItem.style}</p>
+                  </div>
+                  <div className="detail-spec">
+                    <strong>Best-value brands</strong>
+                    <p>{currentItem.brands.join(' · ')}</p>
+                  </div>
+                  <div className="detail-spec">
+                    <strong>Avoid</strong>
+                    <p>{currentItem.avoid}</p>
+                  </div>
+                </div>
+              )}
+
+              {!inspectContext.outfitId && (
+                <button
+                  className="primary-action"
+                  onClick={() => {
+                    setSelectedId(currentItem.id)
+                    setOutfitSection('all')
+                    setOccasion('any')
+                    setWeather('any')
+                    setTimeOfDay('any')
+                    setTopColour('any')
+                    setReadiness('all')
+                    setInspectContext(null)
+                    setScreen('outfits')
+                  }}
+                >
+                  See outfits using this item
+                </button>
+              )}
+            </div>
           </div>
-        </div>
-      )}
+        )
+      })()}
 
       {showProfile && (
         <div className="modal-backdrop" onClick={() => setShowProfile(false)}>
@@ -1456,26 +1572,33 @@ function VisualPiece({
   item,
   slot,
   status,
+  swapped,
   onSelect,
 }: {
   item: Item
   slot: string
   status: Status
+  swapped?: boolean
   onSelect: () => void
 }) {
   return (
-    <button type="button" className="visual-piece" onClick={onSelect}>
+    <button
+      type="button"
+      className={`visual-piece ${status === 'missing' ? 'is-missing' : ''} ${swapped ? 'is-swapped' : ''}`}
+      onClick={onSelect}
+    >
       <div className="visual-piece-media">
         <img src={itemImage(item)} alt={item.name} loading="lazy" />
         <span className={`visual-piece-dot status-${status}`} aria-label={statusLabel[status]}>
           {status === 'owned' ? '✓' : status === 'partial' ? '◐' : '+'}
         </span>
+        <span className="visual-piece-swap" aria-hidden="true">
+          ⇄
+        </span>
       </div>
       <div className="visual-piece-meta">
-        <span>
-          {slot} · {item.colour.split('/')[0].trim()}
-        </span>
-        <strong>{item.name}</strong>
+        <span>{swapped ? `${slot} · swapped` : slot}</span>
+        <strong>{compactPieceName(item.name)}</strong>
       </div>
     </button>
   )
