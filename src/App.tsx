@@ -25,6 +25,129 @@ const STARTER_OWNED: Record<string, Status> = {
   'LAY-017': 'owned', // Dark-beige high-neck sweater
 }
 
+const FIT_SHORT_LABEL: Record<string, string> = {
+  shirt_tailored: 'Tailored regular (5-8cm ease)',
+  tee_regular: 'Regular clean shoulder',
+  trouser_straight: 'Mid/high rise, straight taper',
+  summer_relaxed: 'Relaxed straight drape',
+  layer_clean: 'Exact shoulder, clean layer',
+  shoe_secure: 'Secure heel & toe room',
+}
+
+function shortFit(fit: string) {
+  if (FIT_SHORT_LABEL[fit]) return FIT_SHORT_LABEL[fit]
+  return fit.split('.')[0]
+}
+
+const ITEM_HEX: Record<string, string> = {
+  'TOP-001': '#f7f6f2',
+  'TOP-002': '#b7cde2',
+  'TOP-003': '#c4d6e8',
+  'TOP-004': '#f3f2ed',
+  'TOP-005': '#a9c3dd',
+  'TOP-006': '#ede5d5',
+  'TOP-007': '#69744d',
+  'TOP-008': '#1f2d42',
+  'TOP-009': '#f0ece1',
+  'TOP-010': '#f2ede1',
+  'TOP-011': '#2d3031',
+  'TOP-012': '#383b3c',
+  'TOP-013': '#f4d5d8',
+  'TOP-014': '#e6eaf0',
+  'TOP-015': '#6f879c',
+  'TOP-016': '#5f6b43',
+  'TOP-017': '#9fa2a4',
+  'TOP-018': '#223148',
+  'TOP-019': '#4b362b',
+  'BOT-001': '#3d4042',
+  'BOT-002': '#1f2c40',
+  'BOT-003': '#85888a',
+  'BOT-004': '#cfc2ac',
+  'BOT-005': '#636d47',
+  'BOT-006': '#28364d',
+  'BOT-007': '#d4c8b4',
+  'BOT-008': '#24334a',
+  'BOT-009': '#1d1f20',
+  'BOT-010': '#223045',
+  'BOT-011': '#d2c7b3',
+  'BOT-012': '#223046',
+  'BOT-013': '#99744d',
+  'LAY-001': '#1f2d42',
+  'LAY-002': '#5d6742',
+  'LAY-003': '#3f4244',
+  'LAY-004': '#223045',
+  'LAY-005': '#233248',
+  'LAY-006': '#3c3f41',
+  'LAY-007': '#223045',
+  'LAY-008': '#212f45',
+  'LAY-009': '#282a2c',
+  'LAY-010': '#464f39',
+  'LAY-011': '#ece8df',
+  'LAY-012': '#bc2e32',
+  'LAY-013': '#26282a',
+  'LAY-014': '#c8b496',
+  'LAY-015': '#44484e',
+  'LAY-016': '#ac262c',
+  'LAY-017': '#9a8062',
+  'SHO-001': '#1c1d1e',
+  'SHO-002': '#4c3224',
+  'SHO-003': '#f6f5f0',
+  'SHO-004': '#1e1f21',
+  'SHO-005': '#b57b4a',
+  'SHO-006': '#543728',
+  'ETH-001': '#f4efe2',
+  'ETH-002': '#f3eee0',
+  'ETH-003': '#263952',
+  'ETH-004': '#23344c',
+  'ETH-005': '#7c8767',
+  'ETH-006': '#cbbba1',
+  'GYM-001': '#222426',
+  'GYM-002': '#1e2022',
+  'GYM-003': '#3b3e40',
+  'GYM-004': '#303235',
+  'GYM-005': '#202e44',
+  'GYM-006': '#9da0a3',
+  'GYM-007': '#5b6543',
+  'GYM-008': '#1f2d42',
+  'GYM-009': '#4a4d50',
+  'GYM-010': '#252729',
+  'ACC-001': '#1b1c1d',
+  'ACC-002': '#553828',
+  'ACC-003': '#c4c7ca',
+  'ACC-004': '#223149',
+  'CAS-001': '#a7aaac',
+  'CAS-002': '#4f5d70',
+  'CAS-003': '#4d5052',
+  'CAS-004': '#8e949a',
+  'CAS-005': '#d6d4ce',
+  'CAS-006': '#233148',
+}
+
+function itemSlot(id: string, allItems: string[]): 'Top' | 'Bottom' | 'Shoes' | 'Layer' | 'Acc' {
+  if (
+    id.startsWith('TOP-') ||
+    ['ETH-001', 'ETH-003', 'ETH-005', 'GYM-001', 'GYM-005', 'GYM-006', 'GYM-007', 'CAS-002', 'CAS-004'].includes(id)
+  ) {
+    return 'Top'
+  }
+  const hasBaseTop = allItems.some(
+    x =>
+      x.startsWith('TOP-') ||
+      ['ETH-001', 'ETH-003', 'ETH-005', 'GYM-001', 'GYM-005', 'GYM-006', 'GYM-007', 'CAS-002', 'CAS-004'].includes(x)
+  )
+  if (!hasBaseTop && ['LAY-003', 'LAY-007', 'LAY-016', 'LAY-017', 'LAY-004', 'CAS-001', 'CAS-006'].includes(id)) {
+    return 'Top'
+  }
+  if (id.startsWith('BOT-') || ['ETH-002', 'GYM-002', 'GYM-003', 'GYM-008', 'GYM-009', 'CAS-003'].includes(id)) {
+    return 'Bottom'
+  }
+  if (id.startsWith('SHO-') || ['GYM-004', 'CAS-005'].includes(id)) {
+    return 'Shoes'
+  }
+  if (id.startsWith('ACC-')) return 'Acc'
+  return 'Layer'
+}
+
 const statusLabel: Record<Status, string> = {
   owned: 'Owned',
   missing: 'Missing',
@@ -194,8 +317,10 @@ export default function App() {
   const isOwned = (id: string) => statuses[id] === 'owned'
   const statusOf = (id: string): Status => statuses[id] ?? 'missing'
   const mark = (id: string, status: Status) => setStatuses(current => ({ ...current, [id]: status }))
+  const toggleOwned = (id: string) => mark(id, isOwned(id) ? 'missing' : 'owned')
 
-  const owned = catalogueData.items.filter(item => statusOf(item.id) === 'owned').length
+  const ownedItems = useMemo(() => catalogueData.items.filter(item => statusOf(item.id) === 'owned'), [statuses])
+  const owned = ownedItems.length
   const partialCount = catalogueData.items.filter(item => statusOf(item.id) === 'partial').length
   const missingCount = catalogueData.items.filter(item => statusOf(item.id) === 'missing').length
 
@@ -208,7 +333,7 @@ export default function App() {
     () =>
       catalogueData.items.filter(
         item =>
-          `${item.id} ${item.name} ${item.category} ${item.colour} ${item.fabric} ${item.group} ${item.occasions.join(' ')}`
+          `${item.id} ${item.name} ${item.category} ${item.colour} ${item.fabric} ${item.fit} ${item.group} ${item.occasions.join(' ')}`
             .toLowerCase()
             .includes(query.toLowerCase()) &&
           (selectedGroup === 'all' || item.group === selectedGroup) &&
@@ -278,8 +403,6 @@ export default function App() {
     return baseOutfits
   }, [baseOutfits, readiness])
 
-  // Seasonal & Versatility-First Buy Mode:
-  // Order: Winter & Core Basics > Summer & Normal Temp > Rainy (least requirement)
   const priorities = useMemo(
     () =>
       catalogueData.items
@@ -373,11 +496,16 @@ export default function App() {
           <button
             type="button"
             className="save-pill"
-            onClick={() => setShowProfile(true)}
-            title="Saved privately in your browser. Tap for details or backup."
+            onClick={() => {
+              setStatusFilter('owned')
+              setSelectedGroup('all')
+              setQuery('')
+              setScreen('wardrobe')
+            }}
+            title="Jump to all clothes you already own"
           >
             <span className="save-dot" />
-            {owned}/{catalogueData.items.length} saved
+            My Owned ({owned})
           </button>
           <button className="avatar" aria-label="Wardrobe settings and backup" onClick={() => setShowProfile(true)}>
             A
@@ -391,8 +519,8 @@ export default function App() {
             <p className="eyebrow">DAILY WARDROBE</p>
             <h2>Dress like you planned it.</h2>
             <p>
-              Your 7 winter essentials are pre-marked owned across {outfitData.outfits.length} outfits. Mark the rest of
-              what you own, then follow Winter → Summer/Normal → Rainy buying priorities.
+              {owned} items marked owned across {outfitData.outfits.length} outfits. Tap any garment to mark owned or
+              inspect its fit.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, position: 'relative', zIndex: 1 }}>
               <button onClick={() => setScreen('wardrobe')}>
@@ -400,7 +528,11 @@ export default function App() {
               </button>
               <button
                 onClick={() => setScreen('outfits')}
-                style={{ background: 'rgba(229,231,203,0.16)', color: '#f7f5ec', border: '1px solid rgba(229,231,203,0.35)' }}
+                style={{
+                  background: 'rgba(229,231,203,0.16)',
+                  color: '#f7f5ec',
+                  border: '1px solid rgba(229,231,203,0.35)',
+                }}
               >
                 2. See {outfitData.outfits.length} outfits
               </button>
@@ -425,26 +557,34 @@ export default function App() {
           <section className="panel">
             <div className="section-title">
               <div>
-                <p className="eyebrow">YOUR OWNED WINTER PIECES</p>
-                <h3>Pre-loaded cold rotation</h3>
+                <p className="eyebrow">YOUR CLOSET ({owned} OWNED)</p>
+                <h3>Clothes you already own</h3>
               </div>
               <button
                 className="text-button"
                 onClick={() => {
-                  setOutfitSection('Cold & Winter')
-                  setScreen('outfits')
+                  setStatusFilter('owned')
+                  setSelectedGroup('all')
+                  setQuery('')
+                  setScreen('wardrobe')
                 }}
               >
-                See winter outfits
+                Manage owned
               </button>
             </div>
-            <div className="outfit-preview">
-              {['LAY-011', 'LAY-012', 'LAY-016', 'LAY-017'].map(id => {
-                const item = itemMap.get(id)!
-                return <MiniItem key={id} item={item} onSelect={() => setInspectItem(item)} />
-              })}
+            <div className="owned-shelf-row">
+              {ownedItems.map(item => (
+                <button
+                  type="button"
+                  key={item.id}
+                  className="owned-shelf-pill"
+                  onClick={() => setInspectItem(item)}
+                >
+                  <img src={itemImage(item)} alt={item.name} loading="lazy" />
+                  <span>{item.name.split(' ').slice(0, 2).join(' ')}</span>
+                </button>
+              ))}
             </div>
-            <p className="muted">Garcia -5°C puffer · Monte Carlo red jacket · red sweater · dark-beige high-neck</p>
           </section>
 
           <section className="panel">
@@ -482,26 +622,61 @@ export default function App() {
             <h2>Mark everything you own.</h2>
           </div>
 
+          {ownedItems.length > 0 && (
+            <div className="owned-shelf">
+              <div className="section-title" style={{ marginBottom: 4 }}>
+                <span className="eyebrow">MY OWNED CLOTHES ({ownedItems.length})</span>
+                <button
+                  type="button"
+                  className="text-button"
+                  onClick={() => {
+                    setStatusFilter(statusFilter === 'owned' ? 'all' : 'owned')
+                    setSelectedGroup('all')
+                  }}
+                >
+                  {statusFilter === 'owned' ? 'Show all' : 'Filter owned'}
+                </button>
+              </div>
+              <div className="owned-shelf-row">
+                {ownedItems.map(item => (
+                  <button
+                    type="button"
+                    key={item.id}
+                    className="owned-shelf-pill"
+                    onClick={() => setInspectItem(item)}
+                  >
+                    <img src={itemImage(item)} alt={item.name} loading="lazy" />
+                    <span>{item.name.split(' ').slice(0, 2).join(' ')}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
           <input
             className="search"
+            style={{ marginTop: 12 }}
             value={query}
             onChange={event => setQuery(event.target.value)}
-            placeholder="Search shirts, sweaters, puffers, gym tees, kurtas..."
+            placeholder="Search shirts, fits, sweaters, puffers, gym tees..."
           />
 
           <div className="chips" style={{ paddingBottom: 4 }}>
             {(
               [
                 ['all', `All (${catalogueData.items.length})`],
-                ['owned', `Owned (${owned})`],
+                ['owned', `My Owned (${owned})`],
                 ['partial', `Partly (${partialCount})`],
-                ['missing', `Need (${missingCount})`],
+                ['missing', `Still Need (${missingCount})`],
               ] as ['all' | Status, string][]
             ).map(([val, label]) => (
               <button
                 key={val}
                 className={statusFilter === val ? 'active' : ''}
-                onClick={() => setStatusFilter(val)}
+                onClick={() => {
+                  setStatusFilter(val)
+                  if (val === 'owned') setSelectedGroup('all')
+                }}
               >
                 {label}
               </button>
@@ -519,49 +694,62 @@ export default function App() {
             ))}
           </div>
 
-          {groupedVisibleItems.map(group => (
-            <div className="group-section" key={group.name}>
-              <div className="group-header">
-                <h3>{group.name}</h3>
-                <span>
-                  {group.ownedCount}/{catalogueData.items.filter(i => i.group === group.name).length} owned
-                </span>
-              </div>
-              <div className="catalogue-grid">
-                {group.items.map(item => {
-                  const st = statusOf(item.id)
-                  return (
-                    <article className="item-card" key={item.id}>
-                      <div className="item-photo" onClick={() => setInspectItem(item)}>
-                        <img src={itemImage(item)} alt={item.name} loading="lazy" />
-                        <span className="item-badge-id">{item.id}</span>
-                        <span className={`item-badge-status status-${st}`}>{shortStatus[st]}</span>
-                      </div>
-                      <div className="item-copy">
-                        <p>{item.colour}</p>
-                        <h3>{item.name}</h3>
-                        <small>{item.fabric}</small>
-                        <div className="item-bottom">
-                          <span>{item.price === 'Owned' ? 'Owned' : `₹${item.price}`}</span>
-                          <select
-                            aria-label={`Ownership status for ${item.name}`}
-                            value={st}
-                            onChange={event => mark(item.id, event.target.value as Status)}
-                          >
-                            {Object.entries(statusLabel).map(([value, label]) => (
-                              <option value={value} key={value}>
-                                {label}
-                              </option>
-                            ))}
-                          </select>
+          {groupedVisibleItems.length > 0 ? (
+            groupedVisibleItems.map(group => (
+              <div className="group-section" key={group.name}>
+                <div className="group-header">
+                  <h3>{group.name}</h3>
+                  <span>
+                    {group.ownedCount}/{catalogueData.items.filter(i => i.group === group.name).length} owned
+                  </span>
+                </div>
+                <div className="catalogue-grid">
+                  {group.items.map(item => {
+                    const st = statusOf(item.id)
+                    return (
+                      <article className="item-card" key={item.id}>
+                        <div className="item-photo" onClick={() => setInspectItem(item)}>
+                          <img src={itemImage(item)} alt={item.name} loading="lazy" />
+                          <span className="item-badge-id">{item.id}</span>
+                          <span className={`item-badge-status status-${st}`}>{shortStatus[st]}</span>
                         </div>
-                      </div>
-                    </article>
-                  )
-                })}
+                        <div className="item-copy">
+                          <p>{item.colour}</p>
+                          <h3>{item.name}</h3>
+                          <small>{item.fabric}</small>
+                          <span className="fit-line">Fit: {shortFit(item.fit)}</span>
+                          <div className="item-bottom">
+                            <span>{item.price === 'Owned' ? 'Owned' : `₹${item.price}`}</span>
+                            <button
+                              type="button"
+                              className={`quick-own-btn ${st === 'owned' ? 'is-owned' : ''}`}
+                              onClick={() => toggleOwned(item.id)}
+                            >
+                              {st === 'owned' ? '✓ Owned' : '+ Owned'}
+                            </button>
+                          </div>
+                        </div>
+                      </article>
+                    )
+                  })}
+                </div>
               </div>
+            ))
+          ) : (
+            <div className="empty" style={{ marginTop: 12 }}>
+              <p>No items match this filter combination.</p>
+              <button
+                className="secondary-action"
+                onClick={() => {
+                  setStatusFilter('all')
+                  setSelectedGroup('all')
+                  setQuery('')
+                }}
+              >
+                Show all {catalogueData.items.length} items
+              </button>
             </div>
-          ))}
+          )}
         </section>
       )}
 
@@ -594,7 +782,7 @@ export default function App() {
                 <option value="any">All occasions</option>
                 {allOccasions.map(value => (
                   <option value={value} key={value}>
-                    {title(value)}
+                    {value}
                   </option>
                 ))}
               </select>
@@ -675,6 +863,27 @@ export default function App() {
                     <span>{outfit.time.map(t => (t === 'morning_day' ? 'Daytime' : title(t))).join(' · ')}</span>
                     <span>{outfit.items.length} pieces</span>
                   </div>
+
+                  {/* Ordered Colour Palette Strip: Main Top -> Bottom -> Shoes -> Layers & Accessories */}
+                  <div className="palette-strip" aria-label="Outfit colour palette">
+                    {outfit.items.map((id, idx) => {
+                      const item = itemMap.get(id)
+                      if (!item) return null
+                      const slot = itemSlot(id, outfit.items)
+                      const hex = ITEM_HEX[id] ?? '#c7c3b3'
+                      return (
+                        <span
+                          key={`${id}-${idx}`}
+                          className={`palette-chip ${idx === 0 ? 'is-primary' : ''}`}
+                          title={`${slot}: ${item.colour} (${item.name})`}
+                        >
+                          <span className="palette-swatch" style={{ backgroundColor: hex }} />
+                          {slot}: {item.colour.split('/')[0].trim()}
+                        </span>
+                      )
+                    })}
+                  </div>
+
                   <div className="visual-outfit-board">
                     {outfit.items.map(id => {
                       const item = itemMap.get(id)
@@ -683,6 +892,7 @@ export default function App() {
                         <VisualPiece
                           key={id}
                           item={item}
+                          slot={itemSlot(id, outfit.items)}
                           status={statusOf(id)}
                           onSelect={() => setInspectItem(item)}
                         />
@@ -702,7 +912,7 @@ export default function App() {
                     </p>
                   )}
                   <div className="outfit-footer">
-                    <span className="muted">Tap any piece to mark owned or view fit</span>
+                    <span className="muted">Order: Top → Bottom → Shoes → Layers &amp; Acc</span>
                     {outfit.reference && (
                       <a href={outfit.reference} target="_blank" rel="noreferrer">
                         Style ref ↗
@@ -788,7 +998,7 @@ export default function App() {
                     {item.group} · {seasonLabel[item.season]}
                   </p>
                   <h3>{item.name}</h3>
-                  <small>{item.brands.join(', ')}</small>
+                  <small>Fit: {shortFit(item.fit)}</small>
                   <span className="versatility-tag">
                     Unlocks {coverage} outfits{completes ? ` · completes ${completes} now` : ''}
                   </span>
@@ -979,7 +1189,17 @@ function MiniItem({ item, onSelect }: { item: Item; onSelect: () => void }) {
   )
 }
 
-function VisualPiece({ item, status, onSelect }: { item: Item; status: Status; onSelect: () => void }) {
+function VisualPiece({
+  item,
+  slot,
+  status,
+  onSelect,
+}: {
+  item: Item
+  slot: string
+  status: Status
+  onSelect: () => void
+}) {
   return (
     <button type="button" className="visual-piece" onClick={onSelect}>
       <div className="visual-piece-media">
@@ -987,7 +1207,9 @@ function VisualPiece({ item, status, onSelect }: { item: Item; status: Status; o
         <span className={`visual-piece-pill status-${status}`}>{shortStatus[status]}</span>
       </div>
       <div className="visual-piece-meta">
-        <span>{item.category}</span>
+        <span>
+          {slot} · {item.category}
+        </span>
         <strong>{item.name}</strong>
       </div>
     </button>

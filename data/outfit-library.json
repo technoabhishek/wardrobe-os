@@ -12,8 +12,7 @@
         "ACC-002"
       ],
       "occasion": [
-        "corporate",
-        "presentation"
+        "Corporate / Office"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -32,15 +31,14 @@
       "id": "OUT-002",
       "name": "Client meeting / interview",
       "items": [
-        "LAY-006",
         "TOP-001",
         "SHO-001",
+        "LAY-006",
         "ACC-001",
         "ACC-004"
       ],
       "occasion": [
-        "interview",
-        "client presentation"
+        "Corporate / Office"
       ],
       "weather": "15-30C, dry",
       "cities": [
@@ -59,14 +57,13 @@
       "name": "Smart office in winter",
       "items": [
         "TOP-002",
-        "LAY-003",
         "BOT-002",
         "SHO-002",
+        "LAY-003",
         "ACC-002"
       ],
       "occasion": [
-        "corporate",
-        "Delhi winter"
+        "Corporate / Office"
       ],
       "weather": "8-20C, dry",
       "cities": [
@@ -90,8 +87,8 @@
         "ACC-002"
       ],
       "occasion": [
-        "smart casual",
-        "campus"
+        "Smart Casual",
+        "Campus / Classes"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -111,13 +108,13 @@
       "name": "coffee date",
       "items": [
         "TOP-010",
-        "LAY-002",
         "BOT-006",
-        "SHO-003"
+        "SHO-003",
+        "LAY-002"
       ],
       "occasion": [
-        "date",
-        "casual"
+        "Date / Dinner",
+        "Casual / Everyday"
       ],
       "weather": "12-22C, dry",
       "cities": [
@@ -141,8 +138,7 @@
         "ACC-003"
       ],
       "occasion": [
-        "date",
-        "dinner"
+        "Date / Dinner"
       ],
       "weather": "18-30C, dry",
       "cities": [
@@ -166,9 +162,7 @@
         "ACC-002"
       ],
       "occasion": [
-        "Mumbai",
-        "summer dinner",
-        "date"
+        "Date / Dinner"
       ],
       "weather": "24-33C, dry",
       "cities": [
@@ -187,12 +181,11 @@
       "items": [
         "TOP-009",
         "BOT-006",
-        "LAY-004",
-        "SHO-003"
+        "SHO-003",
+        "LAY-004"
       ],
       "occasion": [
-        "travel",
-        "flight"
+        "Travel / Commute"
       ],
       "weather": "variable / AC",
       "cities": [
@@ -214,12 +207,11 @@
       "items": [
         "TOP-010",
         "BOT-005",
-        "LAY-005",
-        "SHO-003"
+        "SHO-003",
+        "LAY-005"
       ],
       "occasion": [
-        "commute",
-        "travel"
+        "Travel / Commute"
       ],
       "weather": "rain, 22-32C",
       "cities": [
@@ -241,14 +233,14 @@
       "items": [
         "TOP-005",
         "BOT-003",
-        "LAY-001",
         "SHO-002",
+        "LAY-001",
         "ACC-003"
       ],
       "occasion": [
-        "presentation",
-        "campus",
-        "smart casual"
+        "Corporate / Office",
+        "Campus / Classes",
+        "Smart Casual"
       ],
       "weather": "16-28C, dry",
       "cities": [
@@ -268,13 +260,12 @@
       "name": "DJ set",
       "items": [
         "TOP-011",
-        "LAY-002",
         "BOT-009",
-        "SHO-004"
+        "SHO-004",
+        "LAY-002"
       ],
       "occasion": [
-        "DJ",
-        "nightlife"
+        "Nightlife / DJ"
       ],
       "weather": "10-25C, dry",
       "cities": [
@@ -299,8 +290,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "nightlife",
-        "date night"
+        "Nightlife / DJ",
+        "Date / Dinner"
       ],
       "weather": "16-30C, dry",
       "cities": [
@@ -324,9 +315,8 @@
         "SHO-003"
       ],
       "occasion": [
-        "weekend",
-        "travel",
-        "casual"
+        "Casual / Everyday",
+        "Travel / Commute"
       ],
       "weather": "26-35C, dry",
       "cities": [
@@ -346,14 +336,13 @@
       "name": "Winter weekend",
       "items": [
         "TOP-011",
-        "LAY-003",
-        "LAY-002",
         "BOT-006",
-        "SHO-003"
+        "SHO-003",
+        "LAY-002",
+        "LAY-003"
       ],
       "occasion": [
-        "casual",
-        "Delhi winter"
+        "Casual / Everyday"
       ],
       "weather": "7-16C, dry",
       "cities": [
@@ -373,12 +362,11 @@
       "items": [
         "ETH-001",
         "ETH-002",
-        "ETH-004",
-        "SHO-005"
+        "SHO-005",
+        "ETH-004"
       ],
       "occasion": [
-        "festival",
-        "family event"
+        "Wedding / Ethnic"
       ],
       "weather": "18-30C, dry",
       "cities": [
@@ -402,8 +390,7 @@
         "ACC-003"
       ],
       "occasion": [
-        "wedding",
-        "ethnic"
+        "Wedding / Ethnic"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -423,12 +410,11 @@
       "items": [
         "ETH-003",
         "ETH-002",
-        "ETH-004",
-        "SHO-005"
+        "SHO-005",
+        "ETH-004"
       ],
       "occasion": [
-        "wedding",
-        "ethnic evening"
+        "Wedding / Ethnic"
       ],
       "weather": "12-26C, dry",
       "cities": [
@@ -452,8 +438,7 @@
         "GYM-004"
       ],
       "occasion": [
-        "gym",
-        "running"
+        "Gym / Running"
       ],
       "weather": "any",
       "cities": [
@@ -473,14 +458,13 @@
       "name": "campus / class day",
       "items": [
         "TOP-010",
-        "CAS-001",
         "BOT-006",
-        "SHO-003"
+        "SHO-003",
+        "CAS-001"
       ],
       "occasion": [
-        "classes",
-        "campus",
-        "casual"
+        "Campus / Classes",
+        "Casual / Everyday"
       ],
       "weather": "10-22C, dry",
       "cities": [
@@ -498,16 +482,15 @@
       "id": "OUT-020",
       "name": "Flannel & drawstring day",
       "items": [
-        "TOP-010",
         "CAS-002",
+        "TOP-010",
         "CAS-003",
         "CAS-005"
       ],
       "occasion": [
-        "classes",
-        "errands",
-        "travel",
-        "casual"
+        "Campus / Classes",
+        "Casual / Everyday",
+        "Travel / Commute"
       ],
       "weather": "12-24C, dry",
       "cities": [
@@ -531,9 +514,7 @@
         "CAS-005"
       ],
       "occasion": [
-        "home",
-        "recovery",
-        "errands"
+        "Casual / Everyday"
       ],
       "weather": "any",
       "cities": [
@@ -554,15 +535,13 @@
       "items": [
         "TOP-001",
         "BOT-001",
-        "LAY-001",
         "SHO-002",
+        "LAY-001",
         "ACC-002",
         "ACC-003"
       ],
       "occasion": [
-        "corporate",
-        "presentation",
-        "client meeting"
+        "Corporate / Office"
       ],
       "weather": "16-28C, dry",
       "cities": [
@@ -583,13 +562,12 @@
       "items": [
         "TOP-003",
         "BOT-002",
-        "LAY-001",
         "SHO-001",
+        "LAY-001",
         "ACC-001"
       ],
       "occasion": [
-        "corporate",
-        "client meeting"
+        "Corporate / Office"
       ],
       "weather": "16-28C, dry",
       "cities": [
@@ -615,8 +593,7 @@
         "ACC-003"
       ],
       "occasion": [
-        "corporate",
-        "presentation"
+        "Corporate / Office"
       ],
       "weather": "20-34C, dry",
       "cities": [
@@ -635,16 +612,14 @@
       "id": "OUT-025",
       "name": "Formal interview (light-blue + suit)",
       "items": [
-        "LAY-006",
         "TOP-002",
         "SHO-001",
+        "LAY-006",
         "ACC-001",
         "ACC-004"
       ],
       "occasion": [
-        "interview",
-        "client presentation",
-        "formal event"
+        "Corporate / Office"
       ],
       "weather": "12-26C, dry",
       "cities": [
@@ -663,15 +638,13 @@
       "name": "Office AC cardigan layer",
       "items": [
         "TOP-001",
-        "LAY-004",
         "BOT-003",
         "SHO-002",
+        "LAY-004",
         "ACC-002"
       ],
       "occasion": [
-        "corporate",
-        "Delhi winter",
-        "office"
+        "Corporate / Office"
       ],
       "weather": "12-24C, dry",
       "cities": [
@@ -692,14 +665,13 @@
       "items": [
         "TOP-002",
         "BOT-002",
-        "LAY-005",
         "SHO-003",
+        "LAY-005",
         "ACC-003"
       ],
       "occasion": [
-        "corporate",
-        "commute",
-        "monsoon"
+        "Corporate / Office",
+        "Travel / Commute"
       ],
       "weather": "rain, 22-32C",
       "cities": [
@@ -725,8 +697,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "corporate",
-        "smart casual"
+        "Corporate / Office",
+        "Smart Casual"
       ],
       "weather": "20-32C, dry",
       "cities": [
@@ -746,15 +718,15 @@
       "name": "Blazer over heavyweight tee",
       "items": [
         "TOP-010",
-        "LAY-001",
         "BOT-004",
         "SHO-002",
+        "LAY-001",
         "ACC-003"
       ],
       "occasion": [
-        "date",
-        "smart casual",
-        "content work"
+        "Date / Dinner",
+        "Smart Casual",
+        "Campus / Classes"
       ],
       "weather": "18-30C, dry",
       "cities": [
@@ -774,15 +746,13 @@
       "name": "Winter dinner (merino + blazer)",
       "items": [
         "LAY-003",
-        "LAY-001",
         "BOT-004",
         "SHO-002",
+        "LAY-001",
         "ACC-002"
       ],
       "occasion": [
-        "Delhi winter",
-        "date",
-        "dinner"
+        "Date / Dinner"
       ],
       "weather": "10-20C, dry",
       "cities": [
@@ -805,9 +775,8 @@
         "ACC-002"
       ],
       "occasion": [
-        "campus",
-        "classes",
-        "smart casual"
+        "Campus / Classes",
+        "Smart Casual"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -832,10 +801,9 @@
         "ACC-003"
       ],
       "occasion": [
-        "campus",
-        "classes",
-        "casual Friday",
-        "travel"
+        "Campus / Classes",
+        "Smart Casual",
+        "Travel / Commute"
       ],
       "weather": "20-34C, dry",
       "cities": [
@@ -856,15 +824,14 @@
       "name": "Cardigan & Oxford weekend",
       "items": [
         "TOP-004",
-        "LAY-004",
         "BOT-006",
         "SHO-002",
+        "LAY-004",
         "ACC-002"
       ],
       "occasion": [
-        "date",
-        "campus",
-        "Delhi winter"
+        "Date / Dinner",
+        "Campus / Classes"
       ],
       "weather": "12-22C, dry",
       "cities": [
@@ -889,9 +856,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "Mumbai",
-        "day date",
-        "summer travel"
+        "Date / Dinner",
+        "Travel / Commute"
       ],
       "weather": "24-35C, dry",
       "cities": [
@@ -913,10 +879,8 @@
         "SHO-003"
       ],
       "occasion": [
-        "Mumbai",
-        "travel",
-        "weekend",
-        "casual"
+        "Travel / Commute",
+        "Casual / Everyday"
       ],
       "weather": "24-35C, dry",
       "cities": [
@@ -942,9 +906,7 @@
         "ACC-003"
       ],
       "occasion": [
-        "Mumbai",
-        "dinner",
-        "date"
+        "Date / Dinner"
       ],
       "weather": "24-33C, dry",
       "cities": [
@@ -966,9 +928,7 @@
         "SHO-003"
       ],
       "occasion": [
-        "weekend",
-        "resort",
-        "Mumbai"
+        "Casual / Everyday"
       ],
       "weather": "26-35C, dry",
       "cities": [
@@ -986,15 +946,13 @@
       "name": "Winter DJ / late night",
       "items": [
         "TOP-011",
-        "LAY-003",
         "BOT-009",
         "SHO-004",
+        "LAY-003",
         "ACC-001"
       ],
       "occasion": [
-        "DJ",
-        "nightlife",
-        "Delhi winter"
+        "Nightlife / DJ"
       ],
       "weather": "8-20C, dry",
       "cities": [
@@ -1018,9 +976,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "date night",
-        "dinner",
-        "nightlife"
+        "Date / Dinner",
+        "Nightlife / DJ"
       ],
       "weather": "20-32C, dry",
       "cities": [
@@ -1040,15 +997,14 @@
       "name": "Winter campus layering",
       "items": [
         "TOP-004",
-        "CAS-001",
-        "LAY-002",
         "BOT-006",
-        "CAS-005"
+        "CAS-005",
+        "CAS-001",
+        "LAY-002"
       ],
       "occasion": [
-        "classes",
-        "Delhi winter",
-        "travel"
+        "Campus / Classes",
+        "Travel / Commute"
       ],
       "weather": "7-16C, dry",
       "cities": [
@@ -1073,9 +1029,7 @@
         "ACC-003"
       ],
       "occasion": [
-        "festival",
-        "family dinner",
-        "ethnic"
+        "Wedding / Ethnic"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -1094,15 +1048,13 @@
       "name": "Very cold gym commute",
       "items": [
         "GYM-001",
-        "CAS-001",
-        "LAY-005",
         "GYM-003",
-        "GYM-004"
+        "GYM-004",
+        "CAS-001",
+        "LAY-005"
       ],
       "occasion": [
-        "gym",
-        "running",
-        "Delhi winter"
+        "Gym / Running"
       ],
       "weather": "5-15C, dry",
       "cities": [
@@ -1121,16 +1073,14 @@
       "name": "Winter client formal (3-layer)",
       "items": [
         "TOP-001",
-        "LAY-003",
-        "LAY-001",
         "BOT-001",
         "SHO-001",
+        "LAY-001",
+        "LAY-003",
         "ACC-001"
       ],
       "occasion": [
-        "corporate",
-        "client meeting",
-        "Delhi winter"
+        "Corporate / Office"
       ],
       "weather": "5-15C, dry",
       "cities": [
@@ -1149,16 +1099,14 @@
       "name": "Winter suit + cardigan",
       "items": [
         "TOP-002",
+        "SHO-001",
         "LAY-004",
         "LAY-006",
-        "SHO-001",
         "ACC-001",
         "ACC-004"
       ],
       "occasion": [
-        "interview",
-        "client presentation",
-        "Delhi winter"
+        "Corporate / Office"
       ],
       "weather": "5-16C, dry",
       "cities": [
@@ -1176,16 +1124,14 @@
       "name": "Freezing morning commute (shell + knit)",
       "items": [
         "TOP-004",
-        "LAY-003",
-        "LAY-005",
         "BOT-006",
-        "CAS-005"
+        "CAS-005",
+        "LAY-003",
+        "LAY-005"
       ],
       "occasion": [
-        "classes",
-        "commute",
-        "travel",
-        "Delhi winter"
+        "Campus / Classes",
+        "Travel / Commute"
       ],
       "weather": "4-14C, wind/cold",
       "cities": [
@@ -1205,16 +1151,14 @@
       "name": "Winter date (cardigan + overshirt)",
       "items": [
         "TOP-010",
-        "LAY-004",
-        "LAY-002",
         "BOT-004",
         "SHO-002",
+        "LAY-002",
+        "LAY-004",
         "ACC-002"
       ],
       "occasion": [
-        "date",
-        "dinner",
-        "Delhi winter"
+        "Date / Dinner"
       ],
       "weather": "6-15C, dry",
       "cities": [
@@ -1232,16 +1176,14 @@
       "name": "Very cold DJ / late night",
       "items": [
         "TOP-011",
-        "LAY-003",
-        "LAY-002",
         "BOT-009",
         "SHO-004",
+        "LAY-002",
+        "LAY-003",
         "ACC-001"
       ],
       "occasion": [
-        "DJ",
-        "nightlife",
-        "Delhi winter"
+        "Nightlife / DJ"
       ],
       "weather": "5-14C, dry",
       "cities": [
@@ -1261,14 +1203,12 @@
       "items": [
         "ETH-003",
         "ETH-002",
-        "ETH-004",
         "SHO-002",
+        "ETH-004",
         "ACC-003"
       ],
       "occasion": [
-        "wedding",
-        "ethnic evening",
-        "Delhi winter"
+        "Wedding / Ethnic"
       ],
       "weather": "7-16C, dry",
       "cities": [
@@ -1286,16 +1226,14 @@
       "id": "OUT-049",
       "name": "Navy suit formal standard",
       "items": [
-        "LAY-008",
         "TOP-001",
         "SHO-006",
+        "LAY-008",
         "ACC-002",
         "ACC-004"
       ],
       "occasion": [
-        "interview",
-        "client presentation",
-        "formal event"
+        "Corporate / Office"
       ],
       "weather": "15-28C, dry",
       "cities": [
@@ -1320,9 +1258,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "corporate",
-        "presentation",
-        "date"
+        "Corporate / Office",
+        "Date / Dinner"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -1343,14 +1280,13 @@
       "items": [
         "TOP-013",
         "BOT-003",
-        "LAY-001",
         "SHO-006",
+        "LAY-001",
         "ACC-002"
       ],
       "occasion": [
-        "corporate",
-        "client meeting",
-        "dinner"
+        "Corporate / Office",
+        "Date / Dinner"
       ],
       "weather": "16-28C, dry",
       "cities": [
@@ -1376,8 +1312,7 @@
         "ACC-003"
       ],
       "occasion": [
-        "corporate",
-        "client meeting"
+        "Corporate / Office"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -1398,14 +1333,14 @@
       "items": [
         "TOP-014",
         "BOT-012",
-        "LAY-001",
         "SHO-002",
+        "LAY-001",
         "ACC-002"
       ],
       "occasion": [
-        "corporate",
-        "smart casual",
-        "campus"
+        "Corporate / Office",
+        "Smart Casual",
+        "Campus / Classes"
       ],
       "weather": "16-28C, dry",
       "cities": [
@@ -1425,15 +1360,13 @@
       "name": "Navy merino + grey formal winter",
       "items": [
         "TOP-001",
-        "LAY-007",
         "BOT-003",
         "SHO-006",
+        "LAY-007",
         "ACC-002"
       ],
       "occasion": [
-        "corporate",
-        "Delhi winter",
-        "office"
+        "Corporate / Office"
       ],
       "weather": "8-20C, dry",
       "cities": [
@@ -1458,9 +1391,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "smart casual",
-        "campus",
-        "classes"
+        "Smart Casual",
+        "Campus / Classes"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -1485,9 +1417,9 @@
         "ACC-002"
       ],
       "occasion": [
-        "smart casual",
-        "date",
-        "travel"
+        "Smart Casual",
+        "Date / Dinner",
+        "Travel / Commute"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -1513,9 +1445,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "casual Friday",
-        "campus",
-        "classes"
+        "Smart Casual",
+        "Campus / Classes"
       ],
       "weather": "20-34C, dry",
       "cities": [
@@ -1538,9 +1469,9 @@
         "SHO-003"
       ],
       "occasion": [
-        "classes",
-        "casual Friday",
-        "travel"
+        "Campus / Classes",
+        "Smart Casual",
+        "Travel / Commute"
       ],
       "weather": "20-34C, dry",
       "cities": [
@@ -1561,14 +1492,14 @@
       "name": "Grey tee + olive overshirt + denim",
       "items": [
         "TOP-017",
-        "LAY-002",
         "BOT-006",
-        "SHO-003"
+        "SHO-003",
+        "LAY-002"
       ],
       "occasion": [
-        "casual",
-        "classes",
-        "travel"
+        "Casual / Everyday",
+        "Campus / Classes",
+        "Travel / Commute"
       ],
       "weather": "12-24C, dry",
       "cities": [
@@ -1589,14 +1520,14 @@
       "name": "Grey tee + charcoal overshirt + black jeans",
       "items": [
         "TOP-017",
-        "LAY-009",
         "BOT-009",
-        "SHO-003"
+        "SHO-003",
+        "LAY-009"
       ],
       "occasion": [
-        "casual",
-        "DJ",
-        "content work"
+        "Casual / Everyday",
+        "Nightlife / DJ",
+        "Campus / Classes"
       ],
       "weather": "12-24C, dry",
       "cities": [
@@ -1622,9 +1553,9 @@
         "ACC-003"
       ],
       "occasion": [
-        "casual",
-        "classes",
-        "travel"
+        "Casual / Everyday",
+        "Campus / Classes",
+        "Travel / Commute"
       ],
       "weather": "18-32C, dry",
       "cities": [
@@ -1645,14 +1576,13 @@
       "name": "Navy sweatshirt + stone chinos",
       "items": [
         "TOP-010",
-        "CAS-006",
         "BOT-004",
-        "SHO-003"
+        "SHO-003",
+        "CAS-006"
       ],
       "occasion": [
-        "classes",
-        "errands",
-        "Delhi winter"
+        "Campus / Classes",
+        "Casual / Everyday"
       ],
       "weather": "10-22C, dry",
       "cities": [
@@ -1670,14 +1600,14 @@
       "name": "Navy sweatshirt + olive chinos",
       "items": [
         "TOP-017",
-        "CAS-006",
         "BOT-005",
-        "CAS-005"
+        "CAS-005",
+        "CAS-006"
       ],
       "occasion": [
-        "classes",
-        "travel",
-        "errands"
+        "Campus / Classes",
+        "Travel / Commute",
+        "Casual / Everyday"
       ],
       "weather": "10-22C, dry",
       "cities": [
@@ -1697,15 +1627,14 @@
       "name": "Freezing campus (vest + sweatshirt)",
       "items": [
         "TOP-004",
-        "CAS-006",
-        "LAY-010",
         "BOT-006",
-        "CAS-005"
+        "CAS-005",
+        "CAS-006",
+        "LAY-010"
       ],
       "occasion": [
-        "classes",
-        "Delhi winter",
-        "travel"
+        "Campus / Classes",
+        "Travel / Commute"
       ],
       "weather": "4-14C, wind/cold",
       "cities": [
@@ -1725,16 +1654,15 @@
       "name": "Winter smart-casual (blazer + tobacco)",
       "items": [
         "TOP-004",
-        "LAY-007",
-        "LAY-001",
         "BOT-013",
         "SHO-002",
+        "LAY-001",
+        "LAY-007",
         "ACC-002"
       ],
       "occasion": [
-        "Delhi winter",
-        "date",
-        "smart casual"
+        "Date / Dinner",
+        "Smart Casual"
       ],
       "weather": "5-15C, dry",
       "cities": [
@@ -1753,16 +1681,14 @@
       "name": "Very cold urban monochrome (vest + overshirt)",
       "items": [
         "TOP-017",
-        "LAY-003",
-        "LAY-010",
-        "LAY-009",
         "BOT-009",
-        "SHO-004"
+        "SHO-004",
+        "LAY-003",
+        "LAY-009",
+        "LAY-010"
       ],
       "occasion": [
-        "DJ",
-        "nightlife",
-        "Delhi winter"
+        "Nightlife / DJ"
       ],
       "weather": "4-13C, wind/cold",
       "cities": [
@@ -1781,15 +1707,13 @@
       "name": "Very cold navy suit + merino",
       "items": [
         "TOP-001",
+        "SHO-006",
         "LAY-007",
         "LAY-008",
-        "SHO-006",
         "ACC-002"
       ],
       "occasion": [
-        "corporate",
-        "client meeting",
-        "Delhi winter"
+        "Corporate / Office"
       ],
       "weather": "5-15C, dry",
       "cities": [
@@ -1813,9 +1737,7 @@
         "ACC-003"
       ],
       "occasion": [
-        "Mumbai",
-        "summer dinner",
-        "date"
+        "Date / Dinner"
       ],
       "weather": "24-35C, dry",
       "cities": [
@@ -1837,9 +1759,8 @@
         "SHO-003"
       ],
       "occasion": [
-        "Mumbai weekend",
-        "resort",
-        "travel"
+        "Casual / Everyday",
+        "Travel / Commute"
       ],
       "weather": "26-35C, dry",
       "cities": [
@@ -1863,9 +1784,7 @@
         "SHO-003"
       ],
       "occasion": [
-        "Mumbai weekend",
-        "resort",
-        "casual"
+        "Casual / Everyday"
       ],
       "weather": "26-35C, dry",
       "cities": [
@@ -1889,9 +1808,7 @@
         "ACC-003"
       ],
       "occasion": [
-        "Mumbai",
-        "date",
-        "dinner"
+        "Date / Dinner"
       ],
       "weather": "22-33C, dry",
       "cities": [
@@ -1916,9 +1833,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "date",
-        "dinner",
-        "smart casual"
+        "Date / Dinner",
+        "Smart Casual"
       ],
       "weather": "18-30C, dry",
       "cities": [
@@ -1938,15 +1854,14 @@
       "name": "Nightlife / DJ (ecru tee + black overshirt)",
       "items": [
         "TOP-010",
-        "LAY-009",
         "BOT-009",
         "SHO-004",
+        "LAY-009",
         "ACC-001"
       ],
       "occasion": [
-        "DJ",
-        "nightlife",
-        "date night"
+        "Nightlife / DJ",
+        "Date / Dinner"
       ],
       "weather": "12-26C, dry",
       "cities": [
@@ -1967,13 +1882,11 @@
       "items": [
         "ETH-005",
         "ETH-002",
-        "ETH-006",
-        "SHO-005"
+        "SHO-005",
+        "ETH-006"
       ],
       "occasion": [
-        "wedding",
-        "day wedding",
-        "festival"
+        "Wedding / Ethnic"
       ],
       "weather": "18-33C, dry",
       "cities": [
@@ -1994,14 +1907,12 @@
       "items": [
         "ETH-003",
         "ETH-002",
-        "ETH-006",
         "SHO-002",
+        "ETH-006",
         "ACC-003"
       ],
       "occasion": [
-        "festival",
-        "wedding",
-        "family event"
+        "Wedding / Ethnic"
       ],
       "weather": "16-30C, dry",
       "cities": [
@@ -2024,8 +1935,7 @@
         "GYM-004"
       ],
       "occasion": [
-        "gym",
-        "running"
+        "Gym / Running"
       ],
       "weather": "18-36C, dry",
       "cities": [
@@ -2049,8 +1959,7 @@
         "GYM-004"
       ],
       "occasion": [
-        "gym",
-        "running"
+        "Gym / Running"
       ],
       "weather": "18-36C, dry",
       "cities": [
@@ -2074,8 +1983,7 @@
         "GYM-004"
       ],
       "occasion": [
-        "gym",
-        "running"
+        "Gym / Running"
       ],
       "weather": "18-36C, dry",
       "cities": [
@@ -2099,8 +2007,7 @@
         "GYM-004"
       ],
       "occasion": [
-        "gym",
-        "running"
+        "Gym / Running"
       ],
       "weather": "18-36C, dry",
       "cities": [
@@ -2120,14 +2027,12 @@
       "name": "Winter gym track set",
       "items": [
         "GYM-005",
-        "GYM-010",
         "GYM-003",
-        "GYM-004"
+        "GYM-004",
+        "GYM-010"
       ],
       "occasion": [
-        "gym",
-        "running",
-        "Delhi winter"
+        "Gym / Running"
       ],
       "weather": "5-18C, dry",
       "cities": [
@@ -2146,17 +2051,14 @@
       "name": "Cold-wave client suit (cardigan + suit)",
       "items": [
         "TOP-001",
+        "SHO-001",
         "LAY-004",
         "LAY-006",
-        "SHO-001",
         "ACC-001",
         "ACC-004"
       ],
       "occasion": [
-        "corporate",
-        "interview",
-        "client presentation",
-        "Delhi winter"
+        "Corporate / Office"
       ],
       "weather": "3-13C, cold wave",
       "cities": [
@@ -2175,16 +2077,14 @@
       "name": "Cold-wave navy suit (merino + vest + suit)",
       "items": [
         "TOP-002",
-        "LAY-007",
-        "LAY-010",
-        "LAY-008",
         "SHO-006",
+        "LAY-007",
+        "LAY-008",
+        "LAY-010",
         "ACC-002"
       ],
       "occasion": [
-        "corporate",
-        "client meeting",
-        "Delhi winter"
+        "Corporate / Office"
       ],
       "weather": "3-12C, cold wave",
       "cities": [
@@ -2203,17 +2103,16 @@
       "name": "Peak-winter blazer (merino + vest + blazer)",
       "items": [
         "TOP-004",
-        "LAY-003",
-        "LAY-010",
-        "LAY-001",
         "BOT-001",
         "SHO-002",
+        "LAY-001",
+        "LAY-003",
+        "LAY-010",
         "ACC-002"
       ],
       "occasion": [
-        "corporate",
-        "smart casual",
-        "Delhi winter"
+        "Corporate / Office",
+        "Smart Casual"
       ],
       "weather": "3-12C, cold wave",
       "cities": [
@@ -2232,16 +2131,14 @@
       "name": "Freezing campus 4-layer (sweatshirt + vest + overshirt)",
       "items": [
         "TOP-010",
-        "CAS-001",
-        "LAY-010",
-        "LAY-002",
         "BOT-006",
-        "CAS-005"
+        "CAS-005",
+        "CAS-001",
+        "LAY-002",
+        "LAY-010"
       ],
       "occasion": [
-        "classes",
-        "campus",
-        "Delhi winter"
+        "Campus / Classes"
       ],
       "weather": "2-12C, cold wave",
       "cities": [
@@ -2259,17 +2156,15 @@
       "name": "Cold-wave windproof commute (merino + vest + shell)",
       "items": [
         "TOP-017",
-        "LAY-007",
-        "LAY-010",
-        "LAY-005",
         "BOT-006",
-        "CAS-005"
+        "CAS-005",
+        "LAY-005",
+        "LAY-007",
+        "LAY-010"
       ],
       "occasion": [
-        "commute",
-        "classes",
-        "travel",
-        "Delhi winter"
+        "Travel / Commute",
+        "Campus / Classes"
       ],
       "weather": "2-12C, wind/cold",
       "cities": [
@@ -2288,17 +2183,16 @@
       "id": "OUT-086",
       "name": "Peak-winter flannel stack (check shirt + vest + overshirt)",
       "items": [
-        "TOP-004",
         "CAS-002",
-        "LAY-010",
-        "LAY-009",
+        "TOP-004",
         "BOT-004",
-        "SHO-002"
+        "SHO-002",
+        "LAY-009",
+        "LAY-010"
       ],
       "occasion": [
-        "classes",
-        "casual",
-        "Delhi winter"
+        "Campus / Classes",
+        "Casual / Everyday"
       ],
       "weather": "3-12C, cold wave",
       "cities": [
@@ -2317,17 +2211,15 @@
       "name": "Freezing date night (cardigan + vest + overshirt)",
       "items": [
         "TOP-010",
-        "LAY-004",
-        "LAY-010",
-        "LAY-009",
         "BOT-013",
         "SHO-002",
+        "LAY-004",
+        "LAY-009",
+        "LAY-010",
         "ACC-002"
       ],
       "occasion": [
-        "date",
-        "dinner",
-        "Delhi winter"
+        "Date / Dinner"
       ],
       "weather": "3-13C, cold wave",
       "cities": [
@@ -2345,17 +2237,15 @@
       "name": "Peak-winter DJ / late night (4-layer dark)",
       "items": [
         "TOP-011",
-        "LAY-003",
-        "LAY-010",
-        "LAY-009",
         "BOT-009",
         "SHO-004",
+        "LAY-003",
+        "LAY-009",
+        "LAY-010",
         "ACC-001"
       ],
       "occasion": [
-        "DJ",
-        "nightlife",
-        "Delhi winter"
+        "Nightlife / DJ"
       ],
       "weather": "2-12C, cold wave",
       "cities": [
@@ -2374,16 +2264,14 @@
       "name": "Freezing morning gym (sweatshirt + track jacket + shell)",
       "items": [
         "GYM-001",
+        "GYM-003",
+        "GYM-004",
         "CAS-006",
         "GYM-010",
-        "LAY-005",
-        "GYM-003",
-        "GYM-004"
+        "LAY-005"
       ],
       "occasion": [
-        "gym",
-        "running",
-        "Delhi winter"
+        "Gym / Running"
       ],
       "weather": "2-12C, cold wave",
       "cities": [
@@ -2403,15 +2291,13 @@
       "items": [
         "ETH-003",
         "ETH-002",
-        "LAY-010",
-        "ETH-004",
         "SHO-002",
+        "ETH-004",
+        "LAY-010",
         "ACC-003"
       ],
       "occasion": [
-        "wedding",
-        "ethnic evening",
-        "Delhi winter"
+        "Wedding / Ethnic"
       ],
       "weather": "4-13C, cold wave",
       "cities": [
@@ -2430,17 +2316,15 @@
       "name": "Freezing flight / travel day (sweatshirt + vest + shell)",
       "items": [
         "TOP-018",
-        "CAS-006",
-        "LAY-010",
-        "LAY-005",
         "CAS-003",
-        "CAS-005"
+        "CAS-005",
+        "CAS-006",
+        "LAY-005",
+        "LAY-010"
       ],
       "occasion": [
-        "travel",
-        "flight",
-        "errands",
-        "Delhi winter"
+        "Travel / Commute",
+        "Casual / Everyday"
       ],
       "weather": "2-12C, cold wave",
       "cities": [
@@ -2459,18 +2343,16 @@
       "id": "OUT-092",
       "name": "Sub-zero shield (Garcia puffer + black inner + dark-beige high-neck)",
       "items": [
-        "LAY-015",
         "LAY-017",
-        "LAY-013",
-        "LAY-011",
         "BOT-006",
-        "SHO-004"
+        "SHO-004",
+        "LAY-015",
+        "LAY-011",
+        "LAY-013"
       ],
       "occasion": [
-        "extremely cold",
-        "winter",
-        "casual",
-        "travel"
+        "Casual / Everyday",
+        "Travel / Commute"
       ],
       "weather": "-5-8C, freezing",
       "time": [
@@ -2485,18 +2367,16 @@
       "id": "OUT-093",
       "name": "Sub-zero campus (Garcia puffer + red sweater + thermal)",
       "items": [
-        "LAY-015",
         "LAY-016",
-        "LAY-013",
-        "LAY-011",
         "BOT-009",
-        "SHO-003"
+        "SHO-003",
+        "LAY-015",
+        "LAY-011",
+        "LAY-013"
       ],
       "occasion": [
-        "extremely cold",
-        "classes",
-        "campus",
-        "casual"
+        "Campus / Classes",
+        "Casual / Everyday"
       ],
       "weather": "-5-8C, freezing",
       "time": [
@@ -2510,18 +2390,16 @@
       "id": "OUT-094",
       "name": "Freezing street (Garcia puffer + beige inner + black tee)",
       "items": [
-        "LAY-015",
         "TOP-011",
-        "LAY-014",
-        "LAY-011",
         "BOT-006",
-        "CAS-005"
+        "CAS-005",
+        "LAY-015",
+        "LAY-011",
+        "LAY-014"
       ],
       "occasion": [
-        "extremely cold",
-        "travel",
-        "errands",
-        "casual"
+        "Travel / Commute",
+        "Casual / Everyday"
       ],
       "weather": "-4-10C, freezing",
       "time": [
@@ -2535,18 +2413,17 @@
       "id": "OUT-095",
       "name": "Freezing night out (Monte Carlo red + black inner + high-neck)",
       "items": [
-        "LAY-015",
         "LAY-017",
-        "LAY-013",
-        "LAY-012",
         "BOT-009",
-        "SHO-004"
+        "SHO-004",
+        "LAY-015",
+        "LAY-012",
+        "LAY-013"
       ],
       "occasion": [
-        "extremely cold",
-        "nightlife",
-        "casual",
-        "date night"
+        "Nightlife / DJ",
+        "Casual / Everyday",
+        "Date / Dinner"
       ],
       "weather": "-2-10C, cold wave",
       "time": [
@@ -2560,18 +2437,16 @@
       "id": "OUT-096",
       "name": "Cold day (Monte Carlo red + ecru tee + beige inner)",
       "items": [
-        "LAY-015",
         "TOP-010",
-        "LAY-014",
-        "LAY-012",
         "BOT-006",
-        "SHO-003"
+        "SHO-003",
+        "LAY-015",
+        "LAY-012",
+        "LAY-014"
       ],
       "occasion": [
-        "cold",
-        "classes",
-        "campus",
-        "casual"
+        "Campus / Classes",
+        "Casual / Everyday"
       ],
       "weather": "4-14C, cold",
       "time": [
@@ -2585,18 +2460,16 @@
       "id": "OUT-097",
       "name": "Crisp winter smart-casual (dark-beige high-neck + navy blazer)",
       "items": [
-        "LAY-015",
         "LAY-017",
-        "LAY-001",
         "BOT-001",
         "SHO-002",
+        "LAY-015",
+        "LAY-001",
         "ACC-002"
       ],
       "occasion": [
-        "cold",
-        "corporate",
-        "date",
-        "dinner"
+        "Corporate / Office",
+        "Date / Dinner"
       ],
       "weather": "5-15C, dry",
       "time": [
@@ -2610,17 +2483,15 @@
       "id": "OUT-098",
       "name": "Winter charcoal suit (dark-beige high-neck + suit)",
       "items": [
-        "LAY-015",
         "LAY-017",
-        "LAY-006",
         "SHO-006",
+        "LAY-015",
+        "LAY-006",
         "ACC-002"
       ],
       "occasion": [
-        "cold",
-        "corporate",
-        "dinner",
-        "presentation"
+        "Corporate / Office",
+        "Date / Dinner"
       ],
       "weather": "5-15C, dry",
       "time": [
@@ -2634,17 +2505,15 @@
       "id": "OUT-099",
       "name": "Winter navy suit (dark-beige high-neck + navy suit)",
       "items": [
-        "LAY-015",
         "LAY-017",
-        "LAY-008",
         "SHO-002",
+        "LAY-015",
+        "LAY-008",
         "ACC-002"
       ],
       "occasion": [
-        "cold",
-        "date",
-        "dinner",
-        "formal event"
+        "Date / Dinner",
+        "Corporate / Office"
       ],
       "weather": "5-15C, dry",
       "time": [
@@ -2658,17 +2527,15 @@
       "id": "OUT-100",
       "name": "Winter office (red round-neck + white poplin + navy trouser)",
       "items": [
-        "LAY-015",
         "TOP-001",
-        "LAY-016",
         "BOT-002",
         "SHO-006",
+        "LAY-015",
+        "LAY-016",
         "ACC-002"
       ],
       "occasion": [
-        "cold",
-        "corporate",
-        "office"
+        "Corporate / Office"
       ],
       "weather": "6-16C, dry",
       "time": [
@@ -2681,17 +2548,15 @@
       "id": "OUT-101",
       "name": "Winter casual (red round-neck + white Oxford + stone chino)",
       "items": [
-        "LAY-015",
         "TOP-004",
-        "LAY-016",
         "BOT-004",
-        "SHO-003"
+        "SHO-003",
+        "LAY-015",
+        "LAY-016"
       ],
       "occasion": [
-        "cold",
-        "campus",
-        "classes",
-        "date"
+        "Campus / Classes",
+        "Date / Dinner"
       ],
       "weather": "6-16C, dry",
       "time": [
@@ -2705,18 +2570,16 @@
       "id": "OUT-102",
       "name": "Winter walk (Garcia puffer + navy sweatshirt + thermal)",
       "items": [
-        "LAY-015",
         "TOP-010",
-        "CAS-006",
-        "LAY-011",
         "CAS-003",
-        "CAS-005"
+        "CAS-005",
+        "LAY-015",
+        "CAS-006",
+        "LAY-011"
       ],
       "occasion": [
-        "extremely cold",
-        "errands",
-        "travel",
-        "winter"
+        "Casual / Everyday",
+        "Travel / Commute"
       ],
       "weather": "-4-9C, freezing",
       "time": [
@@ -2730,17 +2593,15 @@
       "id": "OUT-103",
       "name": "Winter gym commute (Decathlon black inner + puffer + joggers)",
       "items": [
-        "LAY-015",
         "GYM-001",
-        "LAY-013",
-        "LAY-011",
         "GYM-003",
-        "GYM-004"
+        "GYM-004",
+        "LAY-015",
+        "LAY-011",
+        "LAY-013"
       ],
       "occasion": [
-        "extremely cold",
-        "gym",
-        "running"
+        "Gym / Running"
       ],
       "weather": "-3-10C, freezing",
       "time": [
@@ -2755,15 +2616,13 @@
       "name": "Mild cold coffee run (Decathlon beige inner + navy tee + jeans)",
       "items": [
         "TOP-018",
-        "LAY-014",
         "BOT-006",
-        "SHO-003"
+        "SHO-003",
+        "LAY-014"
       ],
       "occasion": [
-        "cold",
-        "cool",
-        "casual",
-        "classes"
+        "Casual / Everyday",
+        "Campus / Classes"
       ],
       "weather": "8-18C, dry",
       "time": [
@@ -2778,15 +2637,12 @@
       "name": "Mild cold night (Decathlon black inner + grey tee + black jeans)",
       "items": [
         "TOP-017",
-        "LAY-013",
         "BOT-009",
-        "SHO-004"
+        "SHO-004",
+        "LAY-013"
       ],
       "occasion": [
-        "cold",
-        "cool",
-        "DJ",
-        "nightlife"
+        "Nightlife / DJ"
       ],
       "weather": "8-18C, dry",
       "time": [
@@ -2800,16 +2656,14 @@
       "id": "OUT-106",
       "name": "Evening winter date (red sweater + dark jeans + black inner)",
       "items": [
-        "LAY-015",
         "LAY-016",
-        "LAY-013",
         "BOT-006",
-        "SHO-002"
+        "SHO-002",
+        "LAY-015",
+        "LAY-013"
       ],
       "occasion": [
-        "cold",
-        "date",
-        "dinner"
+        "Date / Dinner"
       ],
       "weather": "4-14C, dry",
       "time": [
@@ -2823,17 +2677,15 @@
       "id": "OUT-107",
       "name": "Winter weekend (dark-beige high-neck + olive overshirt + stone chino)",
       "items": [
-        "LAY-015",
         "LAY-017",
-        "LAY-002",
         "BOT-004",
-        "SHO-003"
+        "SHO-003",
+        "LAY-015",
+        "LAY-002"
       ],
       "occasion": [
-        "cold",
-        "casual",
-        "weekend",
-        "date"
+        "Casual / Everyday",
+        "Date / Dinner"
       ],
       "weather": "6-16C, dry",
       "time": [
@@ -2848,15 +2700,12 @@
       "name": "Monte Carlo red + grey Oxford + navy chino",
       "items": [
         "TOP-004",
-        "LAY-012",
         "BOT-012",
-        "SHO-003"
+        "SHO-003",
+        "LAY-012"
       ],
       "occasion": [
-        "cold",
-        "cool",
-        "campus",
-        "classes"
+        "Campus / Classes"
       ],
       "weather": "8-18C, dry",
       "time": [
@@ -2870,15 +2719,12 @@
       "name": "Rainy campus commute (grey tee + rain shell + navy chino)",
       "items": [
         "TOP-017",
-        "LAY-005",
         "BOT-012",
-        "CAS-005"
+        "CAS-005",
+        "LAY-005"
       ],
       "occasion": [
-        "rain",
-        "monsoon",
-        "classes",
-        "campus"
+        "Campus / Classes"
       ],
       "weather": "rain, 22-32C",
       "time": [
@@ -2893,14 +2739,12 @@
       "items": [
         "TOP-014",
         "BOT-001",
-        "LAY-005",
         "SHO-001",
+        "LAY-005",
         "ACC-001"
       ],
       "occasion": [
-        "rain",
-        "monsoon",
-        "corporate"
+        "Corporate / Office"
       ],
       "weather": "rain, 22-30C",
       "time": [
@@ -2915,14 +2759,11 @@
       "items": [
         "TOP-008",
         "BOT-001",
-        "LAY-005",
-        "SHO-002"
+        "SHO-002",
+        "LAY-005"
       ],
       "occasion": [
-        "rain",
-        "monsoon",
-        "dinner",
-        "date"
+        "Date / Dinner"
       ],
       "weather": "rain, 22-30C",
       "time": [
@@ -2936,15 +2777,12 @@
       "name": "Rainy DJ / late-night transit (black tee + shell + black jeans + boots)",
       "items": [
         "TOP-011",
-        "LAY-005",
         "BOT-009",
-        "SHO-004"
+        "SHO-004",
+        "LAY-005"
       ],
       "occasion": [
-        "rain",
-        "monsoon",
-        "DJ",
-        "nightlife"
+        "Nightlife / DJ"
       ],
       "weather": "rain, 20-29C",
       "time": [
@@ -2959,15 +2797,12 @@
       "name": "Rainy airport / travel day (navy tee + rain shell + drawstring trouser)",
       "items": [
         "TOP-018",
-        "LAY-005",
         "CAS-003",
-        "CAS-005"
+        "CAS-005",
+        "LAY-005"
       ],
       "occasion": [
-        "rain",
-        "monsoon",
-        "travel",
-        "flight"
+        "Travel / Commute"
       ],
       "weather": "rain, 20-30C",
       "time": [
@@ -2983,15 +2818,12 @@
       "name": "Rainy gym walk (olive gym tee + rain shell + joggers)",
       "items": [
         "GYM-007",
-        "LAY-005",
         "GYM-003",
-        "GYM-004"
+        "GYM-004",
+        "LAY-005"
       ],
       "occasion": [
-        "rain",
-        "monsoon",
-        "gym",
-        "running"
+        "Gym / Running"
       ],
       "weather": "rain, 20-32C",
       "time": [
@@ -3012,9 +2844,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "corporate",
-        "date",
-        "presentation"
+        "Corporate / Office",
+        "Date / Dinner"
       ],
       "weather": "18-32C, dry",
       "time": [
@@ -3029,15 +2860,14 @@
       "name": "Pale pink poplin + navy suit + brown derby",
       "items": [
         "TOP-013",
-        "LAY-008",
         "SHO-006",
+        "LAY-008",
         "ACC-002",
         "ACC-004"
       ],
       "occasion": [
-        "corporate",
-        "formal event",
-        "wedding guest"
+        "Corporate / Office",
+        "Wedding / Ethnic"
       ],
       "weather": "15-28C, dry",
       "time": [
@@ -3052,14 +2882,13 @@
       "name": "Pale pink poplin + charcoal suit + black derby",
       "items": [
         "TOP-013",
-        "LAY-006",
         "SHO-001",
+        "LAY-006",
         "ACC-001"
       ],
       "occasion": [
-        "corporate",
-        "presentation",
-        "dinner"
+        "Corporate / Office",
+        "Date / Dinner"
       ],
       "weather": "15-28C, dry",
       "time": [
@@ -3074,15 +2903,13 @@
       "name": "Pale pink poplin + navy merino + mid-grey trouser",
       "items": [
         "TOP-013",
-        "LAY-007",
         "BOT-003",
         "SHO-002",
+        "LAY-007",
         "ACC-002"
       ],
       "occasion": [
-        "cool",
-        "corporate",
-        "office"
+        "Corporate / Office"
       ],
       "weather": "12-22C, dry",
       "time": [
@@ -3101,9 +2928,8 @@
         "ACC-002"
       ],
       "occasion": [
-        "smart casual",
-        "date",
-        "summer"
+        "Smart Casual",
+        "Date / Dinner"
       ],
       "weather": "22-34C, dry",
       "time": [
@@ -3124,9 +2950,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "date",
-        "dinner",
-        "smart casual"
+        "Date / Dinner",
+        "Smart Casual"
       ],
       "weather": "20-32C, dry",
       "time": [
@@ -3141,16 +2966,14 @@
       "name": "Espresso knit polo + navy blazer + stone chino",
       "items": [
         "TOP-019",
-        "LAY-001",
         "BOT-004",
         "SHO-002",
+        "LAY-001",
         "ACC-002"
       ],
       "occasion": [
-        "cool",
-        "date",
-        "dinner",
-        "corporate"
+        "Date / Dinner",
+        "Corporate / Office"
       ],
       "weather": "15-26C, dry",
       "time": [
@@ -3169,9 +2992,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "casual",
-        "date",
-        "summer"
+        "Casual / Everyday",
+        "Date / Dinner"
       ],
       "weather": "22-34C, dry",
       "time": [
@@ -3191,9 +3013,9 @@
         "ACC-002"
       ],
       "occasion": [
-        "date",
-        "smart casual",
-        "travel"
+        "Date / Dinner",
+        "Smart Casual",
+        "Travel / Commute"
       ],
       "weather": "20-32C, dry",
       "time": [
@@ -3213,9 +3035,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "nightlife",
-        "DJ",
-        "date night"
+        "Nightlife / DJ",
+        "Date / Dinner"
       ],
       "weather": "14-26C, dry",
       "time": [
@@ -3235,9 +3056,8 @@
         "ACC-003"
       ],
       "occasion": [
-        "summer",
-        "dinner",
-        "travel"
+        "Date / Dinner",
+        "Travel / Commute"
       ],
       "weather": "24-35C, dry",
       "time": [
@@ -3257,9 +3077,8 @@
         "ACC-002"
       ],
       "occasion": [
-        "smart casual",
-        "casual Friday",
-        "travel"
+        "Smart Casual",
+        "Travel / Commute"
       ],
       "weather": "22-34C, dry",
       "time": [
@@ -3278,9 +3097,8 @@
         "SHO-003"
       ],
       "occasion": [
-        "casual",
-        "classes",
-        "weekend"
+        "Casual / Everyday",
+        "Campus / Classes"
       ],
       "weather": "20-34C, dry",
       "time": [
@@ -3294,16 +3112,15 @@
       "id": "OUT-128",
       "name": "Red sweater + dark-indigo jeans + white sneaker (cool day)",
       "items": [
-        "LAY-016",
         "TOP-010",
         "BOT-006",
-        "SHO-003"
+        "SHO-003",
+        "LAY-016"
       ],
       "occasion": [
-        "cool",
-        "casual",
-        "classes",
-        "date"
+        "Casual / Everyday",
+        "Campus / Classes",
+        "Date / Dinner"
       ],
       "weather": "12-22C, dry",
       "time": [
@@ -3318,15 +3135,13 @@
       "name": "Monte Carlo red + charcoal drawstring + walking sneaker",
       "items": [
         "TOP-010",
-        "LAY-012",
         "CAS-003",
-        "CAS-005"
+        "CAS-005",
+        "LAY-012"
       ],
       "occasion": [
-        "cold",
-        "cool",
-        "errands",
-        "travel"
+        "Casual / Everyday",
+        "Travel / Commute"
       ],
       "weather": "10-20C, dry",
       "time": [
@@ -3335,6 +3150,1468 @@
       ],
       "section": "Cold & Winter",
       "notes": "Easy travel/errand outfit built around your red Monte Carlo jacket."
+    },
+    {
+      "id": "OUT-130",
+      "name": "Freezing client formal (thermal + white poplin + cardigan + charcoal suit)",
+      "items": [
+        "TOP-001",
+        "SHO-001",
+        "LAY-015",
+        "LAY-004",
+        "LAY-006",
+        "ACC-001",
+        "ACC-004"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "-2-12C, freezing",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Thermal body warmer hidden under crisp white poplin, merino cardigan and charcoal wool suit."
+    },
+    {
+      "id": "OUT-131",
+      "name": "Extreme cold office (beige high-neck + charcoal suit + puffer commute)",
+      "items": [
+        "LAY-017",
+        "SHO-006",
+        "LAY-015",
+        "LAY-006",
+        "LAY-011",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office",
+        "Smart Casual"
+      ],
+      "weather": "-4-10C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Dark-beige high-neck inside charcoal suit, wearing your Garcia -5\u00b0C puffer on the cold commute."
+    },
+    {
+      "id": "OUT-132",
+      "name": "Sub-zero finance (light-blue poplin + red sweater + navy blazer + vest)",
+      "items": [
+        "TOP-002",
+        "BOT-001",
+        "SHO-002",
+        "LAY-015",
+        "LAY-001",
+        "LAY-016",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office",
+        "Smart Casual"
+      ],
+      "weather": "0-12C, freezing",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Light-blue collar over your red round-neck sweater and charcoal trousers under a navy blazer."
+    },
+    {
+      "id": "OUT-133",
+      "name": "Cold-wave boardroom (micro-check + navy merino + quilted vest + navy suit)",
+      "items": [
+        "TOP-014",
+        "SHO-006",
+        "LAY-015",
+        "LAY-007",
+        "LAY-008",
+        "LAY-010",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "1-12C, freezing",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Cold & Winter",
+      "notes": "4-layer formal insulation that stays tailored indoors."
+    },
+    {
+      "id": "OUT-134",
+      "name": "Freezing smart-casual (white Oxford + beige high-neck/cardigan + stone chino + Garcia puffer)",
+      "items": [
+        "TOP-004",
+        "BOT-004",
+        "SHO-002",
+        "LAY-015",
+        "LAY-004",
+        "LAY-011",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Campus / Classes"
+      ],
+      "weather": "-4-11C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "White Oxford + navy merino cardigan + stone chinos + loafers, topped with your Garcia white -5\u00b0C puffer."
+    },
+    {
+      "id": "OUT-135",
+      "name": "Sub-zero smart-casual (beige high-neck + navy blazer + dark-indigo jeans + black inner)",
+      "items": [
+        "LAY-017",
+        "BOT-006",
+        "SHO-002",
+        "LAY-015",
+        "LAY-001",
+        "LAY-013",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Date / Dinner"
+      ],
+      "weather": "0-12C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Dark-beige turtleneck + Decathlon black inner + navy blazer + dark jeans and brown loafers."
+    },
+    {
+      "id": "OUT-136",
+      "name": "Extreme cold smart-casual (red sweater + white Oxford + olive chino + black inner + puffer)",
+      "items": [
+        "TOP-004",
+        "BOT-005",
+        "SHO-002",
+        "LAY-015",
+        "LAY-011",
+        "LAY-013",
+        "LAY-016"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Campus / Classes"
+      ],
+      "weather": "-3-10C, freezing",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Your red sweater over white Oxford and olive chinos with black Decathlon inner and Garcia puffer."
+    },
+    {
+      "id": "OUT-137",
+      "name": "Sub-zero smart-casual (navy polo + beige inner + navy blazer + tobacco chino)",
+      "items": [
+        "TOP-008",
+        "BOT-013",
+        "SHO-002",
+        "LAY-015",
+        "LAY-001",
+        "LAY-014",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Date / Dinner"
+      ],
+      "weather": "1-12C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Thermal + navy knit polo + beige Decathlon inner under navy blazer with tobacco chinos."
+    },
+    {
+      "id": "OUT-138",
+      "name": "Extreme cold smart-casual (heather-grey tee + red sweater + charcoal trouser + black inner)",
+      "items": [
+        "TOP-017",
+        "BOT-001",
+        "SHO-002",
+        "LAY-015",
+        "LAY-013",
+        "LAY-016"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Corporate / Office"
+      ],
+      "weather": "2-12C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Clean tailored charcoal trousers dressed down slightly with red round-neck sweater and black inner jacket."
+    },
+    {
+      "id": "OUT-139",
+      "name": "Extreme cold campus (Monte Carlo red + grey sweatshirt + dark jeans)",
+      "items": [
+        "TOP-010",
+        "BOT-006",
+        "CAS-005",
+        "LAY-015",
+        "CAS-001",
+        "LAY-012"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Casual / Everyday"
+      ],
+      "weather": "-2-11C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Ecru tee + thermal + grey French-terry sweatshirt + red Monte Carlo outer jacket."
+    },
+    {
+      "id": "OUT-140",
+      "name": "Extreme cold campus (Garcia puffer + beige inner + navy sweatshirt + tobacco chino)",
+      "items": [
+        "TOP-018",
+        "BOT-013",
+        "SHO-003",
+        "LAY-015",
+        "CAS-006",
+        "LAY-011",
+        "LAY-014"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Travel / Commute"
+      ],
+      "weather": "-5-9C, freezing",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Navy tee + navy sweatshirt + beige inner + Garcia -5\u00b0C puffer with tobacco chinos."
+    },
+    {
+      "id": "OUT-141",
+      "name": "Sub-zero date dinner (dark-beige high-neck + charcoal trouser + Garcia puffer)",
+      "items": [
+        "LAY-017",
+        "BOT-001",
+        "SHO-002",
+        "LAY-015",
+        "LAY-011",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Date / Dinner"
+      ],
+      "weather": "-3-11C, freezing",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Sharp camel turtleneck + charcoal wool trousers outdoors under your off-white Garcia puffer."
+    },
+    {
+      "id": "OUT-142",
+      "name": "Extreme cold dinner date (red sweater + charcoal trouser + black inner + Chelsea boot)",
+      "items": [
+        "LAY-016",
+        "BOT-001",
+        "SHO-004",
+        "LAY-015",
+        "LAY-013",
+        "ACC-001"
+      ],
+      "occasion": [
+        "Date / Dinner",
+        "Nightlife / DJ"
+      ],
+      "weather": "0-12C, freezing",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Warm red knit against charcoal wool trousers and black Chelsea boots."
+    },
+    {
+      "id": "OUT-143",
+      "name": "Extreme cold date (espresso knit polo + beige inner + tobacco chino + Garcia puffer)",
+      "items": [
+        "TOP-019",
+        "BOT-013",
+        "SHO-002",
+        "LAY-015",
+        "LAY-011",
+        "LAY-014",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Date / Dinner"
+      ],
+      "weather": "-2-12C, freezing",
+      "time": [
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Warm tonal browns + beige Decathlon inner + off-white Garcia puffer."
+    },
+    {
+      "id": "OUT-144",
+      "name": "Sub-zero DJ set (black tee + red sweater + Monte Carlo / black inner + black jeans + boots)",
+      "items": [
+        "TOP-011",
+        "BOT-009",
+        "SHO-004",
+        "LAY-015",
+        "LAY-011",
+        "LAY-013",
+        "ACC-001"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "-4-10C, freezing",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "All-black inner base for the booth with Garcia white puffer for freezing 2am walks home."
+    },
+    {
+      "id": "OUT-145",
+      "name": "Extreme cold nightlife (dark camp-collar + thermal + dark-beige high-neck/inner + black jeans)",
+      "items": [
+        "TOP-011",
+        "BOT-009",
+        "SHO-004",
+        "LAY-015",
+        "LAY-012",
+        "LAY-014"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "0-12C, freezing",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Black tee + thermal + beige Decathlon inner + red Monte Carlo jacket with Chelsea boots."
+    },
+    {
+      "id": "OUT-146",
+      "name": "Extreme cold DJ (grey tee + charcoal merino + black inner + Garcia puffer + black jeans)",
+      "items": [
+        "TOP-017",
+        "BOT-009",
+        "SHO-004",
+        "LAY-015",
+        "LAY-003",
+        "LAY-011",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "-4-10C, freezing",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Warm 4-layer dark booth base + Garcia off-white outer shield."
+    },
+    {
+      "id": "OUT-147",
+      "name": "Sub-zero winter wedding (ivory kurta + thermal + navy Nehru jacket + Garcia puffer)",
+      "items": [
+        "ETH-001",
+        "ETH-002",
+        "SHO-002",
+        "LAY-015",
+        "ETH-004",
+        "LAY-011"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "-2-12C, freezing",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Thermal body warmer hidden under ivory kurta + navy Nehru jacket; keep Garcia puffer for open-air transit."
+    },
+    {
+      "id": "OUT-148",
+      "name": "Extreme cold festive (navy kurta + thermal + beige inner + stone Nehru jacket)",
+      "items": [
+        "ETH-003",
+        "ETH-002",
+        "SHO-002",
+        "LAY-015",
+        "ETH-006",
+        "LAY-014"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "2-13C, cold wave",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Invisible thermal + slim beige Decathlon inner layered cleanly under the stone Nehru jacket."
+    },
+    {
+      "id": "OUT-149",
+      "name": "Cold wedding evening (olive kurta + thermal + navy Nehru jacket + brown loafer)",
+      "items": [
+        "ETH-005",
+        "ETH-002",
+        "SHO-002",
+        "LAY-015",
+        "ETH-004",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "4-15C, cold",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Deep olive kurta + dark navy Nehru jacket with hidden thermal body warmer."
+    },
+    {
+      "id": "OUT-150",
+      "name": "Cold festive (ivory kurta + thermal + beige high-neck/vest + navy Nehru jacket)",
+      "items": [
+        "ETH-001",
+        "ETH-002",
+        "SHO-005",
+        "LAY-015",
+        "ETH-004",
+        "LAY-010"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "4-15C, cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Thermal + dark-olive quilted liner hidden under navy Nehru jacket with tan juttis."
+    },
+    {
+      "id": "OUT-151",
+      "name": "Extreme cold wedding reception (navy suit + dark-beige high-neck + thermal)",
+      "items": [
+        "LAY-017",
+        "SHO-006",
+        "LAY-015",
+        "LAY-008",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Wedding / Ethnic",
+        "Corporate / Office"
+      ],
+      "weather": "2-14C, cold",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Winter wedding reception tailoring: camel turtleneck under navy suit with dark-brown derbies."
+    },
+    {
+      "id": "OUT-152",
+      "name": "Extreme cold ethnic night (olive kurta + thermal + quilted vest + Monte Carlo / puffer)",
+      "items": [
+        "ETH-005",
+        "ETH-002",
+        "SHO-002",
+        "LAY-015",
+        "LAY-010",
+        "LAY-011"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "-2-12C, freezing",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Thermal + quilted vest under kurta/outer white puffer for freezing late-night Baraat/outdoors."
+    },
+    {
+      "id": "OUT-153",
+      "name": "Cool wedding daytime (ivory kurta + stone Nehru jacket + brown loafer)",
+      "items": [
+        "ETH-001",
+        "ETH-002",
+        "SHO-002",
+        "ETH-006",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "12-24C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Soft tonal ivory and stone-beige ethnic look for pleasant cool weather."
+    },
+    {
+      "id": "OUT-154",
+      "name": "Sub-zero morning run (navy gym tee + thermal + black inner + puffer + joggers)",
+      "items": [
+        "GYM-005",
+        "GYM-003",
+        "GYM-004",
+        "LAY-015",
+        "LAY-011",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "-4-10C, freezing",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Warm commute to the gym; strip off puffer and Decathlon inner once warmed up."
+    },
+    {
+      "id": "OUT-155",
+      "name": "Extreme cold gym (grey gym tee + thermal + track jacket + Monte Carlo + joggers)",
+      "items": [
+        "GYM-006",
+        "GYM-003",
+        "GYM-004",
+        "LAY-015",
+        "GYM-010",
+        "LAY-012"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "-2-12C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Grey training tee + thermal + zip track jacket + Monte Carlo red outer jacket."
+    },
+    {
+      "id": "OUT-156",
+      "name": "Extreme cold run (olive gym tee + thermal + beige inner + puffer + joggers)",
+      "items": [
+        "GYM-007",
+        "GYM-003",
+        "GYM-004",
+        "LAY-015",
+        "LAY-011",
+        "LAY-014"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "-3-10C, freezing",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "High-visibility white Garcia puffer over beige Decathlon inner for foggy cold mornings."
+    },
+    {
+      "id": "OUT-157",
+      "name": "Extreme cold gym (black gym tee + thermal + grey sweatshirt + track jacket + joggers)",
+      "items": [
+        "GYM-001",
+        "GYM-003",
+        "GYM-004",
+        "LAY-015",
+        "CAS-001",
+        "GYM-010"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "0-12C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Breathable athletic base + sweatshirt + zip track jacket."
+    },
+    {
+      "id": "OUT-158",
+      "name": "Extreme cold track (navy gym tee + thermal + black inner + track jacket + joggers)",
+      "items": [
+        "GYM-005",
+        "GYM-003",
+        "GYM-004",
+        "LAY-015",
+        "GYM-010",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "1-13C, cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "All-dark Decathlon inner + track jacket warmup combo."
+    },
+    {
+      "id": "OUT-159",
+      "name": "Cool gym (navy gym tee + track jacket + joggers)",
+      "items": [
+        "GYM-005",
+        "GYM-003",
+        "GYM-004",
+        "GYM-010"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "12-22C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Lightweight zip track jacket over navy quick-dry tee."
+    },
+    {
+      "id": "OUT-160",
+      "name": "Normal gym (black gym tee + navy short + trainer)",
+      "items": [
+        "GYM-001",
+        "GYM-008",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "18-36C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Everyday breathable black and navy gym rotation."
+    },
+    {
+      "id": "OUT-161",
+      "name": "Cool smart-casual (white Oxford + red sweater + dark-indigo jeans + loafer)",
+      "items": [
+        "TOP-004",
+        "BOT-006",
+        "SHO-002",
+        "LAY-016",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Date / Dinner"
+      ],
+      "weather": "12-22C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Crisp Oxford + red round-neck sweater + brown loafers."
+    },
+    {
+      "id": "OUT-162",
+      "name": "Cool smart-casual (dark-beige high-neck + olive chino + brown loafer)",
+      "items": [
+        "LAY-017",
+        "BOT-005",
+        "SHO-002",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Date / Dinner"
+      ],
+      "weather": "12-22C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Dark-beige turtleneck tucked cleanly into olive chinos."
+    },
+    {
+      "id": "OUT-163",
+      "name": "Summer nightlife (charcoal camp-collar + black jeans + Chelsea boot)",
+      "items": [
+        "TOP-012",
+        "BOT-009",
+        "SHO-004",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ",
+        "Date / Dinner"
+      ],
+      "weather": "22-34C, dry",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Breathable Tencel-linen camp-collar shirt with sleek black jeans."
+    },
+    {
+      "id": "OUT-164",
+      "name": "Summer DJ set (black heavyweight tee + charcoal drawstring + Chelsea/sneaker)",
+      "items": [
+        "TOP-011",
+        "CAS-003",
+        "SHO-003",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "24-36C, dry",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Movement-friendly heavyweight black tee and stretch charcoal trousers for hot clubs."
+    },
+    {
+      "id": "OUT-165",
+      "name": "Summer DJ (navy heavyweight tee + black jeans + white sneaker)",
+      "items": [
+        "TOP-018",
+        "BOT-009",
+        "SHO-003",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "22-35C, dry",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Deep navy tee + jet-black straight jeans + crisp white leather sneakers."
+    },
+    {
+      "id": "OUT-166",
+      "name": "Summer nightlife (espresso knit polo + stone chino + brown loafer)",
+      "items": [
+        "TOP-019",
+        "BOT-004",
+        "SHO-002",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ",
+        "Date / Dinner"
+      ],
+      "weather": "22-34C, dry",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Open-knit brown polo stays airy while looking sharp at night."
+    },
+    {
+      "id": "OUT-167",
+      "name": "Rainy smart-casual (white Oxford + rain shell + olive chino + sneaker)",
+      "items": [
+        "TOP-004",
+        "BOT-005",
+        "SHO-003",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Campus / Classes"
+      ],
+      "weather": "rain, 20-32C",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Roll Oxford sleeves; olive chinos hide water splashes cleanly."
+    },
+    {
+      "id": "OUT-168",
+      "name": "Rainy corporate (white poplin + rain shell + charcoal trouser + black derby)",
+      "items": [
+        "TOP-001",
+        "BOT-001",
+        "SHO-001",
+        "LAY-005",
+        "ACC-001"
+      ],
+      "occasion": [
+        "Corporate / Office",
+        "Travel / Commute"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Full wet-weather corporate armor with rubber-soled black derbies."
+    },
+    {
+      "id": "OUT-169",
+      "name": "Rainy corporate (light-blue poplin + rain shell + mid-grey trouser + derby)",
+      "items": [
+        "TOP-002",
+        "BOT-003",
+        "SHO-006",
+        "LAY-005",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Mid-grey wool dries fast; dark-brown rubber-soled derbies."
+    },
+    {
+      "id": "OUT-170",
+      "name": "Rainy smart-casual (navy polo + rain shell + navy chino + sneaker)",
+      "items": [
+        "TOP-008",
+        "BOT-012",
+        "SHO-003",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Date / Dinner",
+        "Travel / Commute"
+      ],
+      "weather": "rain, 22-32C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Tonal navy rain look that transitions straight from wet commute to casual dinner."
+    },
+    {
+      "id": "OUT-171",
+      "name": "Rainy casual (olive polo + rain shell + dark jeans + walking sneaker)",
+      "items": [
+        "TOP-016",
+        "BOT-006",
+        "CAS-005",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes",
+        "Travel / Commute"
+      ],
+      "weather": "rain, 20-32C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Everyday monsoon errand and class setup."
+    },
+    {
+      "id": "OUT-172",
+      "name": "Rainy date night (charcoal camp-collar + rain shell + black jeans + Chelsea boot)",
+      "items": [
+        "TOP-012",
+        "BOT-009",
+        "SHO-004",
+        "LAY-005",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Date / Dinner",
+        "Nightlife / DJ"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Chelsea boots keep ankles dry on rainy nights out."
+    },
+    {
+      "id": "OUT-173",
+      "name": "Rainy gym (black gym tee + rain shell + black short + trainer)",
+      "items": [
+        "GYM-001",
+        "GYM-002",
+        "GYM-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "rain, 22-34C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Quick-dry tee and shorts dry within minutes if caught in a downpour."
+    },
+    {
+      "id": "OUT-174",
+      "name": "Rainy smart-casual (pale pink poplin + rain shell + navy trouser + brown loafer)",
+      "items": [
+        "TOP-013",
+        "BOT-002",
+        "SHO-002",
+        "LAY-005",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office",
+        "Smart Casual",
+        "Date / Dinner"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Light pink lifts gloomy monsoon days under the navy rain shell."
+    },
+    {
+      "id": "OUT-175",
+      "name": "Summer gym (olive tee + black short + trainer)",
+      "items": [
+        "GYM-007",
+        "GYM-002",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "20-38C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Lightweight olive quick-dry tee and black 6-inch shorts."
+    },
+    {
+      "id": "OUT-176",
+      "name": "Summer gym (grey tee + charcoal short + trainer)",
+      "items": [
+        "GYM-006",
+        "GYM-009",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "20-38C, dry",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Cool heather-grey quick-dry tee paired with charcoal training shorts."
+    },
+    {
+      "id": "OUT-177",
+      "name": "Rainy corporate (micro-check + navy trouser + rain shell + derby)",
+      "items": [
+        "TOP-014",
+        "BOT-002",
+        "SHO-006",
+        "LAY-005",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office",
+        "Smart Casual"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Micro-check shirt and dark navy trousers resist water marks on rainy office days."
+    },
+    {
+      "id": "OUT-178",
+      "name": "Rainy corporate (stripe shirt + charcoal trouser + rain shell + black derby)",
+      "items": [
+        "TOP-003",
+        "BOT-001",
+        "SHO-001",
+        "LAY-005",
+        "ACC-001"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Fine hairline stripes and dark charcoal trousers under the packable rain shell."
+    },
+    {
+      "id": "OUT-179",
+      "name": "Rainy campus (navy tee + olive chino + rain shell + walking sneaker)",
+      "items": [
+        "TOP-018",
+        "BOT-005",
+        "CAS-005",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Casual / Everyday",
+        "Travel / Commute"
+      ],
+      "weather": "rain, 20-32C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Dark navy tee and olive chinos with easy walking sneakers and rain shell."
+    },
+    {
+      "id": "OUT-180",
+      "name": "Rainy campus (ecru tee + dark jeans + rain shell + white sneaker)",
+      "items": [
+        "TOP-010",
+        "BOT-006",
+        "SHO-003",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Campus / Classes",
+        "Casual / Everyday"
+      ],
+      "weather": "rain, 20-32C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Simple wipe-clean leather sneakers and dark-indigo denim."
+    },
+    {
+      "id": "OUT-181",
+      "name": "Rainy smart-casual (light-blue Oxford + navy chino + rain shell + loafer)",
+      "items": [
+        "TOP-005",
+        "BOT-012",
+        "SHO-002",
+        "LAY-005",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Campus / Classes",
+        "Date / Dinner"
+      ],
+      "weather": "rain, 20-32C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Breathable Oxford shirt and dark navy chinos stay crisp indoors after rain."
+    },
+    {
+      "id": "OUT-182",
+      "name": "Rainy smart-casual (espresso knit polo + charcoal trouser + rain shell + loafer)",
+      "items": [
+        "TOP-019",
+        "BOT-001",
+        "SHO-002",
+        "LAY-005",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Date / Dinner"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Espresso brown + charcoal looks sharp for monsoon evening dinners."
+    },
+    {
+      "id": "OUT-183",
+      "name": "Rainy casual (heather-grey tee + charcoal drawstring + rain shell + sneaker)",
+      "items": [
+        "TOP-017",
+        "CAS-003",
+        "CAS-005",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes",
+        "Travel / Commute"
+      ],
+      "weather": "rain, 20-32C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Fast-drying stretch woven trousers for errands or travel in rain."
+    },
+    {
+      "id": "OUT-184",
+      "name": "Rainy casual (navy polo + stone shorts + rain shell + sneaker)",
+      "items": [
+        "TOP-008",
+        "BOT-011",
+        "SHO-003",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Casual / Everyday"
+      ],
+      "weather": "rain, 24-34C",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Warm tropical downpour setup\u2014shorts keep hems out of puddles."
+    },
+    {
+      "id": "OUT-185",
+      "name": "Rainy date (light-blue poplin + charcoal trouser + rain shell + brown derby)",
+      "items": [
+        "TOP-002",
+        "BOT-001",
+        "SHO-006",
+        "LAY-005",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Date / Dinner",
+        "Corporate / Office"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Clean formal-smart date outfit shielded by the navy shell."
+    },
+    {
+      "id": "OUT-186",
+      "name": "Rainy casual (off-white polo + dark jeans + rain shell + sneaker)",
+      "items": [
+        "TOP-009",
+        "BOT-006",
+        "SHO-003",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Smart Casual"
+      ],
+      "weather": "rain, 20-32C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Clean casual weekend look under the lightweight shell."
+    },
+    {
+      "id": "OUT-187",
+      "name": "Rainy gym (navy gym tee + black short + rain shell + trainer)",
+      "items": [
+        "GYM-005",
+        "GYM-002",
+        "GYM-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "rain, 20-34C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Navy quick-dry top and black shorts under the waterproof shell."
+    },
+    {
+      "id": "OUT-188",
+      "name": "Rainy gym (grey gym tee + navy short + rain shell + trainer)",
+      "items": [
+        "GYM-006",
+        "GYM-008",
+        "GYM-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "rain, 20-34C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Grey quick-dry tee + navy shorts with rain shell."
+    },
+    {
+      "id": "OUT-189",
+      "name": "Rainy gym (black gym tee + charcoal short + rain shell + trainer)",
+      "items": [
+        "GYM-001",
+        "GYM-009",
+        "GYM-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "rain, 20-34C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Dark monochrome gym walk in the rain."
+    },
+    {
+      "id": "OUT-190",
+      "name": "Rainy gym (olive gym tee + black short + rain shell + trainer)",
+      "items": [
+        "GYM-007",
+        "GYM-002",
+        "GYM-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "rain, 20-34C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Olive quick-dry tee + black shorts under rain shell."
+    },
+    {
+      "id": "OUT-191",
+      "name": "Rainy gym (navy gym tee + charcoal short + rain shell + trainer)",
+      "items": [
+        "GYM-005",
+        "GYM-009",
+        "GYM-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "rain, 20-34C",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Navy quick-dry tee + charcoal shorts under rain shell."
+    },
+    {
+      "id": "OUT-192",
+      "name": "Rainy casual (black tee + charcoal drawstring + rain shell + walking sneaker)",
+      "items": [
+        "TOP-011",
+        "CAS-003",
+        "CAS-005",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Nightlife / DJ"
+      ],
+      "weather": "rain, 20-32C",
+      "time": [
+        "morning_day",
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Dark monochrome rain casual setup."
+    },
+    {
+      "id": "OUT-193",
+      "name": "Rainy DJ (navy tee + black jeans + rain shell + Chelsea boot)",
+      "items": [
+        "TOP-018",
+        "BOT-009",
+        "SHO-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Navy tee + black jeans + rubber-soled Chelsea boots."
+    },
+    {
+      "id": "OUT-194",
+      "name": "Rainy DJ (grey tee + black jeans + rain shell + Chelsea boot)",
+      "items": [
+        "TOP-017",
+        "BOT-009",
+        "SHO-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Heather-grey tee + black jeans under the packable rain shell."
+    },
+    {
+      "id": "OUT-195",
+      "name": "Rainy nightlife (espresso knit polo + black jeans + rain shell + Chelsea boot)",
+      "items": [
+        "TOP-019",
+        "BOT-009",
+        "SHO-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Nightlife / DJ",
+        "Date / Dinner"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Deep brown knit polo with black jeans and weather-safe boots."
+    },
+    {
+      "id": "OUT-196",
+      "name": "Rainy nightlife (navy knit polo + charcoal trouser + rain shell + Chelsea boot)",
+      "items": [
+        "TOP-008",
+        "BOT-001",
+        "SHO-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Smart-dark evening look with Chelsea boots for rainy streets."
+    },
+    {
+      "id": "OUT-197",
+      "name": "Rainy nightlife (ecru tee + olive chino + rain shell + Chelsea boot)",
+      "items": [
+        "TOP-010",
+        "BOT-005",
+        "SHO-004",
+        "LAY-005"
+      ],
+      "occasion": [
+        "Nightlife / DJ",
+        "Casual / Everyday"
+      ],
+      "weather": "rain, 20-30C",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Rainy / Monsoon",
+      "notes": "Contrast ecru tee under rain shell with olive chinos."
     }
   ],
   "selection_rules": {
