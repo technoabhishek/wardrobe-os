@@ -129,6 +129,9 @@ const CATEGORY_TONE_BY_ID: Record<string, ColourTone> = {
 
 const LIGHT_TONES = new Set<ColourTone>(['white', 'ivory', 'light_blue', 'pink', 'stone', 'beige', 'grey'])
 const DARK_TONES = new Set<ColourTone>(['navy', 'indigo', 'charcoal', 'black', 'brown', 'green', 'maroon', 'slate_teal'])
+// These are owned warmth tools, not visible styling layers. Never offer them as an
+// outfit replacement; a collar or hem peeking out beneath a shorter jacket looks accidental.
+const INVISIBLE_INSULATION_IDS = new Set(['LAY-013', 'LAY-014', 'LAY-015'])
 
 function itemTone(id: string): ColourTone {
   return CATEGORY_TONE_BY_ID[id] ?? 'grey'
@@ -559,6 +562,7 @@ export function getReplacementOptions(
 
   const candidates = allItems.filter(cand => {
     if (cand.id === targetId || otherIds.includes(cand.id)) return false
+    if (INVISIBLE_INSULATION_IDS.has(cand.id)) return false
     if (cand.id === 'CAS-004' && !outfit.occasion.includes('Casual / Everyday')) return false
     const candFamily = swapFamilyOf(cand)
     if (!areFamiliesCompatible(origFamily, candFamily, outfit)) return false

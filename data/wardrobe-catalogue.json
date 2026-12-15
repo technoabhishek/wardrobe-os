@@ -212,7 +212,6 @@
         "BOT-002",
         "BOT-003",
         "LAY-001",
-        "LAY-008",
         "SHO-002",
         "SHO-006"
       ],
@@ -312,48 +311,6 @@
       "everyday": true
     },
     {
-      "id": "CAS-002",
-      "category": "casual shirt",
-      "name": "Navy & cream check flannel shirt",
-      "colour": "navy / cream check",
-      "alternatives": [
-        "olive/cream small check"
-      ],
-      "fit": "Regular tailored; shoulder exact; enough room over a tee but not a shacket.",
-      "fabric": "brushed cotton flannel, light-to-medium weight",
-      "qty": 1,
-      "visual": "uniqlo",
-      "style": "Wear open over a tee or buttoned with dark denim; Delhi-only outer layer, but useful as a shirt in cool Mumbai AC.",
-      "occasions": [
-        "classes",
-        "casual",
-        "Delhi winter",
-        "travel"
-      ],
-      "brands": [
-        "Uniqlo",
-        "M&S (sale)",
-        "Levi's (sale)"
-      ],
-      "price": "1800-3500",
-      "priority": 2,
-      "compatible": [
-        "TOP-010",
-        "TOP-011",
-        "BOT-004",
-        "BOT-006",
-        "SHO-003"
-      ],
-      "avoid": "large lumberjack checks, thick bulky flannel, skinny fit",
-      "sources": [
-        "phase1",
-        "uniqlo"
-      ],
-      "group": "Smart Casual & Everyday",
-      "season": "winter",
-      "everyday": false
-    },
-    {
       "id": "CAS-003",
       "category": "casual trouser",
       "name": "Charcoal drawstring trouser",
@@ -432,51 +389,6 @@
       "group": "Smart Casual & Everyday",
       "season": "all_season",
       "everyday": false
-    },
-    {
-      "id": "CAS-006",
-      "category": "casual sweatshirt",
-      "name": "Navy French-terry crewneck sweatshirt",
-      "colour": "navy",
-      "alternatives": [
-        "midnight"
-      ],
-      "fit": "Regular, clean shoulder, hem at belt.",
-      "fabric": "100% cotton or 80% cotton French terry, 280-350 gsm",
-      "qty": 1,
-      "visual": "marks_spencer",
-      "style": "Clean dark alternative to heather-grey sweatshirt; pairs with stone chinos, olive chinos or jeans.",
-      "occasions": [
-        "classes",
-        "errands",
-        "travel",
-        "Delhi winter"
-      ],
-      "brands": [
-        "Uniqlo",
-        "M&S (sale)",
-        "Snitch (solid resort lines)",
-        "Westside"
-      ],
-      "price": "1500-3200",
-      "priority": 2,
-      "compatible": [
-        "TOP-004",
-        "TOP-010",
-        "BOT-004",
-        "BOT-005",
-        "BOT-006",
-        "SHO-003",
-        "CAS-005"
-      ],
-      "avoid": "hoodie bulk or huge logos",
-      "sources": [
-        "phase1",
-        "marks_spencer"
-      ],
-      "group": "Smart Casual & Everyday",
-      "season": "winter",
-      "everyday": true
     },
     {
       "id": "TOP-004",
@@ -799,7 +711,6 @@
         "BOT-006",
         "BOT-009",
         "LAY-002",
-        "LAY-004",
         "SHO-004"
       ],
       "avoid": "large graphic prints or faded black",
@@ -970,7 +881,6 @@
         "BOT-009",
         "BOT-012",
         "LAY-002",
-        "LAY-009",
         "SHO-003"
       ],
       "avoid": "thin jersey that loses collar shape",
@@ -1085,7 +995,7 @@
       "fabric": "100% cotton jersey or waffle knit, 220 gsm",
       "qty": 1,
       "visual": "marks_spencer",
-      "style": "Everyday cool/winter base & solo layer\u2014more warmth than a short-sleeve tee under overshirts, hoodies and jackets.",
+      "style": "Everyday cool/winter base & solo layer—more warmth than a short-sleeve tee under overshirts, hoodies and jackets.",
       "occasions": [
         "casual",
         "classes",
@@ -1107,10 +1017,8 @@
         "BOT-009",
         "BOT-014",
         "CAS-003",
-        "CAS-007",
         "CAS-008",
         "LAY-002",
-        "LAY-009",
         "LAY-011",
         "LAY-012",
         "LAY-013",
@@ -1162,7 +1070,6 @@
         "BOT-014",
         "CAS-003",
         "CAS-008",
-        "LAY-009",
         "LAY-013",
         "SHO-003",
         "CAS-005"
@@ -1189,7 +1096,7 @@
       "fabric": "linen-cotton blend, 130-160 gsm",
       "qty": 1,
       "visual": "uniqlo",
-      "style": "Everyday summer casual upgrade over a plain tee\u2014airy for hot afternoons with chinos, jeans, drawstring trousers or shorts.",
+      "style": "Everyday summer casual upgrade over a plain tee—airy for hot afternoons with chinos, jeans, drawstring trousers or shorts.",
       "occasions": [
         "summer",
         "casual",
@@ -1259,7 +1166,6 @@
         "BOT-011",
         "BOT-012",
         "BOT-014",
-        "LAY-009",
         "LAY-011",
         "LAY-013",
         "LAY-018",
@@ -1360,9 +1266,7 @@
         "BOT-012",
         "BOT-013",
         "LAY-001",
-        "LAY-009",
         "LAY-019",
-        "LAY-020",
         "SHO-002",
         "SHO-003",
         "SHO-006"
@@ -1409,7 +1313,6 @@
         "BOT-010",
         "BOT-012",
         "BOT-014",
-        "LAY-009",
         "LAY-013",
         "LAY-018",
         "SHO-003",
@@ -1788,7 +1691,6 @@
       "compatible": [
         "TOP-011",
         "TOP-012",
-        "LAY-004",
         "SHO-004"
       ],
       "avoid": "rips, skinny ankle, faded grey-black wash",
@@ -1962,7 +1864,6 @@
         "TOP-010",
         "TOP-018",
         "LAY-001",
-        "LAY-007",
         "SHO-002",
         "SHO-003"
       ],
@@ -2015,8 +1916,6 @@
         "TOP-021",
         "TOP-022",
         "CAS-001",
-        "CAS-006",
-        "CAS-007",
         "LAY-011",
         "LAY-012",
         "LAY-013",
@@ -2100,7 +1999,7 @@
       "fabric": "breathable cotton twill or cotton-linen",
       "qty": 1,
       "visual": "marks_spencer",
-      "style": "Everyday relaxed casual trouser for classes, summer evenings, flights and errands\u2014cooler than denim in heat.",
+      "style": "Everyday relaxed casual trouser for classes, summer evenings, flights and errands—cooler than denim in heat.",
       "occasions": [
         "casual",
         "classes",
@@ -2128,61 +2027,6 @@
         "CAS-005"
       ],
       "avoid": "cuffed jogger ankles or thin pyjama fabric",
-      "sources": [
-        "phase1",
-        "marks_spencer"
-      ]
-    },
-    {
-      "id": "CAS-007",
-      "category": "casual hoodie",
-      "group": "Layers & Outerwear",
-      "season": "winter",
-      "everyday": true,
-      "name": "Charcoal full-zip casual hoodie",
-      "colour": "charcoal",
-      "alternatives": [
-        "heather grey",
-        "black"
-      ],
-      "fit": "layer_clean",
-      "fabric": "100% cotton or cotton-poly French terry, 300-360 gsm",
-      "qty": 1,
-      "visual": "marks_spencer",
-      "style": "Everyday winter/cool casual layer over tees\u2014easy to zip on/off for classes, flights and walks, and fits under the Garcia puffer.",
-      "occasions": [
-        "winter",
-        "cool",
-        "classes",
-        "casual",
-        "travel"
-      ],
-      "brands": [
-        "Uniqlo",
-        "M&S (sale)",
-        "H&M"
-      ],
-      "price": "1800-3500",
-      "priority": 1,
-      "compatible": [
-        "TOP-010",
-        "TOP-011",
-        "TOP-017",
-        "TOP-018",
-        "TOP-020",
-        "TOP-021",
-        "BOT-004",
-        "BOT-006",
-        "BOT-009",
-        "BOT-014",
-        "CAS-003",
-        "CAS-008",
-        "LAY-011",
-        "SHO-003",
-        "SHO-007",
-        "CAS-005"
-      ],
-      "avoid": "huge chest logos or sloppy oversized drop shoulders",
       "sources": [
         "phase1",
         "marks_spencer"
@@ -2322,50 +2166,6 @@
       "everyday": false
     },
     {
-      "id": "LAY-004",
-      "category": "knitwear",
-      "name": "Navy fine-gauge merino cardigan",
-      "colour": "navy",
-      "alternatives": [
-        "charcoal",
-        "dark brown"
-      ],
-      "fit": "layer_clean",
-      "fabric": "merino or merino-cotton",
-      "qty": 1,
-      "visual": "marks_spencer",
-      "style": "A flexible smarter alternative to a sweatshirt.",
-      "occasions": [
-        "Delhi winter",
-        "office",
-        "flight",
-        "Mumbai evening"
-      ],
-      "brands": [
-        "M&S (sale)",
-        "Uniqlo Extra Fine Merino"
-      ],
-      "price": "2500-4500",
-      "priority": 2,
-      "compatible": [
-        "TOP-001",
-        "TOP-002",
-        "TOP-010",
-        "BOT-001",
-        "BOT-004",
-        "BOT-006",
-        "SHO-002"
-      ],
-      "avoid": "loose grandpa fit, loud trim, acrylic-heavy yarn",
-      "sources": [
-        "phase1",
-        "marks_spencer"
-      ],
-      "group": "Layers & Outerwear",
-      "season": "winter",
-      "everyday": false
-    },
-    {
       "id": "LAY-005",
       "category": "weather layer",
       "name": "Navy lightweight rain shell",
@@ -2450,195 +2250,17 @@
       "everyday": false
     },
     {
-      "id": "LAY-007",
-      "category": "knitwear",
-      "name": "Navy fine-gauge merino crewneck",
-      "colour": "navy",
-      "alternatives": [
-        "midnight"
-      ],
-      "fit": "layer_clean",
-      "fabric": "100% merino or merino-cotton, fine gauge",
-      "qty": 1,
-      "visual": "marks_spencer",
-      "style": "Over white/blue shirts in Delhi winter or alone with stone/tobacco chinos in office AC.",
-      "occasions": [
-        "Delhi winter",
-        "office AC",
-        "travel",
-        "date",
-        "corporate"
-      ],
-      "brands": [
-        "M&S (sale)",
-        "Uniqlo Extra Fine Merino"
-      ],
-      "price": "2500-4500",
-      "priority": 1,
-      "compatible": [
-        "TOP-001",
-        "TOP-002",
-        "TOP-004",
-        "BOT-003",
-        "BOT-004",
-        "BOT-013",
-        "SHO-002",
-        "SHO-006"
-      ],
-      "avoid": "chunky knit or acrylic blend",
-      "sources": [
-        "phase1",
-        "marks_spencer"
-      ],
-      "group": "Layers & Outerwear",
-      "season": "winter",
-      "everyday": false
-    },
-    {
-      "id": "LAY-008",
-      "category": "suit",
-      "name": "Navy two-piece suit",
-      "colour": "navy",
-      "alternatives": [
-        "midnight blue"
-      ],
-      "fit": "Single-breasted two-button; soft/moderate shoulder; flat-front trousers use trouser_straight.",
-      "fabric": "tropical wool, 220-280 gsm",
-      "qty": 1,
-      "visual": "blazer_visual",
-      "style": "Pairs effortlessly with brown derbies or black derbies across interviews, weddings and formal dinners.",
-      "occasions": [
-        "interview",
-        "client presentation",
-        "formal event",
-        "wedding guest"
-      ],
-      "brands": [
-        "Raymond fabric + Local Tailor",
-        "Blackberrys",
-        "Louis Philippe"
-      ],
-      "price": "10000-22000",
-      "priority": 2,
-      "compatible": [
-        "TOP-001",
-        "TOP-002",
-        "TOP-013",
-        "SHO-001",
-        "SHO-006",
-        "ACC-001",
-        "ACC-002",
-        "ACC-004"
-      ],
-      "avoid": "bright royal blue or shiny polyester",
-      "sources": [
-        "phase1"
-      ],
-      "group": "Layers & Outerwear",
-      "season": "winter",
-      "everyday": false
-    },
-    {
-      "id": "LAY-009",
-      "category": "overshirt",
-      "name": "Charcoal/black cotton-twill overshirt",
-      "colour": "charcoal black",
-      "alternatives": [
-        "washed black"
-      ],
-      "fit": "layer_clean",
-      "fabric": "cotton twill or brushed heavy cotton",
-      "qty": 1,
-      "visual": "marks_spencer",
-      "style": "Sleek night/DJ/urban layer over white, grey or black tees and dark jeans.",
-      "occasions": [
-        "DJ",
-        "nightlife",
-        "Delhi winter",
-        "casual",
-        "travel"
-      ],
-      "brands": [
-        "Uniqlo",
-        "M&S (sale)",
-        "Snitch (solid resort lines)",
-        "Westside"
-      ],
-      "price": "2200-4500",
-      "priority": 2,
-      "compatible": [
-        "TOP-010",
-        "TOP-011",
-        "TOP-017",
-        "BOT-004",
-        "BOT-006",
-        "BOT-009",
-        "CAS-003",
-        "SHO-003",
-        "SHO-004"
-      ],
-      "avoid": "oversized boxy sleeves",
-      "sources": [
-        "phase1",
-        "marks_spencer"
-      ],
-      "group": "Layers & Outerwear",
-      "season": "winter",
-      "everyday": false
-    },
-    {
-      "id": "LAY-010",
-      "category": "weather layer",
-      "name": "Dark-olive quilted liner vest",
-      "colour": "dark olive",
-      "alternatives": [
-        "navy"
-      ],
-      "fit": "layer_clean",
-      "fabric": "matte nylon shell with lightweight recycled fill",
-      "qty": 1,
-      "visual": "decathlon",
-      "style": "Extra Delhi winter core warmth worn underneath a blazer/overshirt or over a sweatshirt.",
-      "occasions": [
-        "Delhi winter",
-        "travel",
-        "commute"
-      ],
-      "brands": [
-        "Uniqlo Ultra Light Down (sale)",
-        "Decathlon"
-      ],
-      "price": "2000-4000",
-      "priority": 3,
-      "compatible": [
-        "TOP-004",
-        "LAY-002",
-        "LAY-003",
-        "CAS-001",
-        "CAS-006",
-        "BOT-006",
-        "CAS-005"
-      ],
-      "avoid": "glossy puffer sheen",
-      "sources": [
-        "phase1"
-      ],
-      "group": "Layers & Outerwear",
-      "season": "winter",
-      "everyday": false
-    },
-    {
       "id": "LAY-011",
       "category": "puffer jacket",
       "group": "Layers & Outerwear",
       "season": "winter",
-      "name": "Garcia white -5\u00b0C puffer jacket",
+      "name": "Garcia white -5°C puffer jacket",
       "colour": "off-white",
       "alternatives": [
         "white"
       ],
       "fit": "Bulky winter outer shell; fits easily over sweaters, sweatshirts and inner fleece jackets.",
-      "fabric": "insulated padded puffer shell rated to -5\u00b0C",
+      "fabric": "insulated padded puffer shell rated to -5°C",
       "qty": 1,
       "visual": "phase1",
       "style": "Your heavy off-white cold-wave shield over thermal + sweater/Decathlon inner + dark jeans or trousers.",
@@ -2688,7 +2310,7 @@
       "fabric": "lightweight insulated winter jacket shell",
       "qty": 1,
       "visual": "phase1",
-      "style": "Statement lighter-red outer layer\u2014keep bottoms and inner layers neutral (white, black, charcoal, navy, dark indigo).",
+      "style": "Statement lighter-red outer layer—keep bottoms and inner layers neutral (white, black, charcoal, navy, dark indigo).",
       "occasions": [
         "cold",
         "extremely cold",
@@ -2733,7 +2355,7 @@
       "fabric": "breathable insulating fleece/padded inner",
       "qty": 1,
       "visual": "decathlon",
-      "style": "Wear alone on cool 12\u201318\u00b0C days over a tee, or zip under the Garcia white puffer below 5\u00b0C.",
+      "style": "Wear alone on cool 12–18°C days over a tee, or zip under the Garcia white puffer below 5°C.",
       "occasions": [
         "cold",
         "extremely cold",
@@ -2826,7 +2448,7 @@
       "fabric": "heat-retaining thermal knit",
       "qty": 1,
       "visual": "decathlon",
-      "style": "Foundation warmth in sub-10\u00b0C weather under shirts, red/beige sweaters, blazers or kurtas.",
+      "style": "Foundation warmth in sub-10°C weather under shirts, red/beige sweaters, blazers or kurtas.",
       "occasions": [
         "extremely cold",
         "cold",
@@ -2871,7 +2493,7 @@
       "fabric": "warm knit wool/cotton blend",
       "qty": 1,
       "visual": "marks_spencer",
-      "style": "Rich accent mid-layer\u2014anchor with neutral charcoal/navy trousers, stone chinos, or dark-indigo jeans and white puffer.",
+      "style": "Rich accent mid-layer—anchor with neutral charcoal/navy trousers, stone chinos, or dark-indigo jeans and white puffer.",
       "occasions": [
         "cold",
         "extremely cold",
@@ -2939,7 +2561,6 @@
       "compatible": [
         "LAY-001",
         "LAY-006",
-        "LAY-008",
         "LAY-011",
         "LAY-012",
         "LAY-015",
@@ -2964,7 +2585,7 @@
       "group": "Layers & Outerwear",
       "season": "winter",
       "everyday": true,
-      "name": "Black minimalist leather jacket (caf\u00e9 racer)",
+      "name": "Black minimalist leather jacket (café racer)",
       "colour": "black",
       "alternatives": [
         "dark espresso"
@@ -2973,7 +2594,7 @@
       "fabric": "full-grain matte lambskin or cowhide leather",
       "qty": 1,
       "visual": "phase1",
-      "style": "Sharpest off-duty, date and DJ winter outer layer\u2014wear over dark-beige turtleneck, charcoal merino, or white/black tees with jeans and Chelsea boots or Jordan 1 Lows.",
+      "style": "Sharpest off-duty, date and DJ winter outer layer—wear over dark-beige turtleneck, charcoal merino, or white/black tees with jeans and Chelsea boots or Jordan 1 Lows.",
       "occasions": [
         "date",
         "nightlife",
@@ -3028,7 +2649,7 @@
       "fabric": "wool or wool-cashmere blend, 420-550 gsm",
       "qty": 1,
       "visual": "blazer_visual",
-      "style": "Essential sub-10\u00b0C formal & smart outer layer\u2014wear over charcoal/navy suits, blazers, dark-beige turtlenecks, or kurta + Nehru jacket.",
+      "style": "Essential sub-10°C formal & smart outer layer—wear over charcoal/navy suits, blazers, dark-beige turtlenecks, or kurta + Nehru jacket.",
       "occasions": [
         "corporate",
         "extremely cold",
@@ -3050,10 +2671,7 @@
         "TOP-013",
         "LAY-001",
         "LAY-003",
-        "LAY-004",
         "LAY-006",
-        "LAY-007",
-        "LAY-008",
         "LAY-017",
         "ETH-004",
         "ETH-006",
@@ -3067,59 +2685,6 @@
       "avoid": "oversized boxy shoulders or shiny polyester",
       "sources": [
         "phase1"
-      ]
-    },
-    {
-      "id": "LAY-020",
-      "category": "winter jacket",
-      "group": "Layers & Outerwear",
-      "season": "winter",
-      "everyday": true,
-      "name": "Navy wool-blend structured jacket",
-      "colour": "navy",
-      "alternatives": [
-        "charcoal"
-      ],
-      "fit": "layer_clean",
-      "fabric": "brushed wool-blend twill or heavy cotton-wool",
-      "qty": 1,
-      "visual": "marks_spencer",
-      "style": "Clean everyday winter jacket bridging casual hoodies and formal blazers\u2014works over Oxfords, red sweater, dark-beige high-neck, chinos and jeans.",
-      "occasions": [
-        "winter",
-        "cool",
-        "campus",
-        "classes",
-        "smart casual",
-        "date"
-      ],
-      "brands": [
-        "Marks & Spencer (sale)",
-        "Uniqlo",
-        "Westside"
-      ],
-      "price": "3500-7500",
-      "priority": 1,
-      "compatible": [
-        "TOP-004",
-        "TOP-005",
-        "TOP-010",
-        "TOP-020",
-        "LAY-016",
-        "LAY-017",
-        "BOT-004",
-        "BOT-005",
-        "BOT-006",
-        "BOT-012",
-        "BOT-013",
-        "BOT-014",
-        "SHO-002",
-        "SHO-003"
-      ],
-      "avoid": "bulky logos or tight sleeves over knitwear",
-      "sources": [
-        "phase1",
-        "marks_spencer"
       ]
     },
     {
@@ -3415,7 +2980,6 @@
         "BOT-002",
         "BOT-003",
         "LAY-001",
-        "LAY-008",
         "ACC-002"
       ],
       "avoid": "orange-tan leather or square toes",
@@ -3440,7 +3004,7 @@
       "fabric": "full-grain leather upper, rubber cupsole",
       "qty": 1,
       "visual": "phase1",
-      "style": "Versatile low-cut red/black statement sneaker; works year-round with black, indigo, charcoal, or stone bottoms\u2014including summer shorts.",
+      "style": "Versatile low-cut red/black statement sneaker; works year-round with black, indigo, charcoal, or stone bottoms—including summer shorts.",
       "occasions": [
         "casual",
         "campus",
@@ -3467,8 +3031,6 @@
         "BOT-011",
         "CAS-001",
         "CAS-003",
-        "CAS-006",
-        "LAY-009",
         "LAY-011",
         "LAY-012",
         "LAY-013",
