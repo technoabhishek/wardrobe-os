@@ -807,9 +807,6 @@ export default function App() {
             score: completes * 120 + outfits.length * 12 - item.priority * 8 + seasonBonus + everydayBonus,
           }
         })
-        // Buy Mode is a capsule builder, not a generic shopping feed.
-        // Only surface pieces that unlock at least one approved outfit.
-        .filter(entry => entry.coverage > 0)
         .sort((a, b) => b.score - a.score || b.coverage - a.coverage || a.item.priority - b.item.priority),
     [statuses, buyGroup, buySeason]
   )
