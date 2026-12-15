@@ -1823,6 +1823,276 @@
       "reference": "https://www.decathlon.in/shop/Gym-Essentials",
       "notes": "Navy training tee under the zip track jacket with tapered joggers for cold Delhi gym commutes.",
       "section": "Gym & Lounge"
+    },
+    {
+      "id": "OUT-081",
+      "name": "Cold-wave client suit (cardigan + suit)",
+      "items": [
+        "TOP-001",
+        "LAY-004",
+        "LAY-006",
+        "SHO-001",
+        "ACC-001",
+        "ACC-004"
+      ],
+      "occasion": [
+        "corporate",
+        "interview",
+        "client presentation",
+        "Delhi winter"
+      ],
+      "weather": "3-13C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
+      "notes": "White poplin + fine merino cardigan buttoned inside the charcoal wool suit; add a thin thermal tee underneath below 5C."
+    },
+    {
+      "id": "OUT-082",
+      "name": "Cold-wave navy suit (merino + vest + suit)",
+      "items": [
+        "TOP-002",
+        "LAY-007",
+        "LAY-010",
+        "LAY-008",
+        "SHO-006",
+        "ACC-002"
+      ],
+      "occasion": [
+        "corporate",
+        "client meeting",
+        "Delhi winter"
+      ],
+      "weather": "3-12C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
+      "notes": "4-layer formal insulation: light-blue poplin + navy merino + quilted liner vest tucked cleanly inside the navy wool suit."
+    },
+    {
+      "id": "OUT-083",
+      "name": "Peak-winter blazer (merino + vest + blazer)",
+      "items": [
+        "TOP-004",
+        "LAY-003",
+        "LAY-010",
+        "LAY-001",
+        "BOT-001",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "corporate",
+        "smart casual",
+        "Delhi winter"
+      ],
+      "weather": "3-12C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.dorsiamen.com/tailored-menswear/p/101",
+      "notes": "White Oxford + charcoal merino + dark-olive quilted vest + unstructured navy blazer + charcoal wool trousers."
+    },
+    {
+      "id": "OUT-084",
+      "name": "Freezing campus 4-layer (sweatshirt + vest + overshirt)",
+      "items": [
+        "TOP-010",
+        "CAS-001",
+        "LAY-010",
+        "LAY-002",
+        "BOT-006",
+        "CAS-005"
+      ],
+      "occasion": [
+        "classes",
+        "campus",
+        "Delhi winter"
+      ],
+      "weather": "2-12C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.marksandspencer.in/l/for-men/",
+      "notes": "Ecru tee + grey sweatshirt + quilted liner vest + olive overshirt handles early 4C fog and peels down by afternoon."
+    },
+    {
+      "id": "OUT-085",
+      "name": "Cold-wave windproof commute (merino + vest + shell)",
+      "items": [
+        "TOP-017",
+        "LAY-007",
+        "LAY-010",
+        "LAY-005",
+        "BOT-006",
+        "CAS-005"
+      ],
+      "occasion": [
+        "commute",
+        "classes",
+        "travel",
+        "Delhi winter"
+      ],
+      "weather": "2-12C, wind/cold",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.decathlon.in/shop/Gym-Essentials",
+      "notes": "Heather-grey tee + navy merino + quilted vest + windproof navy shell traps warmth against biting Delhi winter wind."
+    },
+    {
+      "id": "OUT-086",
+      "name": "Peak-winter flannel stack (check shirt + vest + overshirt)",
+      "items": [
+        "TOP-004",
+        "CAS-002",
+        "LAY-010",
+        "LAY-009",
+        "BOT-004",
+        "SHO-002"
+      ],
+      "occasion": [
+        "classes",
+        "casual",
+        "Delhi winter"
+      ],
+      "weather": "3-12C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.uniqlo.com/in/en/men/shirts-and-polo-shirts",
+      "notes": "White Oxford + brushed flannel check shirt + quilted vest + charcoal overshirt with stone chinos."
+    },
+    {
+      "id": "OUT-087",
+      "name": "Freezing date night (cardigan + vest + overshirt)",
+      "items": [
+        "TOP-010",
+        "LAY-004",
+        "LAY-010",
+        "LAY-009",
+        "BOT-013",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "date",
+        "dinner",
+        "Delhi winter"
+      ],
+      "weather": "3-13C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.marksandspencer.in/l/for-men/",
+      "notes": "Heavyweight ecru tee + navy cardigan + quilted vest + dark overshirt with warm tobacco chinos and loafers."
+    },
+    {
+      "id": "OUT-088",
+      "name": "Peak-winter DJ / late night (4-layer dark)",
+      "items": [
+        "TOP-011",
+        "LAY-003",
+        "LAY-010",
+        "LAY-009",
+        "BOT-009",
+        "SHO-004",
+        "ACC-001"
+      ],
+      "occasion": [
+        "DJ",
+        "nightlife",
+        "Delhi winter"
+      ],
+      "weather": "2-12C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.marksandspencer.in/l/for-men/",
+      "notes": "Built for 2am cold rides home: charcoal tee + charcoal merino + quilted vest + charcoal overshirt + Chelsea boots."
+    },
+    {
+      "id": "OUT-089",
+      "name": "Freezing morning gym (sweatshirt + track jacket + shell)",
+      "items": [
+        "GYM-001",
+        "CAS-006",
+        "GYM-010",
+        "LAY-005",
+        "GYM-003",
+        "GYM-004"
+      ],
+      "occasion": [
+        "gym",
+        "running",
+        "Delhi winter"
+      ],
+      "weather": "2-12C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.decathlon.in/shop/Gym-Essentials",
+      "notes": "Black gym tee + navy sweatshirt + zip track jacket + wind shell + joggers for sub-5C morning walks."
+    },
+    {
+      "id": "OUT-090",
+      "name": "Peak-winter open-air ethnic wedding",
+      "items": [
+        "ETH-003",
+        "ETH-002",
+        "LAY-010",
+        "ETH-004",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "wedding",
+        "ethnic evening",
+        "Delhi winter"
+      ],
+      "weather": "4-13C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
+      "notes": "Wear a fitted thermal base under the navy kurta, quilted vest for outdoor lawns, and navy Nehru jacket + dark socks."
+    },
+    {
+      "id": "OUT-091",
+      "name": "Freezing flight / travel day (sweatshirt + vest + shell)",
+      "items": [
+        "TOP-018",
+        "CAS-006",
+        "LAY-010",
+        "LAY-005",
+        "CAS-003",
+        "CAS-005"
+      ],
+      "occasion": [
+        "travel",
+        "flight",
+        "errands",
+        "Delhi winter"
+      ],
+      "weather": "2-12C, cold wave",
+      "cities": [
+        "Delhi"
+      ],
+      "section": "Delhi Winter (Cold)",
+      "reference": "https://www.marksandspencer.in/l/for-men/",
+      "notes": "Navy tee + navy sweatshirt + quilted vest + packable shell + charcoal drawstring trousers for freezing early-morning travel."
     }
   ],
   "selection_rules": {

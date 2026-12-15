@@ -55,10 +55,75 @@ function weatherMatches(weather: string, filter: string) {
   if (!range) return filter === 'mild' && value.includes('variable')
   const min = Number(range[1])
   const max = Number(range[2])
+  if (filter === 'extreme') return min <= 5 || max <= 14
   if (filter === 'cold') return min <= 10 && max <= 20
   if (filter === 'cool') return min <= 16 && max <= 26
   if (filter === 'warm') return max >= 28 && !value.includes('rain')
   return min <= 22 && max >= 24
+}
+
+type TopColourKey =
+  | 'any'
+  | 'white'
+  | 'light_blue'
+  | 'navy'
+  | 'charcoal_black'
+  | 'grey'
+  | 'olive'
+  | 'pink'
+  | 'brown'
+
+const TOP_COLOUR_OPTIONS: [TopColourKey, string][] = [
+  ['any', 'Any top colour'],
+  ['white', 'White / Ecru / Ivory'],
+  ['light_blue', 'Light Blue / Dusty Blue'],
+  ['navy', 'Navy'],
+  ['charcoal_black', 'Charcoal / Black'],
+  ['grey', 'Heather Grey'],
+  ['olive', 'Olive'],
+  ['pink', 'Pale Pink'],
+  ['brown', 'Espresso / Dark Brown'],
+]
+
+const ITEM_TOP_COLOUR: Record<string, TopColourKey> = {
+  'TOP-001': 'white',
+  'TOP-002': 'light_blue',
+  'TOP-003': 'light_blue',
+  'TOP-004': 'white',
+  'TOP-005': 'light_blue',
+  'TOP-006': 'white',
+  'TOP-007': 'olive',
+  'TOP-008': 'navy',
+  'TOP-009': 'white',
+  'TOP-010': 'white',
+  'TOP-011': 'charcoal_black',
+  'TOP-012': 'charcoal_black',
+  'TOP-013': 'pink',
+  'TOP-014': 'white',
+  'TOP-015': 'light_blue',
+  'TOP-016': 'olive',
+  'TOP-017': 'grey',
+  'TOP-018': 'navy',
+  'TOP-019': 'brown',
+  'CAS-001': 'grey',
+  'CAS-002': 'navy',
+  'CAS-004': 'grey',
+  'CAS-006': 'navy',
+  'ETH-001': 'white',
+  'ETH-003': 'navy',
+  'ETH-005': 'olive',
+  'GYM-001': 'charcoal_black',
+  'GYM-005': 'navy',
+  'GYM-006': 'grey',
+  'GYM-007': 'olive',
+  'LAY-003': 'charcoal_black',
+  'LAY-004': 'navy',
+  'LAY-007': 'navy',
+}
+
+function topColourMatches(items: string[], filter: TopColourKey) {
+  if (filter === 'any') return true
+  return items.some(id => ITEM_TOP_COLOUR[id] === filter)
 }
 
 export default function App() {
@@ -70,7 +135,7 @@ export default function App() {
   const [outfitSection, setOutfitSection] = useState('all')
   const [occasion, setOccasion] = useState('any')
   const [weather, setWeather] = useState('any')
-  const [city, setCity] = useState('any')
+  const [topColour, setTopColour] = useState<TopColourKey>('any')
   const [selectedId, setSelectedId] = useState('all')
   const [readiness, setReadiness] = useState<Readiness>('all')
   const [buyGroup, setBuyGroup] = useState('all')
@@ -140,7 +205,7 @@ export default function App() {
             (outfitSection === 'all' || outfit.section === outfitSection) &&
             (occasion === 'any' || outfit.occasion.includes(occasion)) &&
             weatherMatches(outfit.weather, weather) &&
-            (city === 'any' || outfit.cities.includes(city)) &&
+            topColourMatches(outfit.items, topColour) &&
             (selectedId === 'all' || outfit.items.includes(selectedId))
         )
         .map(outfit => {
@@ -167,7 +232,7 @@ export default function App() {
           }
         })
         .sort((a, b) => b.availability - a.availability),
-    [outfitSection, occasion, weather, city, selectedId, statuses]
+    [outfitSection, occasion, weather, topColour, selectedId, statuses]
   )
 
   const readyCount = useMemo(() => baseOutfits.filter(entry => entry.missing.length === 0).length, [baseOutfits])
@@ -487,7 +552,8 @@ export default function App() {
               Weather
               <select value={weather} onChange={event => setWeather(event.target.value)}>
                 <option value="any">Any weather</option>
-                <option value="cold">Very cold / Delhi winter (4–16°C)</option>
+                <option value="extreme">Extremely cold / cold wave (2–13°C)</option>
+                <option value="cold">Cold / Delhi winter (5–18°C)</option>
                 <option value="cool">Cool / light layer (12–24°C)</option>
                 <option value="mild">Pleasant / AC office (18–30°C)</option>
                 <option value="warm">Warm / humid (24–35°C)</option>
@@ -496,11 +562,13 @@ export default function App() {
             </label>
 
             <label>
-              City
-              <select value={city} onChange={event => setCity(event.target.value)}>
-                <option value="any">Delhi & Mumbai</option>
-                <option value="Delhi">Delhi</option>
-                <option value="Mumbai">Mumbai</option>
+              Primary top colour
+              <select value={topColour} onChange={event => setTopColour(event.target.value as TopColourKey)}>
+                {TOP_COLOUR_OPTIONS.map(([val, label]) => (
+                  <option value={val} key={val}>
+                    {label}
+                  </option>
+                ))}
               </select>
             </label>
 
@@ -542,7 +610,6 @@ export default function App() {
                   <h3>{outfit.name}</h3>
                   <div className="outfit-meta-row">
                     <span>{outfit.weather}</span>
-                    <span>{outfit.cities.join(' · ')}</span>
                     <span>{outfit.items.length} pieces</span>
                   </div>
                   <div className="visual-outfit-board">
@@ -590,7 +657,7 @@ export default function App() {
                     setOutfitSection('all')
                     setOccasion('any')
                     setWeather('any')
-                    setCity('any')
+                    setTopColour('any')
                     setSelectedId('all')
                     setReadiness('all')
                   }}
@@ -733,7 +800,7 @@ export default function App() {
                 setOutfitSection('all')
                 setOccasion('any')
                 setWeather('any')
-                setCity('any')
+                setTopColour('any')
                 setReadiness('all')
                 setInspectItem(null)
                 setScreen('outfits')

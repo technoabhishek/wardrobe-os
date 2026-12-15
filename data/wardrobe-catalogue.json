@@ -2007,12 +2007,12 @@
         "formal event"
       ],
       "brands": [
-        "Bridlen",
-        "BLKBRD",
         "Clarks",
-        "Hush Puppies"
+        "Hush Puppies",
+        "Ruosh",
+        "Bridlen / BLKBRD (investment tier \u20b916k+)"
       ],
-      "price": "4000-15000",
+      "price": "4500-14000",
       "priority": 1,
       "compatible": [
         "TOP-001",
@@ -2048,12 +2048,12 @@
         "ethnic"
       ],
       "brands": [
-        "Bridlen",
-        "BLKBRD",
         "Clarks",
-        "Hush Puppies"
+        "Hush Puppies",
+        "Ruosh",
+        "Bridlen / BLKBRD (investment tier \u20b916k+)"
       ],
-      "price": "4000-15000",
+      "price": "4500-14000",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -2131,11 +2131,11 @@
         "Delhi winter date"
       ],
       "brands": [
-        "BLKBRD",
-        "Bridlen",
-        "Hush Puppies"
+        "Hush Puppies",
+        "Clarks",
+        "BLKBRD / Bridlen (investment tier \u20b918k+)"
       ],
-      "price": "5000-16000",
+      "price": "5000-15000",
       "priority": 4,
       "compatible": [
         "TOP-011",
@@ -2206,12 +2206,12 @@
         "wedding guest"
       ],
       "brands": [
-        "Bridlen",
-        "BLKBRD",
         "Clarks",
-        "Hush Puppies"
+        "Hush Puppies",
+        "Ruosh",
+        "Bridlen / BLKBRD (investment tier \u20b916k+)"
       ],
-      "price": "4000-15000",
+      "price": "4500-14000",
       "priority": 2,
       "compatible": [
         "TOP-001",
