@@ -482,6 +482,7 @@ export default function App() {
   const [readiness, setReadiness] = useState<Readiness>('all')
   const [buyGroup, setBuyGroup] = useState('all')
   const [buySeason, setBuySeason] = useState<SeasonFilter>('all')
+  const [showMoreFilters, setShowMoreFilters] = useState(false)
   const [inspectItem, setInspectItem] = useState<Item | null>(null)
   const [showProfile, setShowProfile] = useState(false)
   const [importText, setImportText] = useState('')
@@ -954,14 +955,23 @@ export default function App() {
 
       {screen === 'outfits' && (
         <section className="screen">
-          <div className="page-head">
-            <p className="eyebrow">OUTFIT MEMORY · {outfitData.outfits.length} COMBINATIONS</p>
-            <h2>Build for right now.</h2>
+          <div className="outfits-head">
+            <div>
+              <p className="eyebrow">OUTFITS · {outfitResults.length} SHOWN</p>
+              <h2>Pick &amp; swipe.</h2>
+            </div>
+            <button
+              type="button"
+              className={`filter-toggle-btn ${showMoreFilters || timeOfDay !== 'any' || selectedId !== 'all' ? 'active' : ''}`}
+              onClick={() => setShowMoreFilters(v => !v)}
+            >
+              {showMoreFilters ? 'Hide filters ▴' : 'More filters ▾'}
+            </button>
           </div>
 
           <div className="chips" style={{ paddingTop: 0, paddingBottom: 8 }}>
             <button className={outfitSection === 'all' ? 'active' : ''} onClick={() => setOutfitSection('all')}>
-              All headers ({outfitData.outfits.length})
+              All ({outfitData.outfits.length})
             </button>
             {outfitSections.map(sec => (
               <button
@@ -974,84 +984,107 @@ export default function App() {
             ))}
           </div>
 
-          <div className="builder">
-            <label>
-              Occasion
-              <select value={occasion} onChange={event => setOccasion(event.target.value)}>
-                <option value="any">All occasions</option>
-                {allOccasions.map(value => (
-                  <option value={value} key={value}>
-                    {value}
-                  </option>
-                ))}
-              </select>
-            </label>
+          <div className="quick-filters">
+            <select aria-label="Occasion" value={occasion} onChange={event => setOccasion(event.target.value)}>
+              <option value="any">Occasion: All</option>
+              {allOccasions.map(value => (
+                <option value={value} key={value}>
+                  {value}
+                </option>
+              ))}
+            </select>
 
-            <label>
-              Weather
-              <select value={weather} onChange={event => setWeather(event.target.value)}>
-                <option value="any">Any weather</option>
-                <option value="extreme">Extremely cold (&lt; 5°C / freezing)</option>
-                <option value="cold">Cold (5–15°C)</option>
-                <option value="cool">Cool (15–22°C)</option>
-                <option value="normal">Normal / Pleasant (22–28°C)</option>
-                <option value="summer">Summer / Warm (28–38°C)</option>
-                <option value="rain">Rainy / Monsoon</option>
-              </select>
-            </label>
+            <select aria-label="Weather" value={weather} onChange={event => setWeather(event.target.value)}>
+              <option value="any">Temp: All</option>
+              <option value="extreme">Extreme (&lt;5°C)</option>
+              <option value="cold">Cold (5–15°C)</option>
+              <option value="cool">Cool (15–22°C)</option>
+              <option value="normal">Normal (22–28°C)</option>
+              <option value="summer">Summer (28–38°C)</option>
+              <option value="rain">Rainy</option>
+            </select>
 
-            <label>
-              Time of day
-              <select value={timeOfDay} onChange={event => setTimeOfDay(event.target.value as TimeKey)}>
-                <option value="any">Any time</option>
-                <option value="morning_day">Morning / Daytime</option>
-                <option value="evening">Evening / Dinner</option>
-                <option value="late_night">Late Night</option>
-              </select>
-            </label>
-
-            <label>
-              Primary top colour
-              <select value={topColour} onChange={event => setTopColour(event.target.value as TopColourKey)}>
-                {TOP_COLOUR_OPTIONS.map(([val, label]) => (
-                  <option value={val} key={val}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </label>
-
-            <label className="builder-full">
-              Build around item
-              <select value={selectedId} onChange={event => setSelectedId(event.target.value)}>
-                <option value="all">Any garment</option>
-                {catalogueData.items.map(item => (
-                  <option value={item.id} key={item.id}>
-                    {item.name}
-                  </option>
-                ))}
-              </select>
-            </label>
+            <select
+              aria-label="Primary top colour"
+              value={topColour}
+              onChange={event => setTopColour(event.target.value as TopColourKey)}
+            >
+              {TOP_COLOUR_OPTIONS.map(([val, label]) => (
+                <option value={val} key={val}>
+                  {val === 'any' ? 'Top: Any' : label}
+                </option>
+              ))}
+            </select>
           </div>
 
-          <div className="chips" style={{ paddingTop: 0 }}>
-            <button className={readiness === 'all' ? 'active' : ''} onClick={() => setReadiness('all')}>
-              All looks ({baseOutfits.length})
-            </button>
-            <button className={readiness === 'ready' ? 'active' : ''} onClick={() => setReadiness('ready')}>
-              Ready now ({readyCount})
-            </button>
-            <button className={readiness === 'almost' ? 'active' : ''} onClick={() => setReadiness('almost')}>
-              1 item away ({almostCount})
-            </button>
+          {showMoreFilters && (
+            <div className="extra-filters">
+              <label>
+                Time of day
+                <select value={timeOfDay} onChange={event => setTimeOfDay(event.target.value as TimeKey)}>
+                  <option value="any">Any time</option>
+                  <option value="morning_day">Morning / Daytime</option>
+                  <option value="evening">Evening / Dinner</option>
+                  <option value="late_night">Late Night</option>
+                </select>
+              </label>
+
+              <label>
+                Build around item
+                <select value={selectedId} onChange={event => setSelectedId(event.target.value)}>
+                  <option value="all">Any garment</option>
+                  {catalogueData.items.map(item => (
+                    <option value={item.id} key={item.id}>
+                      {item.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            </div>
+          )}
+
+          <div className="readiness-row">
+            <div className="readiness-pills">
+              <button className={readiness === 'all' ? 'active' : ''} onClick={() => setReadiness('all')}>
+                All ({baseOutfits.length})
+              </button>
+              <button className={readiness === 'ready' ? 'active' : ''} onClick={() => setReadiness('ready')}>
+                Ready now ({readyCount})
+              </button>
+              <button className={readiness === 'almost' ? 'active' : ''} onClick={() => setReadiness('almost')}>
+                1 away ({almostCount})
+              </button>
+            </div>
+            {(outfitSection !== 'all' ||
+              occasion !== 'any' ||
+              weather !== 'any' ||
+              timeOfDay !== 'any' ||
+              topColour !== 'any' ||
+              selectedId !== 'all' ||
+              readiness !== 'all') && (
+              <button
+                type="button"
+                className="text-button"
+                onClick={() => {
+                  setOutfitSection('all')
+                  setOccasion('any')
+                  setWeather('any')
+                  setTimeOfDay('any')
+                  setTopColour('any')
+                  setSelectedId('all')
+                  setReadiness('all')
+                }}
+              >
+                Reset
+              </button>
+            )}
           </div>
 
           {topColour !== 'any' && (
             <div className="colour-guide-card">
-              <span className="eyebrow">BEST MATCHES FOR YOUR TOP</span>
-              <h4>{TOP_COLOUR_GUIDE[topColour].label}</h4>
+              <span className="eyebrow">BEST MATCHES FOR {TOP_COLOUR_GUIDE[topColour].label.toUpperCase()}</span>
               <div className="colour-guide-row">
-                <b>Best bottoms:</b>
+                <b>Bottoms:</b>
                 {TOP_COLOUR_GUIDE[topColour].bottoms.map(b => (
                   <span key={b.name} className="palette-chip">
                     <span className="palette-swatch" style={{ backgroundColor: b.hex }} />
@@ -1060,7 +1093,7 @@ export default function App() {
                 ))}
               </div>
               <div className="colour-guide-row">
-                <b>Shoes &amp; acc:</b>
+                <b>Shoes/Acc:</b>
                 {TOP_COLOUR_GUIDE[topColour].accessories.map(a => (
                   <span key={a.name} className="palette-chip">
                     <span className="palette-swatch" style={{ backgroundColor: a.hex }} />
@@ -1068,7 +1101,7 @@ export default function App() {
                   </span>
                 ))}
               </div>
-              <p className="muted" style={{ marginTop: 7 }}>
+              <p className="muted" style={{ marginTop: 6, fontSize: 11 }}>
                 <b>Avoid:</b> {TOP_COLOUR_GUIDE[topColour].avoid}
               </p>
             </div>
@@ -1076,78 +1109,68 @@ export default function App() {
 
           <div className="outfit-results">
             {outfitResults.length ? (
-              outfitResults.map(({ outfit, availability, missing, substitutions }) => (
-                <article className="outfit-card" key={outfit.id}>
-                  <div className="outfit-top">
-                    <span>
-                      {outfit.id} · {outfit.section}
-                    </span>
-                    <strong>{availability}% owned</strong>
-                  </div>
-                  <h3>{outfit.name}</h3>
-                  <div className="outfit-meta-row">
-                    <span>{outfit.weather}</span>
-                    <span>{outfit.time.map(t => (t === 'morning_day' ? 'Daytime' : title(t))).join(' · ')}</span>
-                    <span>{outfit.items.length} pieces</span>
-                  </div>
+              outfitResults.map(({ outfit, availability, missing, substitutions }) => {
+                const paletteSummary = outfit.items
+                  .slice(0, 4)
+                  .map(id => itemMap.get(id)?.colour.split('/')[0].trim())
+                  .filter(Boolean)
+                  .join(' · ')
+                return (
+                  <article className="outfit-card-clean" key={outfit.id}>
+                    <div className="outfit-top">
+                      <span>
+                        {outfit.id} · {outfit.weather}
+                      </span>
+                      <span className={`outfit-avail-pill ${availability === 100 ? 'is-ready' : ''}`}>
+                        {availability === 100 ? 'Ready · 100%' : `${availability}% owned`}
+                      </span>
+                    </div>
+                    <h3>{outfit.name}</h3>
 
-                  {/* Ordered Colour Palette Strip: Main Top -> Bottom -> Shoes -> Layers & Accessories */}
-                  <div className="palette-strip" aria-label="Outfit colour palette">
-                    {outfit.items.map((id, idx) => {
-                      const item = itemMap.get(id)
-                      if (!item) return null
-                      const slot = itemSlot(id, outfit.items)
-                      const hex = ITEM_HEX[id] ?? '#c7c3b3'
-                      return (
-                        <span
-                          key={`${id}-${idx}`}
-                          className={`palette-chip ${idx === 0 ? 'is-primary' : ''}`}
-                          title={`${slot}: ${item.colour} (${item.name})`}
-                        >
-                          <span className="palette-swatch" style={{ backgroundColor: hex }} />
-                          {slot}: {item.colour.split('/')[0].trim()}
-                        </span>
-                      )
-                    })}
-                  </div>
+                    <div className="palette-bar-wrap" aria-label="Outfit colour palette">
+                      <div className="palette-bar">
+                        {outfit.items.map((id, idx) => (
+                          <span
+                            key={`${id}-${idx}`}
+                            className={`palette-seg ${idx === 0 ? 'is-top' : ''}`}
+                            style={{ backgroundColor: ITEM_HEX[id] ?? '#c7c3b3' }}
+                            title={`${itemSlot(id, outfit.items)}: ${itemMap.get(id)?.colour ?? ''}`}
+                          />
+                        ))}
+                      </div>
+                      <span className="palette-names">{paletteSummary}</span>
+                    </div>
 
-                  <div className="visual-outfit-board">
-                    {outfit.items.map(id => {
-                      const item = itemMap.get(id)
-                      if (!item) return null
-                      return (
-                        <VisualPiece
-                          key={id}
-                          item={item}
-                          slot={itemSlot(id, outfit.items)}
-                          status={statusOf(id)}
-                          onSelect={() => setInspectItem(item)}
-                        />
-                      )
-                    })}
-                  </div>
-                  <p>{outfit.notes}</p>
-                  {missing.length > 0 && (
-                    <p className="missing">
-                      <b>Still needed ({missing.length}):</b>{' '}
-                      {missing.map(id => itemMap.get(id)?.name).join(' · ')}
-                    </p>
-                  )}
-                  {substitutions.length > 0 && (
-                    <p className="subs">
-                      <b>Owned swaps:</b> {substitutions.join(' · ')}
-                    </p>
-                  )}
-                  <div className="outfit-footer">
-                    <span className="muted">Order: Top → Bottom → Shoes → Layers &amp; Acc</span>
-                    {outfit.reference && (
-                      <a href={outfit.reference} target="_blank" rel="noreferrer">
-                        Style ref ↗
-                      </a>
+                    <div className="visual-outfit-board">
+                      {outfit.items.map(id => {
+                        const item = itemMap.get(id)
+                        if (!item) return null
+                        return (
+                          <VisualPiece
+                            key={id}
+                            item={item}
+                            slot={itemSlot(id, outfit.items)}
+                            status={statusOf(id)}
+                            onSelect={() => setInspectItem(item)}
+                          />
+                        )
+                      })}
+                    </div>
+
+                    <p className="outfit-note-line">{outfit.notes}</p>
+                    {missing.length > 0 && (
+                      <p className="outfit-need-line">
+                        <b>Need ({missing.length}):</b> {missing.map(id => itemMap.get(id)?.name).join(' · ')}
+                      </p>
                     )}
-                  </div>
-                </article>
-              ))
+                    {substitutions.length > 0 && (
+                      <p className="outfit-swap-line">
+                        <b>Owned swaps:</b> {substitutions.join(' · ')}
+                      </p>
+                    )}
+                  </article>
+                )
+              })
             ) : (
               <div className="empty">
                 <p>No outfit matches that exact combination of filters.</p>
@@ -1444,7 +1467,9 @@ function VisualPiece({
     <button type="button" className="visual-piece" onClick={onSelect}>
       <div className="visual-piece-media">
         <img src={itemImage(item)} alt={item.name} loading="lazy" />
-        <span className={`visual-piece-pill status-${status}`}>{shortStatus[status]}</span>
+        <span className={`visual-piece-dot status-${status}`} aria-label={statusLabel[status]}>
+          {status === 'owned' ? '✓' : status === 'partial' ? '◐' : '+'}
+        </span>
       </div>
       <div className="visual-piece-meta">
         <span>
