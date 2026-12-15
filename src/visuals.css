@@ -56,30 +56,47 @@
   color: #777971;
 }
 
+/* Single horizontal line scroll on phones so every outfit fits compactly */
 .visual-outfit-board {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  flex-wrap: nowrap;
   gap: 8px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
 }
 
-@media (min-width: 560px) {
-  .visual-outfit-board {
-    grid-template-columns: repeat(3, 1fr);
-  }
+.visual-outfit-board::-webkit-scrollbar {
+  height: 4px;
+}
+
+.visual-outfit-board::-webkit-scrollbar-thumb {
+  background: #d5cfc2;
+  border-radius: 100px;
 }
 
 .visual-piece {
   position: relative;
   overflow: hidden;
-  border-radius: 14px;
+  border-radius: 12px;
   background: #f3ece1;
   border: 1px solid #e6dfd2;
   padding: 0;
+  flex: 0 0 112px;
+  scroll-snap-align: start;
   display: flex;
   flex-direction: column;
   text-align: left;
   cursor: pointer;
   transition: transform 0.14s ease, border-color 0.14s ease;
+}
+
+@media (min-width: 600px) {
+  .visual-piece {
+    flex: 0 0 124px;
+  }
 }
 
 .visual-piece:active {
@@ -95,7 +112,7 @@
   width: 100%;
   aspect-ratio: 1 / 1;
   background: #f3ece1;
-  padding: 8px;
+  padding: 6px;
   display: grid;
   place-items: center;
 }
@@ -109,16 +126,16 @@
 
 .visual-piece-pill {
   position: absolute;
-  top: 7px;
-  right: 7px;
-  padding: 2px 6px;
+  top: 5px;
+  right: 5px;
+  padding: 2px 5px;
   border-radius: 100px;
-  font: 700 9px 'Manrope', sans-serif;
+  font: 700 8px 'Manrope', sans-serif;
 }
 
 .visual-piece-meta {
   background: #fffefa;
-  padding: 8px 9px 10px;
+  padding: 6px 7px 7px;
   border-top: 1px solid #ece6da;
   flex: 1;
   display: flex;
@@ -127,15 +144,22 @@
 }
 
 .visual-piece-meta span {
-  font: 500 9px 'DM Mono', monospace;
+  font: 500 8px 'DM Mono', monospace;
   text-transform: uppercase;
   color: #71746c;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .visual-piece-meta strong {
-  font-size: 11px;
-  line-height: 1.25;
+  font-size: 10px;
+  line-height: 1.22;
   color: #181a16;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .outfit-meta-row {
@@ -552,4 +576,41 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.colour-guide-card {
+  background: #fffefa;
+  border: 1px solid #dcd6c7;
+  border-radius: 16px;
+  padding: 13px 14px;
+  margin-bottom: 12px;
+}
+
+.colour-guide-card h4 {
+  margin: 4px 0 8px;
+  font: 600 15px 'Playfair Display', serif;
+}
+
+.colour-guide-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 11px;
+  color: #363932;
+}
+
+.colour-guide-row b {
+  font: 600 9px 'DM Mono', monospace;
+  text-transform: uppercase;
+  color: #6b6e65;
+  margin-right: 2px;
+}
+
+.buy-meta-line {
+  font-size: 11px;
+  color: #3c4038;
+  margin: 4px 0 0;
+  line-height: 1.38;
 }

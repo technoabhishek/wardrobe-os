@@ -232,6 +232,189 @@ const TOP_COLOUR_OPTIONS: [TopColourKey, string][] = [
   ['brown', 'Espresso / Dark Brown'],
 ]
 
+const TOP_COLOUR_GUIDE: Record<
+  Exclude<TopColourKey, 'any'>,
+  {
+    label: string
+    bottoms: { name: string; hex: string }[]
+    accessories: { name: string; hex: string }[]
+    avoid: string
+  }
+> = {
+  white: {
+    label: 'White / Ecru / Ivory',
+    bottoms: [
+      { name: 'Charcoal', hex: '#3d4042' },
+      { name: 'Navy', hex: '#1f2c40' },
+      { name: 'Dark Indigo', hex: '#28364d' },
+      { name: 'Mid Blue', hex: '#4a6a92' },
+      { name: 'Olive', hex: '#636d47' },
+      { name: 'Stone', hex: '#cfc2ac' },
+      { name: 'Black', hex: '#1d1f20' },
+    ],
+    accessories: [
+      { name: 'Dark-Brown Loafer/Derby + Brown Belt', hex: '#4c3224' },
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+      { name: 'Black Derby + Black Belt', hex: '#1c1d1e' },
+      { name: 'Jordan 1 Low Bred', hex: '#b8262a' },
+    ],
+    avoid: 'Pure white bottoms (creates a sterile all-white uniform unless ethnic ivory-on-ivory).',
+  },
+  light_blue: {
+    label: 'Light Blue / Dusty Blue',
+    bottoms: [
+      { name: 'Charcoal', hex: '#3d4042' },
+      { name: 'Navy', hex: '#1f2c40' },
+      { name: 'Mid Grey', hex: '#85888a' },
+      { name: 'Stone', hex: '#cfc2ac' },
+      { name: 'Tobacco', hex: '#99744d' },
+      { name: 'Olive', hex: '#636d47' },
+    ],
+    accessories: [
+      { name: 'Dark-Brown Loafer/Derby + Brown Belt', hex: '#4c3224' },
+      { name: 'Steel Watch', hex: '#c4c7ca' },
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+    ],
+    avoid: 'Bright royal-blue trousers or clashing orange-tan leather.',
+  },
+  navy: {
+    label: 'Navy',
+    bottoms: [
+      { name: 'Stone', hex: '#cfc2ac' },
+      { name: 'Tobacco', hex: '#99744d' },
+      { name: 'Mid Grey', hex: '#85888a' },
+      { name: 'Charcoal', hex: '#3d4042' },
+      { name: 'Olive', hex: '#636d47' },
+      { name: 'Black Jeans', hex: '#1d1f20' },
+      { name: 'Ivory (Ethnic)', hex: '#f3eee0' },
+    ],
+    accessories: [
+      { name: 'Dark-Brown Loafer + Brown Belt', hex: '#4c3224' },
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+      { name: 'Chelsea Boot', hex: '#1e1f21' },
+    ],
+    avoid: 'Identical-shade navy bottoms unless fabrics differ (e.g., knit polo + wool trouser).',
+  },
+  charcoal_black: {
+    label: 'Charcoal / Black',
+    bottoms: [
+      { name: 'Black Jeans', hex: '#1d1f20' },
+      { name: 'Charcoal', hex: '#3d4042' },
+      { name: 'Mid Blue Jeans', hex: '#4a6a92' },
+      { name: 'Dark Indigo', hex: '#28364d' },
+      { name: 'Stone', hex: '#cfc2ac' },
+      { name: 'Olive', hex: '#636d47' },
+    ],
+    accessories: [
+      { name: 'Chelsea Boot + Black Belt', hex: '#1e1f21' },
+      { name: 'Jordan 1 Low Bred', hex: '#b8262a' },
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+    ],
+    avoid: 'Tan/orange leather belts or pale warm-brown dress shoes with all-black outfits.',
+  },
+  grey: {
+    label: 'Heather Grey',
+    bottoms: [
+      { name: 'Black Jeans', hex: '#1d1f20' },
+      { name: 'Dark Indigo', hex: '#28364d' },
+      { name: 'Mid Blue Jeans', hex: '#4a6a92' },
+      { name: 'Navy', hex: '#1f2c40' },
+      { name: 'Olive', hex: '#636d47' },
+      { name: 'Charcoal', hex: '#3d4042' },
+    ],
+    accessories: [
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+      { name: 'Walking Sneaker', hex: '#d6d4ce' },
+      { name: 'Jordan 1 Low Bred', hex: '#b8262a' },
+    ],
+    avoid: 'Exact same-shade heather-grey trousers (looks like a matched tracksuit).',
+  },
+  olive: {
+    label: 'Olive',
+    bottoms: [
+      { name: 'Stone', hex: '#cfc2ac' },
+      { name: 'Navy', hex: '#1f2c40' },
+      { name: 'Dark Indigo', hex: '#28364d' },
+      { name: 'Mid Blue Jeans', hex: '#4a6a92' },
+      { name: 'Black', hex: '#1d1f20' },
+      { name: 'Tobacco', hex: '#99744d' },
+      { name: 'Ivory (Ethnic)', hex: '#f3eee0' },
+    ],
+    accessories: [
+      { name: 'Dark-Brown Loafer + Brown Belt', hex: '#4c3224' },
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+      { name: 'Tan Jutti (Ethnic)', hex: '#b57b4a' },
+    ],
+    avoid: 'Matching olive chinos with an olive shirt (keep contrast between top and bottom).',
+  },
+  red: {
+    label: 'Red',
+    bottoms: [
+      { name: 'Black Jeans', hex: '#1d1f20' },
+      { name: 'Charcoal', hex: '#3d4042' },
+      { name: 'Dark Indigo', hex: '#28364d' },
+      { name: 'Mid Blue Jeans', hex: '#4a6a92' },
+      { name: 'Navy', hex: '#1f2c40' },
+      { name: 'Stone', hex: '#cfc2ac' },
+    ],
+    accessories: [
+      { name: 'Jordan 1 Low Bred', hex: '#b8262a' },
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+      { name: 'Black Chelsea / Belt', hex: '#1e1f21' },
+      { name: 'Brown Derby + Brown Belt', hex: '#543728' },
+    ],
+    avoid: 'Olive green bottoms (Christmas clash) or pairing red sweater + red jacket together.',
+  },
+  beige: {
+    label: 'Dark Beige / Camel',
+    bottoms: [
+      { name: 'Charcoal', hex: '#3d4042' },
+      { name: 'Navy', hex: '#1f2c40' },
+      { name: 'Dark Indigo', hex: '#28364d' },
+      { name: 'Mid Blue Jeans', hex: '#4a6a92' },
+      { name: 'Black Jeans', hex: '#1d1f20' },
+      { name: 'Olive', hex: '#636d47' },
+    ],
+    accessories: [
+      { name: 'Dark-Brown Loafer/Derby + Brown Belt', hex: '#4c3224' },
+      { name: 'Chelsea Boot', hex: '#1e1f21' },
+      { name: 'Jordan 1 Low Bred', hex: '#b8262a' },
+    ],
+    avoid: 'Exact-tone beige/stone chinos when wearing a beige sweater without a dark jacket.',
+  },
+  pink: {
+    label: 'Pale Pink',
+    bottoms: [
+      { name: 'Navy', hex: '#1f2c40' },
+      { name: 'Charcoal', hex: '#3d4042' },
+      { name: 'Mid Grey', hex: '#85888a' },
+      { name: 'Stone', hex: '#cfc2ac' },
+    ],
+    accessories: [
+      { name: 'Dark-Brown Loafer/Derby + Brown Belt', hex: '#4c3224' },
+      { name: 'Black Derby + Black Belt', hex: '#1c1d1e' },
+      { name: 'Steel Watch', hex: '#c4c7ca' },
+    ],
+    avoid: 'Olive or bright red bottoms.',
+  },
+  brown: {
+    label: 'Espresso / Dark Brown',
+    bottoms: [
+      { name: 'Stone', hex: '#cfc2ac' },
+      { name: 'Navy', hex: '#1f2c40' },
+      { name: 'Charcoal', hex: '#3d4042' },
+      { name: 'Olive', hex: '#636d47' },
+      { name: 'Tobacco', hex: '#99744d' },
+    ],
+    accessories: [
+      { name: 'Dark-Brown Loafer + Brown Belt', hex: '#4c3224' },
+      { name: 'White Sneaker', hex: '#f6f5f0' },
+      { name: 'Steel Watch', hex: '#c4c7ca' },
+    ],
+    avoid: 'Stark black formal belts if pairing with brown loafers.',
+  },
+}
+
 const ITEM_TOP_COLOUR: Record<string, TopColourKey> = {
   'TOP-001': 'white',
   'TOP-002': 'light_blue',
@@ -850,6 +1033,34 @@ export default function App() {
             </button>
           </div>
 
+          {topColour !== 'any' && (
+            <div className="colour-guide-card">
+              <span className="eyebrow">BEST MATCHES FOR YOUR TOP</span>
+              <h4>{TOP_COLOUR_GUIDE[topColour].label}</h4>
+              <div className="colour-guide-row">
+                <b>Best bottoms:</b>
+                {TOP_COLOUR_GUIDE[topColour].bottoms.map(b => (
+                  <span key={b.name} className="palette-chip">
+                    <span className="palette-swatch" style={{ backgroundColor: b.hex }} />
+                    {b.name}
+                  </span>
+                ))}
+              </div>
+              <div className="colour-guide-row">
+                <b>Shoes &amp; acc:</b>
+                {TOP_COLOUR_GUIDE[topColour].accessories.map(a => (
+                  <span key={a.name} className="palette-chip">
+                    <span className="palette-swatch" style={{ backgroundColor: a.hex }} />
+                    {a.name}
+                  </span>
+                ))}
+              </div>
+              <p className="muted" style={{ marginTop: 7 }}>
+                <b>Avoid:</b> {TOP_COLOUR_GUIDE[topColour].avoid}
+              </p>
+            </div>
+          )}
+
           <div className="outfit-results">
             {outfitResults.length ? (
               outfitResults.map(({ outfit, availability, missing, substitutions }) => (
@@ -1000,13 +1211,19 @@ export default function App() {
                 <div onClick={() => setInspectItem(item)} style={{ cursor: 'pointer' }}>
                   <p>
                     {item.group} · {seasonLabel[item.season]}
+                    {item.everyday ? ' · Everyday' : ''}
                   </p>
                   <h3>{item.name}</h3>
-                  <small>Fit: {shortFit(item.fit)}</small>
+                  <p className="buy-meta-line">
+                    <b>Fit:</b> {fitDescription(item.fit)}
+                  </p>
+                  <p className="buy-meta-line">
+                    <b>Best value brands:</b> {item.brands.join(', ')}
+                  </p>
                   <span className="versatility-tag">
                     Unlocks {coverage} outfits{completes ? ` · completes ${completes} now` : ''}
                   </span>
-                  <strong>{item.price === 'Owned' ? 'Owned' : `₹${item.price}`}</strong>
+                  <strong>{item.price === 'Owned' ? 'Owned' : `Ideal range: ₹${item.price}`}</strong>
                 </div>
                 <button onClick={() => mark(item.id, 'owned')}>Mark owned</button>
               </article>

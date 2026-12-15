@@ -408,11 +408,16 @@ select {
 .buy-list article {
   display: flex;
   gap: 11px;
-  align-items: center;
+  align-items: start;
   background: #fffefa;
   border: 1px solid #e4e1d6;
   border-radius: 17px;
   padding: 12px;
+}
+
+.buy-list article > div {
+  flex: 1;
+  min-width: 0;
 }
 
 .rank {

@@ -70,11 +70,12 @@
         "formal dinner"
       ],
       "brands": [
-        "Bombay Shirt Company",
+        "M&S (sale)",
+        "Louis Philippe",
         "Raymond",
-        "Louis Philippe"
+        "Bombay Shirt Company"
       ],
-      "price": "1800-3500",
+      "price": "1600-3200",
       "priority": 1,
       "compatible": [
         "BOT-001",
@@ -112,11 +113,12 @@
         "date"
       ],
       "brands": [
-        "Bombay Shirt Company",
+        "M&S (sale)",
+        "Louis Philippe",
         "Raymond",
-        "M&S"
+        "Bombay Shirt Company"
       ],
-      "price": "1800-3500",
+      "price": "1600-3200",
       "priority": 1,
       "compatible": [
         "BOT-001",
@@ -153,11 +155,12 @@
         "client meeting"
       ],
       "brands": [
-        "Bombay Shirt Company",
         "Arrow",
-        "Raymond"
+        "Raymond",
+        "Louis Philippe",
+        "Bombay Shirt Company"
       ],
-      "price": "1800-3500",
+      "price": "1600-3200",
       "priority": 2,
       "compatible": [
         "BOT-001",
@@ -193,11 +196,12 @@
         "date"
       ],
       "brands": [
-        "Bombay Shirt Company",
+        "M&S (sale)",
+        "Louis Philippe",
         "Raymond",
-        "Louis Philippe"
+        "Bombay Shirt Company"
       ],
-      "price": "1800-3500",
+      "price": "1600-3200",
       "priority": 2,
       "compatible": [
         "BOT-001",
@@ -236,11 +240,11 @@
         "smart casual"
       ],
       "brands": [
-        "Bombay Shirt Company",
-        "M&S",
-        "Raymond"
+        "M&S (sale)",
+        "Raymond",
+        "Bombay Shirt Company"
       ],
-      "price": "2000-3800",
+      "price": "1800-3400",
       "priority": 2,
       "compatible": [
         "BOT-001",
@@ -281,10 +285,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "H&M sale"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "1800-4500",
+      "price": "1500-3200",
       "priority": 1,
       "compatible": [
         "BOT-004",
@@ -323,10 +327,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Levi's"
+        "M&S (sale)",
+        "Levi's (sale)"
       ],
-      "price": "2000-4500",
+      "price": "1800-3500",
       "priority": 2,
       "compatible": [
         "TOP-010",
@@ -366,10 +370,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Rare Rabbit"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "2000-4500",
+      "price": "1800-3500",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -407,11 +411,11 @@
         "recovery"
       ],
       "brands": [
-        "M&S",
         "Jockey",
+        "M&S (sale)",
         "Uniqlo"
       ],
-      "price": "1000-3000",
+      "price": "1000-2400",
       "priority": 1,
       "compatible": [],
       "avoid": "worn-out public T-shirts becoming your only loungewear",
@@ -444,10 +448,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "H&M sale"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "1800-4500",
+      "price": "1500-3200",
       "priority": 2,
       "compatible": [
         "TOP-004",
@@ -487,10 +491,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Bombay Shirt Company"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "2000-3500",
+      "price": "1800-3000",
       "priority": 1,
       "compatible": [
         "BOT-004",
@@ -528,10 +532,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Bombay Shirt Company"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "2000-3500",
+      "price": "1800-3000",
       "priority": 1,
       "compatible": [
         "BOT-004",
@@ -570,10 +574,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Fabindia"
+        "M&S (sale)",
+        "Fabindia (sale)"
       ],
-      "price": "2000-4000",
+      "price": "2000-3490",
       "priority": 2,
       "compatible": [
         "BOT-005",
@@ -612,10 +616,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Fabindia"
+        "M&S (sale)",
+        "Fabindia (sale)"
       ],
-      "price": "2000-4000",
+      "price": "2000-3490",
       "priority": 3,
       "compatible": [
         "BOT-005",
@@ -652,11 +656,11 @@
         "Mumbai evening"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
-        "Rare Rabbit"
+        "Westside"
       ],
-      "price": "2000-5000",
+      "price": "1800-3500",
       "priority": 2,
       "compatible": [
         "BOT-002",
@@ -693,11 +697,11 @@
         "travel"
       ],
       "brands": [
-        "M&S",
         "Uniqlo",
-        "Lacoste sale"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "1500-4000",
+      "price": "1400-2800",
       "priority": 2,
       "compatible": [
         "BOT-004",
@@ -734,10 +738,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "The Souled Store Supima"
+        "The Souled Store Supima",
+        "M&S"
       ],
-      "price": "800-2000",
+      "price": "790-1800",
       "priority": 1,
       "compatible": [
         "BOT-004",
@@ -775,10 +779,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "The Souled Store Supima"
+        "The Souled Store Supima",
+        "M&S"
       ],
-      "price": "800-2000",
+      "price": "790-1800",
       "priority": 1,
       "compatible": [
         "BOT-006",
@@ -816,11 +820,11 @@
         "nightlife"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
-        "Rare Rabbit"
+        "Westside"
       ],
-      "price": "1800-4500",
+      "price": "1600-3200",
       "priority": 3,
       "compatible": [
         "BOT-006",
@@ -857,10 +861,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Fabindia"
+        "M&S (sale)",
+        "Fabindia (sale)"
       ],
-      "price": "2000-4000",
+      "price": "2000-3490",
       "priority": 3,
       "compatible": [
         "BOT-004",
@@ -899,11 +903,11 @@
         "classes"
       ],
       "brands": [
-        "M&S",
         "Uniqlo",
-        "Rare Rabbit"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "1500-3800",
+      "price": "1400-2800",
       "priority": 2,
       "compatible": [
         "BOT-004",
@@ -942,10 +946,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "The Souled Store Supima"
+        "The Souled Store Supima",
+        "M&S"
       ],
-      "price": "800-2000",
+      "price": "790-1800",
       "priority": 2,
       "compatible": [
         "BOT-004",
@@ -986,10 +990,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "The Souled Store Supima"
+        "The Souled Store Supima",
+        "M&S"
       ],
-      "price": "800-2000",
+      "price": "790-1800",
       "priority": 2,
       "compatible": [
         "BOT-004",
@@ -1029,11 +1033,11 @@
         "smart casual"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
-        "Rare Rabbit"
+        "Westside"
       ],
-      "price": "2000-5000",
+      "price": "1800-3500",
       "priority": 3,
       "compatible": [
         "BOT-001",
@@ -1078,9 +1082,9 @@
       "brands": [
         "Uniqlo",
         "M&S",
-        "Muji"
+        "Muji (sale)"
       ],
-      "price": "1200-2800",
+      "price": "1200-2490",
       "priority": 1,
       "compatible": [
         "BOT-004",
@@ -1131,10 +1135,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "The Souled Store Supima"
+        "The Souled Store Supima",
+        "M&S"
       ],
-      "price": "800-2000",
+      "price": "790-1800",
       "priority": 1,
       "compatible": [
         "BOT-004",
@@ -1181,10 +1185,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Fabindia"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "1800-3500",
+      "price": "1600-3000",
       "priority": 1,
       "compatible": [
         "BOT-004",
@@ -1225,9 +1229,9 @@
       "brands": [
         "Raymond",
         "Blackberrys",
-        "M&S"
+        "M&S (sale)"
       ],
-      "price": "2500-6000",
+      "price": "2200-4800",
       "priority": 1,
       "compatible": [
         "TOP-001",
@@ -1267,9 +1271,9 @@
       "brands": [
         "Raymond",
         "Blackberrys",
-        "M&S"
+        "M&S (sale)"
       ],
-      "price": "2500-6000",
+      "price": "2200-4800",
       "priority": 1,
       "compatible": [
         "TOP-001",
@@ -1309,9 +1313,9 @@
       "brands": [
         "Raymond",
         "Blackberrys",
-        "M&S"
+        "M&S (sale)"
       ],
-      "price": "2500-6000",
+      "price": "2200-4800",
       "priority": 2,
       "compatible": [
         "TOP-001",
@@ -1350,11 +1354,11 @@
         "date"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
-        "Dockers"
+        "Westside"
       ],
-      "price": "2000-4500",
+      "price": "1800-3500",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -1393,11 +1397,11 @@
         "casual Friday"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
-        "Dockers"
+        "Westside"
       ],
-      "price": "2000-4500",
+      "price": "1800-3500",
       "priority": 2,
       "compatible": [
         "TOP-004",
@@ -1435,11 +1439,11 @@
         "travel"
       ],
       "brands": [
-        "Levi's",
+        "Levi's (511/501 sale)",
         "Uniqlo",
-        "Nudie sale"
+        "M&S"
       ],
-      "price": "2500-6500",
+      "price": "2200-4500",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -1479,11 +1483,11 @@
         "day date"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
-        "Fabindia"
+        "Fabindia (sale)"
       ],
-      "price": "2000-4500",
+      "price": "1800-3500",
       "priority": 2,
       "compatible": [
         "TOP-006",
@@ -1520,11 +1524,11 @@
         "travel"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
-        "Fabindia"
+        "Fabindia (sale)"
       ],
-      "price": "2000-4500",
+      "price": "1800-3500",
       "priority": 3,
       "compatible": [
         "TOP-006",
@@ -1560,11 +1564,11 @@
         "date night"
       ],
       "brands": [
-        "Levi's",
+        "Levi's (sale)",
         "Uniqlo",
-        "Weekday sale"
+        "M&S"
       ],
-      "price": "2500-6500",
+      "price": "2200-4500",
       "priority": 3,
       "compatible": [
         "TOP-011",
@@ -1598,11 +1602,11 @@
         "resort"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
         "Decathlon"
       ],
-      "price": "1500-3500",
+      "price": "1200-2500",
       "priority": 3,
       "compatible": [
         "TOP-006",
@@ -1638,11 +1642,11 @@
         "resort"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
         "Decathlon"
       ],
-      "price": "1500-3500",
+      "price": "1200-2500",
       "priority": 3,
       "compatible": [
         "TOP-007",
@@ -1682,11 +1686,11 @@
         "casual Friday"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
-        "Dockers"
+        "Westside"
       ],
-      "price": "2000-4500",
+      "price": "1800-3500",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -1729,11 +1733,11 @@
         "Delhi winter"
       ],
       "brands": [
-        "M&S",
+        "M&S (sale)",
         "Uniqlo",
-        "Dockers"
+        "Westside"
       ],
-      "price": "2000-4500",
+      "price": "1800-3500",
       "priority": 3,
       "compatible": [
         "TOP-004",
@@ -1778,11 +1782,11 @@
         "summer"
       ],
       "brands": [
-        "Levi's",
+        "Levi's (sale)",
         "Uniqlo",
         "M&S"
       ],
-      "price": "2500-5500",
+      "price": "2200-4500",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -1836,10 +1840,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Rare Rabbit"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "2000-4200",
+      "price": "1800-3500",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -1884,10 +1888,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
+        "M&S (sale)",
         "H&M"
       ],
-      "price": "2000-4500",
+      "price": "1800-3500",
       "priority": 1,
       "compatible": [
         "TOP-010",
@@ -1933,11 +1937,11 @@
         "Delhi winter"
       ],
       "brands": [
-        "Raymond Made to Measure",
+        "M&S (sale)",
         "Blackberrys",
-        "M&S"
+        "Raymond / Local Tailor"
       ],
-      "price": "7000-18000",
+      "price": "6500-14000",
       "priority": 1,
       "compatible": [
         "TOP-001",
@@ -1980,10 +1984,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Levi's"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "2500-6000",
+      "price": "2200-4500",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -2021,10 +2025,10 @@
         "date"
       ],
       "brands": [
-        "M&S",
-        "Uniqlo"
+        "M&S (sale)",
+        "Uniqlo Extra Fine Merino"
       ],
-      "price": "2500-7000",
+      "price": "2500-4500",
       "priority": 1,
       "compatible": [
         "TOP-001",
@@ -2066,10 +2070,10 @@
         "Mumbai evening"
       ],
       "brands": [
-        "M&S",
-        "Uniqlo"
+        "M&S (sale)",
+        "Uniqlo Extra Fine Merino"
       ],
-      "price": "2500-7000",
+      "price": "2500-4500",
       "priority": 2,
       "compatible": [
         "TOP-001",
@@ -2109,11 +2113,10 @@
         "commute"
       ],
       "brands": [
-        "Decathlon",
-        "Uniqlo",
-        "Columbia sale"
+        "Decathlon Quechua",
+        "Uniqlo"
       ],
-      "price": "2000-7000",
+      "price": "1500-3800",
       "priority": 2,
       "compatible": [
         "TOP-010",
@@ -2153,11 +2156,11 @@
         "wedding guest"
       ],
       "brands": [
-        "Raymond Made to Measure",
+        "Raymond fabric + Local Tailor",
         "Blackberrys",
         "Louis Philippe"
       ],
-      "price": "12000-30000",
+      "price": "10000-22000",
       "priority": 1,
       "compatible": [
         "TOP-001",
@@ -2195,10 +2198,10 @@
         "corporate"
       ],
       "brands": [
-        "M&S",
-        "Uniqlo"
+        "M&S (sale)",
+        "Uniqlo Extra Fine Merino"
       ],
-      "price": "2500-7000",
+      "price": "2500-4500",
       "priority": 1,
       "compatible": [
         "TOP-001",
@@ -2239,11 +2242,11 @@
         "wedding guest"
       ],
       "brands": [
-        "Raymond Made to Measure",
+        "Raymond fabric + Local Tailor",
         "Blackberrys",
         "Louis Philippe"
       ],
-      "price": "12000-30000",
+      "price": "10000-22000",
       "priority": 2,
       "compatible": [
         "TOP-001",
@@ -2285,10 +2288,10 @@
       ],
       "brands": [
         "Uniqlo",
-        "M&S",
-        "Levi's"
+        "M&S (sale)",
+        "Westside"
       ],
-      "price": "2500-6000",
+      "price": "2200-4500",
       "priority": 2,
       "compatible": [
         "TOP-010",
@@ -2329,11 +2332,10 @@
         "commute"
       ],
       "brands": [
-        "Uniqlo",
-        "Decathlon",
-        "M&S"
+        "Uniqlo Ultra Light Down (sale)",
+        "Decathlon"
       ],
-      "price": "2000-4500",
+      "price": "2000-4000",
       "priority": 3,
       "compatible": [
         "TOP-004",
@@ -2703,12 +2705,11 @@
         "walking"
       ],
       "brands": [
-        "New Balance sale",
         "Asics",
-        "Adidas",
-        "Nike"
+        "Decathlon",
+        "New Balance (sale)"
       ],
-      "price": "4000-12000",
+      "price": "3000-7500",
       "priority": 2,
       "compatible": [
         "TOP-009",
@@ -2745,12 +2746,12 @@
         "formal event"
       ],
       "brands": [
-        "Clarks",
-        "Hush Puppies",
         "Ruosh",
-        "Bridlen / BLKBRD (investment tier \u20b916k+)"
+        "Clarks (sale)",
+        "Hush Puppies",
+        "Bata Red Label"
       ],
-      "price": "4500-14000",
+      "price": "3800-9500",
       "priority": 1,
       "compatible": [
         "TOP-001",
@@ -2788,12 +2789,12 @@
         "ethnic"
       ],
       "brands": [
-        "Clarks",
-        "Hush Puppies",
         "Ruosh",
-        "Bridlen / BLKBRD (investment tier \u20b916k+)"
+        "Clarks (sale)",
+        "Hush Puppies",
+        "Bata Red Label"
       ],
-      "price": "4500-14000",
+      "price": "3800-9500",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -2832,12 +2833,11 @@
         "campus"
       ],
       "brands": [
-        "Adidas Stan Smith",
-        "Veja sale",
-        "Onitsuka Tiger sale",
-        "Comet"
+        "Comet",
+        "Adidas Stan Smith (sale)",
+        "Puma / Asics minimal"
       ],
-      "price": "3000-12000",
+      "price": "2800-6500",
       "priority": 1,
       "compatible": [
         "TOP-004",
@@ -2876,10 +2876,10 @@
       ],
       "brands": [
         "Hush Puppies",
-        "Clarks",
-        "BLKBRD / Bridlen (investment tier \u20b918k+)"
+        "Clarks (sale)",
+        "Ruosh"
       ],
-      "price": "5000-15000",
+      "price": "4500-10000",
       "priority": 4,
       "compatible": [
         "TOP-011",
@@ -2914,11 +2914,11 @@
         "ethnic event"
       ],
       "brands": [
-        "Needledust Men",
+        "Local artisan / Bata",
         "Manyavar",
-        "local artisan"
+        "Needledust Men (sale)"
       ],
-      "price": "1500-5000",
+      "price": "1200-3500",
       "priority": 4,
       "compatible": [
         "ETH-001",
@@ -2954,12 +2954,12 @@
         "wedding guest"
       ],
       "brands": [
-        "Clarks",
-        "Hush Puppies",
         "Ruosh",
-        "Bridlen / BLKBRD (investment tier \u20b916k+)"
+        "Clarks (sale)",
+        "Hush Puppies",
+        "Bata Red Label"
       ],
-      "price": "4500-14000",
+      "price": "3800-9500",
       "priority": 2,
       "compatible": [
         "TOP-001",
@@ -3055,10 +3055,9 @@
       ],
       "brands": [
         "Decathlon Domyos",
-        "Nike sale",
-        "Adidas sale"
+        "Performax"
       ],
-      "price": "300-1800",
+      "price": "300-900",
       "priority": 1,
       "compatible": [
         "GYM-002",
@@ -3090,10 +3089,9 @@
       ],
       "brands": [
         "Decathlon Domyos",
-        "Nike sale",
-        "Adidas sale"
+        "Performax"
       ],
-      "price": "400-2500",
+      "price": "400-1200",
       "priority": 1,
       "compatible": [
         "GYM-001",
@@ -3126,10 +3124,9 @@
       ],
       "brands": [
         "Decathlon Domyos",
-        "Nike sale",
-        "Adidas sale"
+        "Nike / Adidas (sale)"
       ],
-      "price": "800-3000",
+      "price": "800-2200",
       "priority": 3,
       "compatible": [
         "GYM-001",
@@ -3162,12 +3159,11 @@
         "walking"
       ],
       "brands": [
+        "Decathlon Kalenji",
         "Asics",
-        "Nike",
-        "Adidas",
-        "Decathlon"
+        "Adidas (sale)"
       ],
-      "price": "3000-10000",
+      "price": "2000-6500",
       "priority": 1,
       "compatible": [
         "GYM-001",
@@ -3199,10 +3195,9 @@
       ],
       "brands": [
         "Decathlon Domyos",
-        "Nike sale",
-        "Adidas sale"
+        "Performax"
       ],
-      "price": "300-1800",
+      "price": "300-900",
       "priority": 1,
       "compatible": [
         "GYM-002",
@@ -3237,10 +3232,9 @@
       ],
       "brands": [
         "Decathlon Domyos",
-        "Nike sale",
-        "Adidas sale"
+        "Performax"
       ],
-      "price": "300-1800",
+      "price": "300-900",
       "priority": 1,
       "compatible": [
         "GYM-002",
@@ -3275,10 +3269,9 @@
       ],
       "brands": [
         "Decathlon Domyos",
-        "Nike sale",
-        "Adidas sale"
+        "Performax"
       ],
-      "price": "300-1800",
+      "price": "300-900",
       "priority": 2,
       "compatible": [
         "GYM-002",
@@ -3312,10 +3305,9 @@
       ],
       "brands": [
         "Decathlon Domyos",
-        "Nike sale",
-        "Adidas sale"
+        "Performax"
       ],
-      "price": "400-2500",
+      "price": "400-1200",
       "priority": 1,
       "compatible": [
         "GYM-001",
@@ -3348,10 +3340,9 @@
       ],
       "brands": [
         "Decathlon Domyos",
-        "Nike sale",
-        "Adidas sale"
+        "Performax"
       ],
-      "price": "400-2500",
+      "price": "400-1200",
       "priority": 2,
       "compatible": [
         "GYM-001",
@@ -3387,11 +3378,10 @@
         "Delhi winter"
       ],
       "brands": [
-        "Decathlon Domyos",
-        "Nike sale",
-        "Adidas sale"
+        "Decathlon Domyos / Kalenji",
+        "Nike (sale)"
       ],
-      "price": "1200-3500",
+      "price": "1200-2800",
       "priority": 2,
       "compatible": [
         "GYM-001",
@@ -3430,11 +3420,11 @@
         "day wedding"
       ],
       "brands": [
-        "Fabindia",
-        "Manyavar",
-        "local tailor"
+        "Fabindia (sale)",
+        "Local tailor + cotton fabric",
+        "Manyavar"
       ],
-      "price": "1500-5000",
+      "price": "1200-3500",
       "priority": 2,
       "compatible": [
         "ETH-002",
@@ -3468,11 +3458,11 @@
         "wedding"
       ],
       "brands": [
+        "Local tailor",
         "Fabindia",
-        "Manyavar",
-        "local tailor"
+        "Manyavar"
       ],
-      "price": "800-2000",
+      "price": "700-1500",
       "priority": 2,
       "compatible": [
         "ETH-001",
@@ -3506,11 +3496,11 @@
         "family dinner"
       ],
       "brands": [
-        "Fabindia",
-        "Manyavar",
-        "local tailor"
+        "Fabindia (sale)",
+        "Local tailor + cotton fabric",
+        "Manyavar"
       ],
-      "price": "1500-5000",
+      "price": "1200-3500",
       "priority": 3,
       "compatible": [
         "ETH-002",
@@ -3546,11 +3536,11 @@
         "formal ethnic event"
       ],
       "brands": [
-        "Fabindia",
-        "Manyavar",
-        "local tailor"
+        "Fabindia (sale)",
+        "Local tailor",
+        "Manyavar"
       ],
-      "price": "3000-10000",
+      "price": "2500-6000",
       "priority": 3,
       "compatible": [
         "ETH-001",
@@ -3587,11 +3577,11 @@
         "family event"
       ],
       "brands": [
-        "Fabindia",
-        "Manyavar",
-        "local tailor"
+        "Fabindia (sale)",
+        "Local tailor + cotton fabric",
+        "Manyavar"
       ],
-      "price": "1500-5000",
+      "price": "1200-3500",
       "priority": 3,
       "compatible": [
         "ETH-002",
@@ -3627,11 +3617,11 @@
         "day wedding"
       ],
       "brands": [
-        "Fabindia",
-        "Manyavar",
-        "local tailor"
+        "Fabindia (sale)",
+        "Local tailor",
+        "Manyavar"
       ],
-      "price": "3000-10000",
+      "price": "2500-6000",
       "priority": 3,
       "compatible": [
         "ETH-003",
@@ -3665,11 +3655,11 @@
         "formal"
       ],
       "brands": [
-        "Hidesign",
-        "Da Milano sale",
+        "Hidesign (sale)",
+        "Titan",
         "Raymond"
       ],
-      "price": "1500-5000",
+      "price": "1200-3200",
       "priority": 1,
       "compatible": [
         "BOT-001",
@@ -3704,11 +3694,11 @@
         "date"
       ],
       "brands": [
-        "Hidesign",
-        "Da Milano sale",
+        "Hidesign (sale)",
+        "Titan",
         "Raymond"
       ],
-      "price": "1500-5000",
+      "price": "1200-3200",
       "priority": 1,
       "compatible": [
         "BOT-002",
@@ -3744,11 +3734,12 @@
         "event"
       ],
       "brands": [
-        "Seiko",
-        "Citizen",
-        "Titan Edge"
+        "Casio Enticer",
+        "Timex",
+        "Titan",
+        "Seiko (sale)"
       ],
-      "price": "6000-25000",
+      "price": "2500-12000",
       "priority": 3,
       "compatible": [
         "TOP-001",
@@ -3783,11 +3774,11 @@
         "formal presentation"
       ],
       "brands": [
+        "M&S (sale)",
         "Raymond",
-        "Louis Philippe",
-        "M&S"
+        "Louis Philippe"
       ],
-      "price": "1500-5000",
+      "price": "1200-2800",
       "priority": 3,
       "compatible": [
         "TOP-001",
