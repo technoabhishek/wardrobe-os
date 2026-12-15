@@ -48,11 +48,15 @@ function fitDescription(fitKey: string) {
 function weatherMatches(weather: string, filter: string) {
   if (filter === 'any') return true
   const value = weather.toLowerCase()
-  if (value === 'any') return true
   if (filter === 'rain') return value.includes('rain') || value.includes('monsoon')
-  if (filter === 'cool') return /^(7|8|10|12|15|16)-/.test(value)
-  if (filter === 'warm') return /(24|26|30|33|35|22-32)/.test(value)
-  return /(18|20|22)-/.test(value)
+  const range = value.match(/(\d+)-(\d+)/)
+  if (!range) return filter === 'mild' && value.includes('variable')
+  const min = Number(range[1])
+  const max = Number(range[2])
+  if (filter === 'cold') return min <= 10 && max <= 20
+  if (filter === 'cool') return min <= 16 && max <= 26
+  if (filter === 'warm') return max >= 28 && !value.includes('rain')
+  return min <= 22 && max >= 24
 }
 
 export default function App() {
@@ -420,9 +424,10 @@ export default function App() {
               Weather
               <select value={weather} onChange={event => setWeather(event.target.value)}>
                 <option value="any">Any weather</option>
-                <option value="warm">Warm / humid</option>
-                <option value="mild">Mild</option>
-                <option value="cool">Cool / winter</option>
+                <option value="cold">Very cold / Delhi winter (4–16°C)</option>
+                <option value="cool">Cool / light layer (12–24°C)</option>
+                <option value="mild">Pleasant / AC office (18–30°C)</option>
+                <option value="warm">Warm / humid (24–35°C)</option>
                 <option value="rain">Rain / monsoon</option>
               </select>
             </label>
