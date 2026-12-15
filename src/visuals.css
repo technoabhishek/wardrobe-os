@@ -1,0 +1,356 @@
+.item-photo {
+  aspect-ratio: 1 / 1;
+  position: relative;
+  overflow: hidden;
+  background: #f3ece1;
+  display: grid;
+  place-items: center;
+  padding: 8px;
+}
+
+.item-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.item-badge-id {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(24, 27, 21, 0.78);
+  color: #fff;
+  padding: 3px 6px;
+  border-radius: 6px;
+  font: 500 9px 'DM Mono', monospace;
+}
+
+.item-badge-status {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 3px 7px;
+  border-radius: 100px;
+  font: 600 9px 'Manrope', sans-serif;
+}
+
+.status-owned {
+  background: #233822;
+  color: #eef1dc;
+}
+
+.status-partial {
+  background: #f2e5c6;
+  color: #5b4314;
+}
+
+.status-missing {
+  background: rgba(255, 254, 250, 0.9);
+  color: #656860;
+  border: 1px solid #dedad0;
+}
+
+.status-not_interested {
+  background: #e6e3da;
+  color: #777971;
+}
+
+.visual-outfit-board {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+@media (min-width: 560px) {
+  .visual-outfit-board {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.visual-piece {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #f3ece1;
+  border: 1px solid #e6dfd2;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease;
+}
+
+.visual-piece:active {
+  transform: scale(0.98);
+}
+
+.visual-piece:hover {
+  border-color: #9ba38a;
+}
+
+.visual-piece-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #f3ece1;
+  padding: 8px;
+  display: grid;
+  place-items: center;
+}
+
+.visual-piece-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.visual-piece-pill {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  padding: 2px 6px;
+  border-radius: 100px;
+  font: 700 9px 'Manrope', sans-serif;
+}
+
+.visual-piece-meta {
+  background: #fffefa;
+  padding: 8px 9px 10px;
+  border-top: 1px solid #ece6da;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.visual-piece-meta span {
+  font: 500 9px 'DM Mono', monospace;
+  text-transform: uppercase;
+  color: #71746c;
+}
+
+.visual-piece-meta strong {
+  font-size: 11px;
+  line-height: 1.25;
+  color: #181a16;
+}
+
+.outfit-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.outfit-meta-row span {
+  font: 500 10px 'DM Mono', monospace;
+  background: #f2eee5;
+  color: #55594f;
+  padding: 3px 8px;
+  border-radius: 100px;
+}
+
+.outfit-card .missing {
+  padding: 9px 11px;
+  background: #f4efe4;
+  border-radius: 10px;
+  color: #5d5141;
+  margin: 10px 0 0;
+}
+
+.outfit-card .subs {
+  padding: 9px 11px;
+  background: #edf1e7;
+  border-radius: 10px;
+  color: #32462f;
+  margin: 8px 0 0;
+}
+
+.outfit-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #efece3;
+  font-size: 11px;
+}
+
+.outfit-footer a {
+  color: #495a41;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.mini-thumb {
+  flex: 1;
+  min-width: 0;
+  background: #f3ece1;
+  border: 1px solid #e6dfd2;
+  border-radius: 12px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.mini-thumb img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.mini-thumb span {
+  font: 500 9px 'DM Mono', monospace;
+  text-transform: uppercase;
+  color: #4a4d45;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.purchase-thumb {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #f3ece1;
+  border: 1px solid #e6dfd2;
+  padding: 4px;
+  flex: 0 0 44px;
+  object-fit: contain;
+}
+
+.buy-thumb {
+  width: 58px;
+  height: 58px;
+  border-radius: 12px;
+  background: #f3ece1;
+  border: 1px solid #e6dfd2;
+  padding: 4px;
+  flex: 0 0 58px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+/* Detail & Profile Modals */
+.detail-modal {
+  width: min(560px, 100%);
+  max-height: 88dvh;
+  overflow-y: auto;
+  margin: auto;
+  background: #fffefa;
+  border-radius: 24px 24px 18px 18px;
+  padding: 18px 18px calc(22px + env(safe-area-inset-bottom));
+  position: relative;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.close-btn {
+  border: 1px solid #dedad0;
+  background: #f6f3ec;
+  color: #20221e;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 16px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.detail-hero {
+  background: #f3ece1;
+  border-radius: 16px;
+  padding: 14px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 14px;
+}
+
+.detail-hero img {
+  width: min(240px, 70%);
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.detail-modal h2 {
+  font: 600 24px/1.15 'Playfair Display', serif;
+  margin: 4px 0 8px;
+}
+
+.detail-specs {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.detail-spec {
+  background: #f7f4ed;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.detail-spec strong {
+  display: block;
+  font: 500 9px 'DM Mono', monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6d7168;
+  margin-bottom: 3px;
+}
+
+.detail-spec p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #22251f;
+}
+
+.status-pills {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.status-pills button {
+  border: 1px solid #dcd8ce;
+  background: #fffefa;
+  color: #262922;
+  padding: 10px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.status-pills button.active {
+  background: #1a2419;
+  color: #f3f4e3;
+  border-color: #1a2419;
+}
+
+.secondary-action {
+  width: 100%;
+  border: 1px solid #d5d1c6;
+  border-radius: 12px;
+  padding: 12px;
+  background: #f4f1e8;
+  color: #1e241c;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: 8px;
+}

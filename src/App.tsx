@@ -1,0 +1,646 @@
+import { useEffect, useMemo, useState } from 'react'
+import catalogueData from '../data/wardrobe-catalogue.json'
+import outfitData from '../data/outfit-library.json'
+
+type Item = (typeof catalogueData.items)[number]
+type Status = 'owned' | 'missing' | 'partial' | 'not_interested'
+type Screen = 'home' | 'wardrobe' | 'outfits' | 'buy'
+
+const itemMap = new Map<string, Item>(catalogueData.items.map(item => [item.id, item]))
+const fitProfiles = catalogueData.fit_profiles as Record<string, string>
+
+const statusLabel: Record<Status, string> = {
+  owned: 'Owned',
+  missing: 'Missing',
+  partial: 'Partly owned',
+  not_interested: 'Not interested',
+}
+
+const shortStatus: Record<Status, string> = {
+  owned: 'Owned',
+  missing: 'Need',
+  partial: 'Partly',
+  not_interested: 'Skipped',
+}
+
+function stored<T>(key: string, fallback: T): T {
+  try {
+    const raw = localStorage.getItem(key)
+    return raw ? (JSON.parse(raw) as T) : fallback
+  } catch {
+    return fallback
+  }
+}
+
+function title(value: string) {
+  return value.replaceAll('_', ' ').replace(/\b\w/g, c => c.toUpperCase())
+}
+
+function itemImage(item: Item) {
+  return `./images/items/${item.id}.webp`
+}
+
+function fitDescription(fitKey: string) {
+  return fitProfiles[fitKey] ?? fitKey
+}
+
+function weatherMatches(weather: string, filter: string) {
+  if (filter === 'any') return true
+  const value = weather.toLowerCase()
+  if (value === 'any') return true
+  if (filter === 'rain') return value.includes('rain') || value.includes('monsoon')
+  if (filter === 'cool') return /^(7|8|10|12|15|16)-/.test(value)
+  if (filter === 'warm') return /(24|26|30|33|35|22-32)/.test(value)
+  return /(18|20|22)-/.test(value)
+}
+
+export default function App() {
+  const [screen, setScreen] = useState<Screen>('home')
+  const [statuses, setStatuses] = useState<Record<string, Status>>(() => stored('wardrobe-statuses', {}))
+  const [query, setQuery] = useState('')
+  const [category, setCategory] = useState('all')
+  const [occasion, setOccasion] = useState('any')
+  const [weather, setWeather] = useState('any')
+  const [city, setCity] = useState('any')
+  const [selectedId, setSelectedId] = useState('all')
+  const [inspectItem, setInspectItem] = useState<Item | null>(null)
+  const [showProfile, setShowProfile] = useState(false)
+  const [importText, setImportText] = useState('')
+  const [syncNote, setSyncNote] = useState('')
+
+  useEffect(() => {
+    localStorage.setItem('wardrobe-statuses', JSON.stringify(statuses))
+  }, [statuses])
+
+  const owned = Object.values(statuses).filter(status => status === 'owned').length
+  const isOwned = (id: string) => statuses[id] === 'owned'
+  const statusOf = (id: string): Status => statuses[id] ?? 'missing'
+  const mark = (id: string, status: Status) => setStatuses(current => ({ ...current, [id]: status }))
+
+  const categories = ['all', ...Array.from(new Set(catalogueData.items.map(item => item.category)))]
+  const allOccasions = useMemo(
+    () => Array.from(new Set(outfitData.outfits.flatMap(outfit => outfit.occasion))).sort(),
+    []
+  )
+
+  const visibleItems = useMemo(
+    () =>
+      catalogueData.items.filter(
+        item =>
+          `${item.id} ${item.name} ${item.category} ${item.colour} ${item.fabric} ${item.occasions.join(' ')}`
+            .toLowerCase()
+            .includes(query.toLowerCase()) && (category === 'all' || item.category === category)
+      ),
+    [query, category]
+  )
+
+  const outfitResults = useMemo(
+    () =>
+      outfitData.outfits
+        .filter(
+          outfit =>
+            (occasion === 'any' || outfit.occasion.includes(occasion)) &&
+            weatherMatches(outfit.weather, weather) &&
+            (city === 'any' || outfit.cities.includes(city)) &&
+            (selectedId === 'all' || outfit.items.includes(selectedId))
+        )
+        .map(outfit => {
+          const missing = outfit.items.filter(id => !isOwned(id))
+          const substitutions = missing
+            .map(missingId => {
+              const missingItem = itemMap.get(missingId)
+              if (!missingItem) return null
+              const ownedAlt = catalogueData.items.find(
+                cand =>
+                  cand.id !== missingId &&
+                  isOwned(cand.id) &&
+                  (cand.category === missingItem.category ||
+                    missingItem.compatible.includes(cand.id))
+              )
+              return ownedAlt ? `${missingItem.name} → ${ownedAlt.name}` : null
+            })
+            .filter((entry): entry is string => Boolean(entry))
+
+          return {
+            outfit,
+            missing,
+            substitutions,
+            availability: Math.round(((outfit.items.length - missing.length) / outfit.items.length) * 100),
+          }
+        })
+        .sort((a, b) => b.availability - a.availability),
+    [occasion, weather, city, selectedId, statuses]
+  )
+
+  const priorities = useMemo(
+    () =>
+      catalogueData.items
+        .filter(item => !isOwned(item.id) && statuses[item.id] !== 'not_interested')
+        .map(item => {
+          const outfits = outfitData.outfits.filter(outfit => outfit.items.includes(item.id))
+          const completes = outfits.filter(outfit => outfit.items.filter(id => !isOwned(id)).length === 1).length
+          return { item, coverage: outfits.length, completes, score: completes * 100 + outfits.length * 10 - item.priority }
+        })
+        .sort((a, b) => b.score - a.score || a.item.priority - b.item.priority)
+        .slice(0, 10),
+    [statuses]
+  )
+
+  const handleExport = async () => {
+    const payload = JSON.stringify({ statuses, exportedAt: new Date().toISOString() }, null, 2)
+    try {
+      await navigator.clipboard.writeText(payload)
+      setSyncNote('Backup JSON copied to clipboard.')
+    } catch {
+      setImportText(payload)
+      setSyncNote('Backup JSON placed in the box below.')
+    }
+  }
+
+  const handleImport = () => {
+    try {
+      const parsed = JSON.parse(importText)
+      const next = parsed.statuses ?? parsed
+      if (next && typeof next === 'object') {
+        setStatuses(next)
+        setSyncNote('Wardrobe statuses restored.')
+        setImportText('')
+      }
+    } catch {
+      setSyncNote('Invalid JSON backup.')
+    }
+  }
+
+  return (
+    <main className="app-shell">
+      <header>
+        <div className="brand">
+          <span>W</span>
+          <div>
+            <p>PERSONAL SYSTEM</p>
+            <h1>Wardrobe OS</h1>
+          </div>
+        </div>
+        <button className="avatar" aria-label="Wardrobe settings and backup" onClick={() => setShowProfile(true)}>
+          A
+        </button>
+      </header>
+
+      {screen === 'home' && (
+        <section className="screen">
+          <div className="hero">
+            <p className="eyebrow">DAILY WARDROBE</p>
+            <h2>Dress like you planned it.</h2>
+            <p>Choose an item, occasion and weather. Every piece shows its exact studio reference.</p>
+            <button onClick={() => setScreen('outfits')}>
+              Build today’s outfit <span>→</span>
+            </button>
+          </div>
+
+          <div className="metric-grid">
+            <article>
+              <strong>{owned}</strong>
+              <span>items owned</span>
+            </article>
+            <article>
+              <strong>{catalogueData.items.length}</strong>
+              <span>ideal items</span>
+            </article>
+            <article>
+              <strong>{outfitData.outfits.length}</strong>
+              <span>ready outfits</span>
+            </article>
+          </div>
+
+          <section className="panel">
+            <div className="section-title">
+              <div>
+                <p className="eyebrow">START HERE</p>
+                <h3>Your everyday uniform</h3>
+              </div>
+              <button className="text-button" onClick={() => setScreen('outfits')}>
+                See all
+              </button>
+            </div>
+            <div className="outfit-preview">
+              {['TOP-010', 'CAS-001', 'BOT-006', 'SHO-003'].map(id => {
+                const item = itemMap.get(id)!
+                return <MiniItem key={id} item={item} onSelect={() => setInspectItem(item)} />
+              })}
+            </div>
+            <p className="muted">Ecru tee · grey sweatshirt · indigo jeans · white sneakers</p>
+          </section>
+
+          <section className="panel">
+            <div className="section-title">
+              <div>
+                <p className="eyebrow">BUY MODE</p>
+                <h3>Best next purchases</h3>
+              </div>
+              <button className="text-button" onClick={() => setScreen('buy')}>
+                Open
+              </button>
+            </div>
+            <div className="purchase-list">
+              {priorities.slice(0, 4).map(({ item, coverage, completes }) => (
+                <div key={item.id} onClick={() => setInspectItem(item)}>
+                  <img className="purchase-thumb" src={itemImage(item)} alt={item.name} loading="lazy" />
+                  <div>
+                    <strong>{item.name}</strong>
+                    <small>
+                      Unlocks {coverage} outfits{completes ? ` · completes ${completes}` : ''} · ₹{item.price}
+                    </small>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        </section>
+      )}
+
+      {screen === 'wardrobe' && (
+        <section className="screen">
+          <div className="page-head">
+            <p className="eyebrow">VISUAL WARDROBE</p>
+            <h2>See the whole system.</h2>
+          </div>
+
+          <input
+            className="search"
+            value={query}
+            onChange={event => setQuery(event.target.value)}
+            placeholder="Search items, fabrics, occasions..."
+          />
+
+          <div className="chips">
+            {categories.map(value => (
+              <button className={category === value ? 'active' : ''} onClick={() => setCategory(value)} key={value}>
+                {title(value)}
+              </button>
+            ))}
+          </div>
+
+          <div className="catalogue-grid">
+            {visibleItems.map(item => {
+              const st = statusOf(item.id)
+              return (
+                <article className="item-card" key={item.id}>
+                  <div className="item-photo" onClick={() => setInspectItem(item)}>
+                    <img src={itemImage(item)} alt={item.name} loading="lazy" />
+                    <span className="item-badge-id">{item.id}</span>
+                    <span className={`item-badge-status status-${st}`}>{shortStatus[st]}</span>
+                  </div>
+                  <div className="item-copy">
+                    <p>{item.category}</p>
+                    <h3>{item.name}</h3>
+                    <small>{item.fabric}</small>
+                    <div className="item-bottom">
+                      <span>₹{item.price}</span>
+                      <select
+                        aria-label={`Ownership status for ${item.name}`}
+                        value={st}
+                        onChange={event => mark(item.id, event.target.value as Status)}
+                      >
+                        {Object.entries(statusLabel).map(([value, label]) => (
+                          <option value={value} key={value}>
+                            {label}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  </div>
+                </article>
+              )
+            })}
+          </div>
+        </section>
+      )}
+
+      {screen === 'outfits' && (
+        <section className="screen">
+          <div className="page-head">
+            <p className="eyebrow">OUTFIT LIBRARY</p>
+            <h2>Choose the day. See every piece.</h2>
+          </div>
+
+          <div className="builder">
+            <label>
+              Occasion
+              <select value={occasion} onChange={event => setOccasion(event.target.value)}>
+                <option value="any">All occasions</option>
+                {allOccasions.map(value => (
+                  <option value={value} key={value}>
+                    {title(value)}
+                  </option>
+                ))}
+              </select>
+            </label>
+
+            <label>
+              Weather
+              <select value={weather} onChange={event => setWeather(event.target.value)}>
+                <option value="any">Any weather</option>
+                <option value="warm">Warm / humid</option>
+                <option value="mild">Mild</option>
+                <option value="cool">Cool / winter</option>
+                <option value="rain">Rain / monsoon</option>
+              </select>
+            </label>
+
+            <label>
+              City
+              <select value={city} onChange={event => setCity(event.target.value)}>
+                <option value="any">Delhi & Mumbai</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Mumbai">Mumbai</option>
+              </select>
+            </label>
+
+            <label>
+              Build around item
+              <select value={selectedId} onChange={event => setSelectedId(event.target.value)}>
+                <option value="all">Any garment</option>
+                {catalogueData.items.map(item => (
+                  <option value={item.id} key={item.id}>
+                    {item.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+
+          <div className="outfit-results">
+            {outfitResults.length ? (
+              outfitResults.map(({ outfit, availability, missing, substitutions }) => (
+                <article className="outfit-card" key={outfit.id}>
+                  <div className="outfit-top">
+                    <span>{outfit.id}</span>
+                    <strong>{availability}% owned</strong>
+                  </div>
+                  <h3>{outfit.name}</h3>
+                  <div className="outfit-meta-row">
+                    <span>{outfit.weather}</span>
+                    <span>{outfit.cities.join(' · ')}</span>
+                    <span>{outfit.items.length} pieces</span>
+                  </div>
+                  <div className="visual-outfit-board">
+                    {outfit.items.map(id => {
+                      const item = itemMap.get(id)
+                      if (!item) return null
+                      return (
+                        <VisualPiece
+                          key={id}
+                          item={item}
+                          status={statusOf(id)}
+                          onSelect={() => setInspectItem(item)}
+                        />
+                      )
+                    })}
+                  </div>
+                  <p>{outfit.notes}</p>
+                  {missing.length > 0 && (
+                    <p className="missing">
+                      <b>Still needed ({missing.length}):</b>{' '}
+                      {missing.map(id => itemMap.get(id)?.name).join(' · ')}
+                    </p>
+                  )}
+                  {substitutions.length > 0 && (
+                    <p className="subs">
+                      <b>Owned swaps:</b> {substitutions.join(' · ')}
+                    </p>
+                  )}
+                  <div className="outfit-footer">
+                    <span className="muted">Tap any piece for fit, brands & status</span>
+                    {outfit.reference && (
+                      <a href={outfit.reference} target="_blank" rel="noreferrer">
+                        Style ref ↗
+                      </a>
+                    )}
+                  </div>
+                </article>
+              ))
+            ) : (
+              <div className="empty">
+                <p>No saved outfit matches all selected filters.</p>
+                <button
+                  className="secondary-action"
+                  onClick={() => {
+                    setOccasion('any')
+                    setWeather('any')
+                    setCity('any')
+                    setSelectedId('all')
+                  }}
+                >
+                  Reset outfit filters
+                </button>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
+
+      {screen === 'buy' && (
+        <section className="screen">
+          <div className="page-head">
+            <p className="eyebrow">BUY MODE</p>
+            <h2>Buy versatility first.</h2>
+            <p className="muted">
+              Every purchase is ranked by the number of planned outfits it unlocks. Tap an image for fit & brands.
+            </p>
+          </div>
+          <div className="buy-list">
+            {priorities.map(({ item, coverage, completes }, index) => (
+              <article key={item.id}>
+                <span className="rank">{String(index + 1).padStart(2, '0')}</span>
+                <img
+                  className="buy-thumb"
+                  src={itemImage(item)}
+                  alt={item.name}
+                  onClick={() => setInspectItem(item)}
+                  loading="lazy"
+                />
+                <div onClick={() => setInspectItem(item)} style={{ cursor: 'pointer' }}>
+                  <p>
+                    {item.category} · {item.colour}
+                  </p>
+                  <h3>{item.name}</h3>
+                  <small>{item.brands.join(', ')}</small>
+                  <strong>
+                    Unlocks {coverage} outfits{completes ? ` · completes ${completes} now` : ''} · ₹{item.price}
+                  </strong>
+                </div>
+                <button onClick={() => mark(item.id, 'owned')}>Mark owned</button>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <nav>
+        {(
+          [
+            ['home', 'Home'],
+            ['wardrobe', 'Wardrobe'],
+            ['outfits', 'Outfits'],
+            ['buy', 'Buy mode'],
+          ] as [Screen, string][]
+        ).map(([id, label]) => (
+          <button key={id} className={screen === id ? 'active' : ''} onClick={() => setScreen(id)}>
+            <span>{id === 'home' ? '◈' : id === 'wardrobe' ? '▦' : id === 'outfits' ? '✦' : '↗'}</span>
+            {label}
+          </button>
+        ))}
+      </nav>
+
+      {inspectItem && (
+        <div className="modal-backdrop" onClick={() => setInspectItem(null)}>
+          <div className="detail-modal" onClick={e => e.stopPropagation()}>
+            <div className="detail-header">
+              <span className="eyebrow">
+                {inspectItem.id} · {inspectItem.category.toUpperCase()}
+              </span>
+              <button className="close-btn" aria-label="Close item details" onClick={() => setInspectItem(null)}>
+                ✕
+              </button>
+            </div>
+            <div className="detail-hero">
+              <img src={itemImage(inspectItem)} alt={inspectItem.name} />
+            </div>
+            <h2>{inspectItem.name}</h2>
+            <p className="muted">
+              Colour: {inspectItem.colour}
+              {inspectItem.alternatives.length ? ` (alt: ${inspectItem.alternatives.join(', ')})` : ''} · ₹
+              {inspectItem.price}
+            </p>
+
+            <div className="status-pills">
+              {(Object.entries(statusLabel) as [Status, string][]).map(([value, label]) => (
+                <button
+                  key={value}
+                  className={statusOf(inspectItem.id) === value ? 'active' : ''}
+                  onClick={() => mark(inspectItem.id, value)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+
+            <div className="detail-specs">
+              <div className="detail-spec">
+                <strong>Fit rule</strong>
+                <p>{fitDescription(inspectItem.fit)}</p>
+              </div>
+              <div className="detail-spec">
+                <strong>Fabric</strong>
+                <p>{inspectItem.fabric}</p>
+              </div>
+              <div className="detail-spec">
+                <strong>How to wear</strong>
+                <p>{inspectItem.style}</p>
+              </div>
+              <div className="detail-spec">
+                <strong>Recommended Indian brands</strong>
+                <p>{inspectItem.brands.join(' · ')}</p>
+              </div>
+              <div className="detail-spec">
+                <strong>Avoid</strong>
+                <p>{inspectItem.avoid}</p>
+              </div>
+            </div>
+
+            <button
+              className="primary-action"
+              onClick={() => {
+                setSelectedId(inspectItem.id)
+                setOccasion('any')
+                setWeather('any')
+                setCity('any')
+                setInspectItem(null)
+                setScreen('outfits')
+              }}
+            >
+              See outfits using this item
+            </button>
+          </div>
+        </div>
+      )}
+
+      {showProfile && (
+        <div className="modal-backdrop" onClick={() => setShowProfile(false)}>
+          <div className="detail-modal" onClick={e => e.stopPropagation()}>
+            <div className="detail-header">
+              <span className="eyebrow">PROFILE & BACKUP</span>
+              <button className="close-btn" aria-label="Close settings" onClick={() => setShowProfile(false)}>
+                ✕
+              </button>
+            </div>
+            <h2>Your Wardrobe System</h2>
+            <div className="detail-specs">
+              <div className="detail-spec">
+                <strong>Build</strong>
+                <p>{catalogueData.profile.build}</p>
+              </div>
+              <div className="detail-spec">
+                <strong>Climate & travel</strong>
+                <p>{catalogueData.profile.climate}</p>
+              </div>
+              <div className="detail-spec">
+                <strong>Style direction</strong>
+                <p>{catalogueData.profile.style}</p>
+              </div>
+            </div>
+
+            <button className="primary-action" onClick={handleExport}>
+              Copy backup JSON
+            </button>
+            <label style={{ display: 'block', marginTop: 12, fontSize: 11, fontWeight: 700 }}>
+              Restore backup JSON
+              <textarea
+                rows={3}
+                value={importText}
+                onChange={e => setImportText(e.target.value)}
+                placeholder="Paste exported JSON here to restore on another phone..."
+                style={{
+                  width: '100%',
+                  marginTop: 6,
+                  borderRadius: 10,
+                  border: '1px solid #dedbd1',
+                  padding: 10,
+                  font: '11px DM Mono, monospace',
+                }}
+              />
+            </label>
+            <button className="secondary-action" onClick={handleImport}>
+              Restore statuses
+            </button>
+            {syncNote && <p className="muted">{syncNote}</p>}
+          </div>
+        </div>
+      )}
+    </main>
+  )
+}
+
+function MiniItem({ item, onSelect }: { item: Item; onSelect: () => void }) {
+  return (
+    <button type="button" className="mini-thumb" title={item.name} onClick={onSelect}>
+      <img src={itemImage(item)} alt={item.name} loading="lazy" />
+      <span>{item.name.split(' ').slice(-1)[0]}</span>
+    </button>
+  )
+}
+
+function VisualPiece({ item, status, onSelect }: { item: Item; status: Status; onSelect: () => void }) {
+  return (
+    <button type="button" className="visual-piece" onClick={onSelect}>
+      <div className="visual-piece-media">
+        <img src={itemImage(item)} alt={item.name} loading="lazy" />
+        <span className={`visual-piece-pill status-${status}`}>{shortStatus[status]}</span>
+      </div>
+      <div className="visual-piece-meta">
+        <span>{item.category}</span>
+        <strong>{item.name}</strong>
+      </div>
+    </button>
+  )
+}
