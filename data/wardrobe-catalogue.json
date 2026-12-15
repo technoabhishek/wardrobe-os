@@ -36,6 +36,10 @@
       "checked": "2026-12-15",
       "rights": "external research reference only"
     },
+    "phase3": {
+      "url": "../research/phase-3-colour-occasion-web-research.md",
+      "checked": "2026-12-15"
+    },
     "ethnic_visual": {
       "url": "https://www.seedesigns.in/products/solid-handwoven-pure-cotton-nehru-jacket-sdnj250",
       "checked": "2026-12-15",
@@ -43,12 +47,12 @@
     }
   },
   "fit_profiles": {
-    "shirt_tailored": "Tailored regular: shoulder seam ends at shoulder point; 5-8 cm chest ease; sleeves end at wrist bone; long enough to stay tucked. Never tight at bicep or buttons.",
-    "tee_regular": "Regular, clean shoulder, body skims torso; sleeve near mid-bicep; hem around mid-fly. Not muscle-fit or oversized.",
-    "trouser_straight": "Mid/high rise; straight with gentle taper; comfortable seat and thigh; full length with slight/no break. Never low-rise or skinny.",
-    "summer_relaxed": "Mid/high rise; relaxed straight leg; enough thigh room; no puddling. Natural fabrics need room to drape.",
-    "layer_clean": "Exact shoulder; enough room for one fine layer; clean sleeve length; body covers waistband. Never bulky or long.",
-    "shoe_secure": "Secure heel and instep with toe room. Try in the afternoon; leather should be snug, never painful."
+    "shirt_tailored": "Modern tailored fit for 178cm/65kg: shoulder seam sits right on bone (never dropped), 5-8 cm chest ease, crisp collar, hem long enough to stay tucked. Textured weaves & subtle horizontal checks add chest width; avoid vertical pinstripes.",
+    "tee_regular": "Heavyweight 200+ gsm cotton crewneck (better than V-neck for a lean chest), exact shoulder seam, sleeve at mid-bicep, hem mid-fly. Never muscle-fit or dropped-shoulder oversized.",
+    "trouser_straight": "Mid-rise (never low-rise); slim-straight tapered leg to balance a 65kg frame without skin-tight clinging or ballooning pleats. Slight break or 1.5-inch turn-up cuff adds horizontal proportion; pair with a clean leather belt.",
+    "summer_relaxed": "Mid-rise relaxed straight drape in breathable cotton-linen; clean ankle clearance (never puddling) and enough thigh ease for airflow in Indian humidity.",
+    "layer_clean": "Lightly structured shoulder hitting mid-hand/hip to build an upper-body V-line without swallowing a 65kg torso. Room for 1 base layer (merino/OCBD); never boxy or long.",
+    "shoe_secure": "Clean almond or rounded toe with snug heel & instep; match dress leather soles strictly with matching belts and keep rubber-soled dark footwear for monsoon commutes."
   },
   "items": [
     {
@@ -286,6 +290,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1500-3200",
@@ -371,6 +376,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3500",
@@ -449,6 +455,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1500-3200",
@@ -492,6 +499,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3000",
@@ -533,6 +541,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3000",
@@ -658,6 +667,7 @@
       "brands": [
         "M&S (sale)",
         "Uniqlo",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3500",
@@ -699,6 +709,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1400-2800",
@@ -822,6 +833,7 @@
       "brands": [
         "M&S (sale)",
         "Uniqlo",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1600-3200",
@@ -905,6 +917,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1400-2800",
@@ -1035,6 +1048,7 @@
       "brands": [
         "M&S (sale)",
         "Uniqlo",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3500",
@@ -1186,6 +1200,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1600-3000",
@@ -1356,6 +1371,7 @@
       "brands": [
         "M&S (sale)",
         "Uniqlo",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3500",
@@ -1399,6 +1415,7 @@
       "brands": [
         "M&S (sale)",
         "Uniqlo",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3500",
@@ -1688,6 +1705,7 @@
       "brands": [
         "M&S (sale)",
         "Uniqlo",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3500",
@@ -1735,6 +1753,7 @@
       "brands": [
         "M&S (sale)",
         "Uniqlo",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3500",
@@ -1841,6 +1860,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "1800-3500",
@@ -1985,6 +2005,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "2200-4500",
@@ -2289,6 +2310,7 @@
       "brands": [
         "Uniqlo",
         "M&S (sale)",
+        "Snitch (solid resort lines)",
         "Westside"
       ],
       "price": "2200-4500",
@@ -2710,9 +2732,10 @@
         "casual"
       ],
       "brands": [
+        "Roadster (PU VFM ₹2.5k–4k)",
+        "Rare Rabbit (sale)",
         "Marks & Spencer (sale)",
-        "Zara / Mango Man leather",
-        "Da Milano"
+        "Zara / Mango Man leather"
       ],
       "price": "8000-18000",
       "priority": 1,
@@ -2909,10 +2932,11 @@
         "formal event"
       ],
       "brands": [
+        "id (Urban Shepherd)",
         "Ruosh",
         "Clarks (sale)",
-        "Hush Puppies",
-        "Bata Red Label"
+        "Bata Red Label",
+        "Bridlen / BLKBRD (invest)"
       ],
       "price": "3800-9500",
       "priority": 1,
@@ -2952,10 +2976,11 @@
         "ethnic"
       ],
       "brands": [
+        "id (Urban Shepherd)",
         "Ruosh",
         "Clarks (sale)",
-        "Hush Puppies",
-        "Bata Red Label"
+        "Bata Red Label",
+        "Bridlen / BLKBRD (invest)"
       ],
       "price": "3800-9500",
       "priority": 1,
@@ -3038,17 +3063,23 @@
         "Delhi winter date"
       ],
       "brands": [
-        "Hush Puppies",
+        "id (Urban Shepherd)",
+        "Woodland",
         "Clarks (sale)",
-        "Ruosh"
+        "Rosso Brunello (sale)"
       ],
-      "price": "4500-10000",
+      "price": "3800-9000",
       "priority": 4,
       "compatible": [
         "TOP-011",
         "TOP-012",
+        "BOT-001",
+        "BOT-002",
+        "BOT-006",
         "BOT-009",
-        "LAY-002"
+        "LAY-002",
+        "LAY-018",
+        "LAY-019"
       ],
       "avoid": "pointy toe, distressed faux leather, chunky sole",
       "sources": [
@@ -3117,10 +3148,11 @@
         "wedding guest"
       ],
       "brands": [
+        "id (Urban Shepherd)",
         "Ruosh",
         "Clarks (sale)",
-        "Hush Puppies",
-        "Bata Red Label"
+        "Bata Red Label",
+        "Bridlen / BLKBRD (invest)"
       ],
       "price": "3800-9500",
       "priority": 2,

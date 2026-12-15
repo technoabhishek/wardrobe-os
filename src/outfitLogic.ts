@@ -125,6 +125,35 @@ function itemTone(id: string): ColourTone {
   return CATEGORY_TONE_BY_ID[id] ?? 'grey'
 }
 
+/**
+ * Broad colour family used to enforce the Menswear 3-Colour Maximum rule.
+ */
+function toneCluster(tone: ColourTone): string {
+  switch (tone) {
+    case 'white':
+    case 'ivory':
+      return 'white_ivory'
+    case 'charcoal':
+    case 'grey':
+    case 'steel':
+      return 'grey_charcoal'
+    case 'navy':
+    case 'indigo':
+      return 'navy_indigo'
+    case 'light_blue':
+    case 'mid_blue':
+      return 'blue'
+    case 'stone':
+    case 'beige':
+      return 'stone_beige'
+    case 'brown':
+    case 'tan':
+      return 'brown_tan'
+    default:
+      return tone
+  }
+}
+
 export function getVisualSlot(id: string, allItems: string[]): 'Top' | 'Bottom' | 'Shoes' | 'Layer' | 'Acc' {
   if (
     id.startsWith('TOP-') ||
@@ -163,8 +192,8 @@ export function sortOutfitItemsForDisplay(items: string[]): string[] {
 }
 
 const SIGNATURE_CRAFT_SCORE: Record<string, number> = {
-  'LAY-018': 14, // Café racer leather jacket
-  'LAY-019': 14, // Charcoal tailored wool overcoat
+  'LAY-018': 13, // Café racer leather jacket
+  'LAY-019': 13, // Charcoal tailored wool overcoat
   'LAY-001': 12, // Unstructured navy blazer
   'LAY-006': 11, // Charcoal suit
   'LAY-008': 11, // Navy suit
@@ -188,11 +217,14 @@ const SIGNATURE_CRAFT_SCORE: Record<string, number> = {
   'TOP-012': 7,  // Charcoal camp-collar
   'SHO-004': 10, // Chelsea boot
   'SHO-002': 9,  // Dark-brown loafer
-  'SHO-007': 9,  // Jordan 1 Low Bred
+  'SHO-007': 8,  // Jordan 1 Low Bred
   'SHO-003': 7,  // White leather sneaker
   'ACC-003': 5,  // Steel watch
 }
 
+/**
+ * Web-researched Top ↔ Bottom tonal weight & menswear colour synergy matrix.
+ */
 function pairContrastAndSynergy(topTone: ColourTone, botTone: ColourTone): number {
   let score = 0
   if ((LIGHT_TONES.has(topTone) && DARK_TONES.has(botTone)) || (DARK_TONES.has(topTone) && LIGHT_TONES.has(botTone))) {
@@ -200,31 +232,35 @@ function pairContrastAndSynergy(topTone: ColourTone, botTone: ColourTone): numbe
   } else if (topTone === botTone && topTone !== 'black' && topTone !== 'ivory') {
     score -= 16
   } else if (topTone === 'beige' && botTone === 'stone') {
-    score -= 10
+    score -= 14
   } else if (topTone === 'olive' && botTone === 'olive') {
-    score -= 16
-  } else if (topTone === 'red' && botTone === 'olive') {
     score -= 18
+  } else if (topTone === 'red' && botTone === 'olive') {
+    score -= 24
   } else {
-    score += 5
+    score += 4
   }
 
-  // Proven high-appeal menswear pairings
   const key = `${topTone}+${botTone}`
-  const eliteCombos = new Set([
+  const researchedCombos = new Set([
     'white+charcoal',
     'white+navy',
     'white+olive',
     'white+indigo',
+    'white+mid_blue',
+    'white+black',
     'ivory+olive',
     'ivory+navy',
     'ivory+charcoal',
     'ivory+beige',
+    'ivory+stone',
+    'ivory+ivory',
     'light_blue+charcoal',
     'light_blue+navy',
     'light_blue+stone',
     'light_blue+beige',
     'light_blue+grey',
+    'light_blue+indigo',
     'navy+stone',
     'navy+grey',
     'navy+beige',
@@ -232,6 +268,7 @@ function pairContrastAndSynergy(topTone: ColourTone, botTone: ColourTone): numbe
     'brown+stone',
     'brown+olive',
     'brown+navy',
+    'brown+charcoal',
     'olive+stone',
     'olive+navy',
     'olive+indigo',
@@ -239,6 +276,7 @@ function pairContrastAndSynergy(topTone: ColourTone, botTone: ColourTone): numbe
     'red+black',
     'red+charcoal',
     'red+indigo',
+    'red+grey',
     'beige+charcoal',
     'beige+navy',
     'beige+black',
@@ -246,80 +284,142 @@ function pairContrastAndSynergy(topTone: ColourTone, botTone: ColourTone): numbe
     'charcoal+stone',
     'charcoal+mid_blue',
     'charcoal+black',
+    'charcoal+grey',
     'black+stone',
     'black+mid_blue',
+    'black+grey',
+    'black+black',
+    'grey+indigo',
+    'grey+black',
+    'grey+navy',
     'pink+navy',
     'pink+charcoal',
     'pink+grey',
   ])
-  if (eliteCombos.has(key)) score += 10
+  if (researchedCombos.has(key)) score += 10
+  return score
+}
+
+/**
+ * Web-researched Trouser ↔ Shoe ↔ Belt coordination matrix (Phase 3).
+ */
+function trouserShoeBeltScore(
+  botId: string | undefined,
+  shoeId: string | undefined,
+  accIds: string[],
+  isFormal: boolean
+): number {
+  let score = 0
+  if (!shoeId) return score
+
+  const sTone = itemTone(shoeId)
+  const isBrownLeatherShoe = shoeId === 'SHO-002' || shoeId === 'SHO-006' || shoeId === 'SHO-005'
+  const isBlackLeatherShoe = shoeId === 'SHO-001' || shoeId === 'SHO-004'
+
+  // Belt <-> Shoe rule (strict leather matching)
+  if (isBrownLeatherShoe) {
+    if (accIds.includes('ACC-002')) score += 12
+    if (accIds.includes('ACC-001')) score -= 24
+  } else if (isBlackLeatherShoe) {
+    if (accIds.includes('ACC-001')) score += 12
+    if (accIds.includes('ACC-002')) score -= 24
+  }
+
+  if (!botId) return score
+  const bTone = itemTone(botId)
+
+  if (bTone === 'black') {
+    if (isBrownLeatherShoe) score -= 26
+    else if (isBlackLeatherShoe || shoeId === 'SHO-003' || shoeId === 'SHO-007') score += 12
+  } else if (bTone === 'olive' || bTone === 'stone' || bTone === 'beige') {
+    if (shoeId === 'SHO-001') score -= 18
+    if (shoeId === 'SHO-004' && (bTone === 'stone' || bTone === 'beige')) score -= 14
+    if (isBrownLeatherShoe || shoeId === 'SHO-003') score += 14
+  } else if (bTone === 'charcoal' || bTone === 'grey') {
+    if (isBlackLeatherShoe) score += isFormal ? 15 : 12
+    else if (shoeId === 'SHO-002' || shoeId === 'SHO-006') score += isFormal ? 8 : 12
+    else if (shoeId === 'SHO-005') score -= 14
+    else if (shoeId === 'SHO-003' || shoeId === 'CAS-005') score += 8
+  } else if (bTone === 'navy' || bTone === 'indigo' || bTone === 'mid_blue') {
+    if (shoeId === 'SHO-002' || shoeId === 'SHO-006') score += 14
+    else if (isBlackLeatherShoe) score += isFormal ? 14 : 10
+    else if (shoeId === 'SHO-003' || shoeId === 'CAS-005' || shoeId === 'SHO-007') score += 10
+  }
+
+  // Suede/tan juttis best with ethnic ivory/olive/navy
+  if (sTone === 'tan' && (botId === 'ETH-002' || bTone === 'stone' || bTone === 'navy' || bTone === 'olive')) {
+    score += 12
+  }
   return score
 }
 
 /**
  * Hidden descending attractiveness score (never exposed in the UI).
- * Combines colour harmony/contrast, silhouette & fabric craft, layering balance, and accessory cohesion.
+ * Driven strictly by the Phase 3 web-researched rules: 3-colour cap, light/dark proportion balance,
+ * trouser-shoe-belt alignment, statement framing, silhouette craft, and occasion coherence.
  */
 export function computeAttractivenessScore(
   outfit: OutfitRecord,
   effectiveItems: string[],
   itemMap: Map<string, CatalogueItem>
 ): number {
-  let score = 40
+  let score = 45
   const topId = effectiveItems.find(id => getVisualSlot(id, effectiveItems) === 'Top')
   const botId = effectiveItems.find(id => getVisualSlot(id, effectiveItems) === 'Bottom')
   const shoeId = effectiveItems.find(id => getVisualSlot(id, effectiveItems) === 'Shoes')
   const layers = effectiveItems.filter(id => getVisualSlot(id, effectiveItems) === 'Layer')
   const accs = effectiveItems.filter(id => getVisualSlot(id, effectiveItems) === 'Acc')
 
+  const isFormal = outfit.section === 'Formal & Work' && outfit.occasion.includes('Corporate / Office')
+
+  // 1. 3-Colour Maximum Rule (excluding invisible inner thermal & steel watch)
+  const visibleColourItems = effectiveItems.filter(id => id !== 'LAY-015' && id !== 'ACC-003')
+  const clusters = new Set(visibleColourItems.map(id => toneCluster(itemTone(id))))
+  if (clusters.size <= 3) score += 14
+  else if (clusters.size === 4) score -= 8
+  else score -= 22
+
+  // 2. Top <-> Bottom Tonal Weight & Synergy
   if (topId && botId) {
     score += pairContrastAndSynergy(itemTone(topId), itemTone(botId))
   } else if (layers.some(id => id === 'LAY-006' || id === 'LAY-008') && topId) {
-    // Full suit pairs cleanly with crisp dress shirts
-    score += 18
+    score += 16
   }
 
-  // Shoe & belt / focal colour alignment
-  if (shoeId) {
-    const sTone = itemTone(shoeId)
-    if (sTone === 'brown' && accs.includes('ACC-002')) score += 9
-    if (sTone === 'black' && accs.includes('ACC-001')) score += 9
-    if (sTone === 'brown' && accs.includes('ACC-001')) score -= 12
-    if (sTone === 'black' && accs.includes('ACC-002')) score -= 8
-    if (shoeId === 'SHO-007') {
-      const hasRedAnchor = effectiveItems.some(id => itemTone(id) === 'red')
-      const hasNeutralDark = botId && (itemTone(botId) === 'black' || itemTone(botId) === 'indigo' || itemTone(botId) === 'charcoal')
-      score += hasRedAnchor ? 10 : 4
-      if (hasNeutralDark) score += 5
-    }
-  }
+  // 3. Trouser <-> Shoe <-> Belt Matrix
+  score += trouserShoeBeltScore(botId, shoeId, accs, isFormal)
 
-  // Avoid double-red or conflicting red/olive within layers + tops
-  const tones = effectiveItems.map(itemTone)
-  if (tones.filter(t => t === 'red').length >= 2 && !(effectiveItems.includes('SHO-007') && tones.filter(t => t === 'red').length === 2)) {
-    score -= 15
+  // 4. Statement Red / Jordan 1 Bred framing & Outerwear Sandwich check
+  const redCount = effectiveItems.filter(id => itemTone(id) === 'red').length
+  if (shoeId === 'SHO-007') {
+    const hasCleanDarkBottom = botId && ['black', 'charcoal', 'indigo', 'mid_blue'].includes(itemTone(botId))
+    const hasLoudNonNeutral = effectiveItems.some(id => ['olive', 'pink'].includes(itemTone(id)))
+    if (hasCleanDarkBottom && !hasLoudNonNeutral) score += 10
+    if (hasLoudNonNeutral) score -= 18
   }
+  if (effectiveItems.includes('LAY-016') && effectiveItems.includes('LAY-012')) score -= 26
+  else if (redCount > 2) score -= 16
 
-  // Craft & tailoring bonus (capped to prevent stack bloat)
+  // Never wear bulky puffer under a wool overcoat
+  if (effectiveItems.includes('LAY-011') && effectiveItems.includes('LAY-019')) score -= 28
+
+  // 5. Craft, Silhouette & Layering Precision
   let craft = 0
   for (const id of effectiveItems) {
     craft += SIGNATURE_CRAFT_SCORE[id] ?? 0
   }
-  score += Math.min(28, craft)
+  score += Math.min(24, craft)
 
-  // Occasion polish weighting
-  if (outfit.section === 'Date Night & Social' || outfit.section === 'Formal & Work') score += 5
-  if (outfit.occasion.includes('At Home / Loungewear')) score -= 14
-
-  // Weather-appropriate layering precision
   if ((outfit.tempBand === 'extreme' || outfit.tempBand === 'cold') && layers.length >= 1) {
     score += Math.min(8, layers.length * 3)
   }
 
-  // Versatile anchor items slight polish boost
+  if (outfit.section === 'Dates & Nightlife' || outfit.section === 'Formal & Work') score += 4
+
+  // Versatile staple boost
   for (const id of effectiveItems) {
     const item = itemMap.get(id)
-    if (item && item.priority === 1) score += 1.5
+    if (item && item.priority === 1) score += 1.2
   }
 
   return Math.round(score * 10) / 10
@@ -340,7 +440,7 @@ type SwapFamily =
 
 function swapFamilyOf(item: CatalogueItem): SwapFamily {
   const { id, category } = item
-  if (id.startsWith('GYM-') && (category.includes('top') || id === 'GYM-001' || id === 'GYM-005' || id === 'GYM-006' || id === 'GYM-007')) {
+  if (id.startsWith('GYM-') && (category.includes('top') || ['GYM-001', 'GYM-005', 'GYM-006', 'GYM-007'].includes(id))) {
     return 'top_gym'
   }
   if (id === 'ETH-001' || id === 'ETH-003' || id === 'ETH-005') return 'top_ethnic'
@@ -361,14 +461,14 @@ function areFamiliesCompatible(orig: SwapFamily, cand: SwapFamily, outfit: Outfi
   if (orig === cand) return true
   if (orig === 'bottom_ethnic' && cand === 'bottom_trouser_jean') return true
   if (orig === 'bottom_trouser_jean' && cand === 'bottom_short') {
-    return outfit.tempBand === 'summer' || outfit.section === 'Smart Casual & Campus' || outfit.occasion.some(o => o.includes('Weekend'))
+    return outfit.tempBand === 'summer' || outfit.tempBand === 'rain' || outfit.occasion.includes('Casual / Everyday')
   }
   if (orig === 'bottom_short' && cand === 'bottom_trouser_jean') return true
   if (orig === 'bottom_trouser_jean' && cand === 'bottom_gym') {
-    return outfit.section === 'Gym, Travel & Rest'
+    return outfit.section === 'Gym & Running' || outfit.occasion.includes('Casual / Everyday')
   }
   if ((orig === 'top_formal_smart' && cand === 'top_knit_sweat') || (orig === 'top_knit_sweat' && cand === 'top_formal_smart')) {
-    return outfit.section !== 'Gym & Sports' && outfit.section !== 'Ethnic & Festive'
+    return outfit.section !== 'Gym & Running' && outfit.section !== 'Ethnic & Festive'
   }
   if (orig === 'top_knit_sweat' && cand === 'layer') return true
   return false
@@ -382,8 +482,8 @@ export interface ReplacementOption {
 }
 
 /**
- * Ranks every compatible replacement garment from Best to Worst for replacing `targetId`
- * inside `outfit`, matching the colour palette, weather, and formality of the remaining pieces.
+ * Ranks compatible replacement pieces from Best to Worst strictly using the Phase 3 web-researched
+ * colour matrix, 3-colour cap, kept-item compatibility links, weather/monsoon rules, and occasion formality.
  */
 export function getReplacementOptions(
   outfit: OutfitRecord,
@@ -405,124 +505,158 @@ export function getReplacementOptions(
   const otherShoeId = otherIds.find(id => getVisualSlot(id, effectiveItems) === 'Shoes')
   const otherAccIds = otherIds.filter(id => getVisualSlot(id, effectiveItems) === 'Acc')
 
+  const isCorporate = outfit.occasion.includes('Corporate / Office')
   const isFormalSection = outfit.section === 'Formal & Work'
   const isEthnicSection = outfit.section === 'Ethnic & Festive'
-  const isGymSection = outfit.section === 'Gym & Sports'
+  const isGymSection = outfit.section === 'Gym & Running'
 
   const candidates = allItems.filter(cand => {
     if (cand.id === targetId || otherIds.includes(cand.id)) return false
-    if (cand.id === 'CAS-004' && !outfit.occasion.includes('At Home / Loungewear')) return false
+    if (cand.id === 'CAS-004' && !outfit.occasion.includes('Casual / Everyday')) return false
     const candFamily = swapFamilyOf(cand)
     if (!areFamiliesCompatible(origFamily, candFamily, outfit)) return false
     if (isEthnicSection && targetSlot === 'Top' && candFamily !== 'top_ethnic') return false
     if (isGymSection && cand.id.startsWith('BOT-')) return false
-    if (!isGymSection && (candFamily === 'top_gym' || candFamily === 'bottom_gym') && targetFamilyIsNotGym(origFamily)) {
+    if (!isGymSection && (candFamily === 'top_gym' || candFamily === 'bottom_gym') && origFamily !== 'top_gym' && origFamily !== 'bottom_gym') {
       return false
     }
     return true
   })
-
-  function targetFamilyIsNotGym(f: SwapFamily) {
-    return f !== 'top_gym' && f !== 'bottom_gym'
-  }
 
   return candidates
     .map(cand => {
       let score = 50
       const reasons: string[] = []
       const cTone = itemTone(cand.id)
+      const candOutfitItems = sortOutfitItemsForDisplay([...otherIds, cand.id])
 
-      // 1. Compatible link directly defined in catalogue
-      if (target.compatible.includes(cand.id) || cand.compatible.includes(targetId)) {
-        score += 12
+      // 1. Cross-check catalogue compatibility links against the KEPT items in this outfit
+      let keptCompatHits = 0
+      for (const keptId of otherIds) {
+        const kept = itemMap.get(keptId)
+        if (cand.compatible.includes(keptId) || kept?.compatible.includes(cand.id)) {
+          keptCompatHits += 1
+        }
+      }
+      if (keptCompatHits > 0) {
+        score += Math.min(18, keptCompatHits * 6)
+        reasons.push('pairs with kept pieces')
       }
       if (cand.category === target.category) {
-        score += 14
-        reasons.push(cand.category)
+        score += 10
       }
 
-      // 2. Colour harmony against remaining outfit pieces
-      if (targetSlot === 'Bottom' && otherTopId) {
-        const harmony = pairContrastAndSynergy(itemTone(otherTopId), cTone)
-        score += harmony * 1.4
-        if (harmony >= 14) reasons.push('strong colour contrast')
-      } else if (targetSlot === 'Top' && otherBotId) {
-        const harmony = pairContrastAndSynergy(cTone, itemTone(otherBotId))
-        score += harmony * 1.4
-        if (harmony >= 14) reasons.push('strong colour balance')
-      } else if (targetSlot === 'Shoes') {
-        if (otherAccIds.includes('ACC-002') && cTone === 'brown') {
-          score += 18
-          reasons.push('matches brown belt')
-        } else if (otherAccIds.includes('ACC-001') && cTone === 'black') {
-          score += 18
-          reasons.push('matches black belt')
-        } else if (otherAccIds.includes('ACC-002') && cTone === 'black') {
-          score -= 15
-        } else if (otherAccIds.includes('ACC-001') && cTone === 'brown') {
-          score -= 15
+      // 2. Menswear 3-Colour Maximum check for the resulting outfit
+      const visibleAfterSwap = candOutfitItems.filter(id => id !== 'LAY-015' && id !== 'ACC-003')
+      const clusterCount = new Set(visibleAfterSwap.map(id => toneCluster(itemTone(id)))).size
+      if (clusterCount <= 3) score += 10
+      else if (clusterCount >= 4) score -= 12
+
+      // 3. Top <-> Bottom & Trouser <-> Shoe <-> Belt Matrix
+      if (targetSlot === 'Bottom') {
+        if (otherTopId) {
+          const harmony = pairContrastAndSynergy(itemTone(otherTopId), cTone)
+          score += harmony
+          if (harmony >= 14) reasons.unshift('strong tonal balance')
         }
-        if (cand.id === 'SHO-003' && !isFormalSection) score += 8
+        score += trouserShoeBeltScore(cand.id, otherShoeId, otherAccIds, isCorporate)
+      } else if (targetSlot === 'Top') {
+        if (otherBotId) {
+          const harmony = pairContrastAndSynergy(cTone, itemTone(otherBotId))
+          score += harmony
+          if (harmony >= 14) reasons.unshift('strong tonal balance')
+        }
+      } else if (targetSlot === 'Shoes') {
+        const tsb = trouserShoeBeltScore(otherBotId, cand.id, otherAccIds, isCorporate)
+        score += tsb
+        if (tsb >= 14) reasons.unshift('matches trouser & belt')
         if (cand.id === 'SHO-007' && otherIds.some(id => itemTone(id) === 'red')) {
-          score += 16
-          reasons.push('echoes red accent')
+          score += 12
+          reasons.unshift('echoes red accent')
         }
       } else if (targetSlot === 'Layer') {
-        if (otherTopId && itemTone(otherTopId) === cTone) score -= 12
-        else score += 8
-      } else if (targetSlot === 'Acc' && otherShoeId) {
-        if (itemTone(otherShoeId) === cTone) {
-          score += 20
-          reasons.push('matches footwear')
+        if (otherTopId && itemTone(otherTopId) === cTone && (cTone === 'red' || cTone === 'olive')) {
+          score -= 22
+        } else if (otherBotId && cTone === itemTone(otherBotId) && cTone === 'olive') {
+          score -= 18
+        } else {
+          score += 8
         }
+        // Prevent puffer-under-overcoat mistake
+        if ((cand.id === 'LAY-011' && otherIds.includes('LAY-019')) || (cand.id === 'LAY-019' && otherIds.includes('LAY-011'))) {
+          score -= 30
+        }
+      } else if (targetSlot === 'Acc') {
+        const tsb = trouserShoeBeltScore(otherBotId, otherShoeId, [cand.id], isCorporate)
+        score += tsb
+        if (tsb >= 12) reasons.unshift('matches footwear')
       }
 
-      // 3. Weather / temperature appropriateness
+      // 4. Climate & Indian Monsoon Rules (Phase 3)
       if (outfit.tempBand === 'extreme' || outfit.tempBand === 'cold') {
         if (cand.season === 'winter') {
           score += 14
-          reasons.push('winter weight')
+          if (!reasons.length) reasons.push('winter warmth')
         } else if (cand.season === 'summer_normal' || swapFamilyOf(cand) === 'bottom_short') {
-          score -= 30
+          score -= 32
         }
       } else if (outfit.tempBand === 'summer') {
         if (cand.season === 'summer_normal' || cand.fabric.toLowerCase().includes('linen') || swapFamilyOf(cand) === 'bottom_short') {
           score += 14
-          reasons.push('breathable fabric')
+          if (!reasons.length) reasons.push('summer breathable')
         } else if (cand.season === 'winter') {
-          score -= 28
+          score -= 32
         }
       } else if (outfit.tempBand === 'rain') {
-        if (cand.id.includes('LAY-005') || cand.id === 'BOT-010' || cand.id === 'BOT-011' || cand.id === 'SHO-004' || cand.id === 'CAS-005') {
-          score += 12
+        // Monsoon rules: dark washable bottoms, rubber soles, packable shell; avoid suede/white sneakers/stone linen
+        if (['LAY-005', 'CAS-005', 'SHO-004', 'GYM-004', 'BOT-001', 'BOT-002', 'BOT-010', 'BOT-012'].includes(cand.id)) {
+          score += 14
+          if (!reasons.length) reasons.push('monsoon safe')
+        }
+        if (['SHO-003', 'SHO-005', 'SHO-001', 'SHO-002', 'SHO-006', 'BOT-004', 'BOT-007', 'ETH-002'].includes(cand.id)) {
+          score -= 20
         }
       }
 
-      // 4. Formality / section fit
-      if (isFormalSection) {
+      // 5. Occasion Formality Guardrails
+      if (isCorporate) {
         if (['formal trouser', 'formal shirt', 'dress shoe', 'loafer', 'blazer', 'suit', 'overcoat', 'belt', 'watch', 'tie'].includes(cand.category)) {
           score += 18
-        } else if (cand.category === 'chino' || cand.category === 'Oxford shirt' || cand.category === 'knitwear') {
-          score += 4
-        } else if (cand.category === 'jean' || cand.category === 'short' || cand.category === 'casual trouser' || cand.category === 'low-top sneaker') {
+        } else if (['chino', 'Oxford shirt', 'knitwear'].includes(cand.category)) {
+          score += 2
+        } else if (['jean', 'short', 'casual trouser', 'low-top sneaker', 'casual shoe'].includes(cand.category)) {
+          score -= 28
+        }
+      } else if (isFormalSection) {
+        if (['chino', 'Oxford shirt', 'knit polo', 'polo', 'blazer', 'overshirt', 'knitwear', 'loafer', 'dress shoe'].includes(cand.category)) {
+          score += 12
+        } else if (cand.category === 'short' || cand.id === 'CAS-003') {
+          score -= 22
+        }
+      } else if (isEthnicSection) {
+        if (cand.id === 'SHO-005' || cand.id === 'SHO-002' || cand.id === 'SHO-006' || cand.id.startsWith('ETH-')) {
+          score += 18
+          if (!reasons.length) reasons.push('ethnic harmony')
+        } else if (['SHO-007', 'CAS-005', 'SHO-003', 'GYM-004'].includes(cand.id)) {
           score -= 26
         }
-      } else if (outfit.section === 'Date Night & Social') {
-        if (['knit polo', 'linen shirt', 'jean', 'chino', 'leather jacket', 'Chelsea boot', 'loafer', 'sneaker', 'low-top sneaker'].some(k => cand.category.toLowerCase().includes(k.toLowerCase()) || cand.name.toLowerCase().includes(k.toLowerCase()))) {
-          score += 10
+      } else if (outfit.section === 'Dates & Nightlife') {
+        if (
+          ['knit polo', 'linen shirt', 'leather jacket', 'boot', 'loafer', 'low-top sneaker', 'camp-collar shirt'].includes(cand.category) ||
+          cand.id === 'BOT-009' ||
+          cand.id === 'BOT-006' ||
+          cand.id === 'LAY-019'
+        ) {
+          score += 8
+        }
+        if (outfit.occasion.includes('Nightlife / DJ') && (cand.id === 'TOP-006' || cand.id === 'TOP-022' || cand.id === 'ACC-004')) {
+          score -= 16
         }
       }
 
-      // 5. Same-tone avoidance against other pieces
-      const duplicateTone = otherIds.some(id => {
-        const s = getVisualSlot(id, effectiveItems)
-        return s !== 'Acc' && itemTone(id) === cTone && (cTone === 'red' || cTone === 'olive' || cTone === 'beige')
-      })
-      if (duplicateTone) score -= 18
-
-      // Subtle tie-break for already-owned items only when styling match is close
+      // Close styling tie-break only for already owned garments
       const isOwned = statuses[cand.id] === 'owned'
-      if (isOwned) score += 2.5
+      if (isOwned) score += 2
 
       const reason = reasons[0] ?? `${cand.colour} · ${cand.category}`
       return { item: cand, score, isOwned, reason }

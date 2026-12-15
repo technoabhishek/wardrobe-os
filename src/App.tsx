@@ -525,10 +525,41 @@ export default function App() {
   const partialCount = catalogueData.items.filter(item => statusOf(item.id) === 'partial').length
   const missingCount = catalogueData.items.filter(item => statusOf(item.id) === 'missing').length
 
-  const allOccasions = useMemo(
-    () => Array.from(new Set(outfitData.outfits.flatMap(outfit => outfit.occasion))).sort(),
-    []
+  const availableOccasions = useMemo(
+    () =>
+      Array.from(
+        new Set(
+          outfitData.outfits
+            .filter(outfit => outfitSection === 'all' || outfit.section === outfitSection)
+            .flatMap(outfit => outfit.occasion)
+        )
+      ).sort(),
+    [outfitSection]
   )
+
+  const selectSection = (sec: string) => {
+    setOutfitSection(sec)
+    if (sec !== 'all' && occasion !== 'any') {
+      const valid = outfitData.outfits.some(o => o.section === sec && o.occasion.includes(occasion))
+      if (!valid) setOccasion('any')
+    }
+  }
+
+  const availableTimes = useMemo(() => {
+    const valid = new Set<TimeKey>()
+    for (const o of outfitData.outfits) {
+      if ((outfitSection === 'all' || o.section === outfitSection) && (occasion === 'any' || o.occasion.includes(occasion))) {
+        for (const t of o.time) valid.add(t as TimeKey)
+      }
+    }
+    return (
+      [
+        ['morning_day', 'Morning / Day'],
+        ['evening', 'Evening'],
+        ['late_night', 'Late Night'],
+      ] as [TimeKey, string][]
+    ).filter(([key]) => valid.has(key))
+  }, [outfitSection, occasion])
 
   const visibleItems = useMemo(
     () =>
@@ -975,14 +1006,14 @@ export default function App() {
           </div>
 
           <div className="chips" style={{ paddingTop: 0, paddingBottom: 8 }}>
-            <button className={outfitSection === 'all' ? 'active' : ''} onClick={() => setOutfitSection('all')}>
+            <button className={outfitSection === 'all' ? 'active' : ''} onClick={() => selectSection('all')}>
               All
             </button>
             {outfitSections.map(sec => (
               <button
                 key={sec}
                 className={outfitSection === sec ? 'active' : ''}
-                onClick={() => setOutfitSection(sec)}
+                onClick={() => selectSection(sec)}
               >
                 {sec}
               </button>
@@ -990,9 +1021,20 @@ export default function App() {
           </div>
 
           <div className="quick-filters">
-            <select aria-label="Occasion" value={occasion} onChange={event => setOccasion(event.target.value)}>
+            <select
+              aria-label="Occasion"
+              value={occasion}
+              onChange={event => {
+                const nextOcc = event.target.value
+                setOccasion(nextOcc)
+                if (nextOcc === 'Nightlife / DJ' && timeOfDay === 'morning_day') setTimeOfDay('any')
+                if ((nextOcc === 'Corporate / Office' || nextOcc === 'Smart Casual') && timeOfDay === 'late_night') {
+                  setTimeOfDay('any')
+                }
+              }}
+            >
               <option value="any">Occasion: All</option>
-              {allOccasions.map(value => (
+              {availableOccasions.map(value => (
                 <option value={value} key={value}>
                   {value}
                 </option>
@@ -1028,9 +1070,11 @@ export default function App() {
                 Time
                 <select value={timeOfDay} onChange={event => setTimeOfDay(event.target.value as TimeKey)}>
                   <option value="any">Any time</option>
-                  <option value="morning_day">Morning / Day</option>
-                  <option value="evening">Evening</option>
-                  <option value="late_night">Late Night</option>
+                  {availableTimes.map(([val, label]) => (
+                    <option value={val} key={val}>
+                      {label}
+                    </option>
+                  ))}
                 </select>
               </label>
 
