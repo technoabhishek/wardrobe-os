@@ -90,7 +90,8 @@
         "bombay_shirts"
       ],
       "group": "Formal & Business Tops",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "TOP-002",
@@ -131,7 +132,8 @@
         "bombay_shirts"
       ],
       "group": "Formal & Business Tops",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "TOP-003",
@@ -169,7 +171,8 @@
         "bombay_shirts"
       ],
       "group": "Formal & Business Tops",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "TOP-013",
@@ -211,7 +214,8 @@
         "bombay_shirts"
       ],
       "group": "Formal & Business Tops",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "TOP-014",
@@ -252,7 +256,8 @@
         "bombay_shirts"
       ],
       "group": "Formal & Business Tops",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "CAS-001",
@@ -294,7 +299,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "winter"
+      "season": "winter",
+      "everyday": true
     },
     {
       "id": "CAS-002",
@@ -335,7 +341,8 @@
         "uniqlo"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "CAS-003",
@@ -378,7 +385,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "CAS-004",
@@ -412,7 +420,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "CAS-006",
@@ -455,7 +464,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "winter"
+      "season": "winter",
+      "everyday": true
     },
     {
       "id": "TOP-004",
@@ -495,7 +505,8 @@
         "uniqlo"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "TOP-005",
@@ -535,7 +546,8 @@
         "uniqlo"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "TOP-006",
@@ -577,7 +589,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "summer_normal"
+      "season": "summer_normal",
+      "everyday": false
     },
     {
       "id": "TOP-007",
@@ -616,7 +629,8 @@
         "uniqlo"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "summer_normal"
+      "season": "summer_normal",
+      "everyday": false
     },
     {
       "id": "TOP-008",
@@ -657,7 +671,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "summer_normal"
+      "season": "summer_normal",
+      "everyday": false
     },
     {
       "id": "TOP-009",
@@ -696,7 +711,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "TOP-010",
@@ -736,7 +752,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "TOP-011",
@@ -776,7 +793,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "TOP-012",
@@ -815,7 +833,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "TOP-015",
@@ -857,7 +876,8 @@
         "uniqlo"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "summer_normal"
+      "season": "summer_normal",
+      "everyday": false
     },
     {
       "id": "TOP-016",
@@ -898,7 +918,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "TOP-017",
@@ -941,7 +962,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "TOP-018",
@@ -984,7 +1006,8 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "TOP-019",
@@ -1026,7 +1049,160 @@
         "marks_spencer"
       ],
       "group": "Smart Casual & Everyday",
-      "season": "summer_normal"
+      "season": "summer_normal",
+      "everyday": false
+    },
+    {
+      "id": "TOP-020",
+      "category": "long-sleeve tee",
+      "group": "Smart Casual & Everyday",
+      "season": "winter",
+      "everyday": true,
+      "name": "Ecru heavyweight long-sleeve tee",
+      "colour": "ecru",
+      "alternatives": [
+        "off-white"
+      ],
+      "fit": "tee_regular",
+      "fabric": "100% cotton jersey or waffle knit, 220 gsm",
+      "qty": 1,
+      "visual": "marks_spencer",
+      "style": "Everyday cool/winter base & solo layer\u2014more warmth than a short-sleeve tee under overshirts, hoodies and jackets.",
+      "occasions": [
+        "casual",
+        "classes",
+        "winter",
+        "cool",
+        "travel"
+      ],
+      "brands": [
+        "Uniqlo",
+        "M&S",
+        "Muji"
+      ],
+      "price": "1200-2800",
+      "priority": 1,
+      "compatible": [
+        "BOT-004",
+        "BOT-005",
+        "BOT-006",
+        "BOT-009",
+        "BOT-014",
+        "CAS-003",
+        "CAS-007",
+        "CAS-008",
+        "LAY-002",
+        "LAY-009",
+        "LAY-011",
+        "LAY-012",
+        "LAY-013",
+        "LAY-014",
+        "SHO-003",
+        "SHO-007",
+        "CAS-005"
+      ],
+      "avoid": "thin translucent thermal tops worn solo",
+      "sources": [
+        "phase1",
+        "marks_spencer"
+      ]
+    },
+    {
+      "id": "TOP-021",
+      "category": "T-shirt",
+      "group": "Smart Casual & Everyday",
+      "season": "all_season",
+      "everyday": true,
+      "name": "Olive heavyweight crew-neck tee",
+      "colour": "olive",
+      "alternatives": [
+        "sage"
+      ],
+      "fit": "tee_regular",
+      "fabric": "100% cotton, 180-240 gsm",
+      "qty": 1,
+      "visual": "marks_spencer",
+      "style": "Versatile year-round casual rotation with black/mid-blue/indigo jeans, stone chinos, and navy shorts.",
+      "occasions": [
+        "casual",
+        "classes",
+        "summer",
+        "travel"
+      ],
+      "brands": [
+        "Uniqlo",
+        "M&S",
+        "The Souled Store Supima"
+      ],
+      "price": "800-2000",
+      "priority": 1,
+      "compatible": [
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "BOT-011",
+        "BOT-014",
+        "CAS-003",
+        "CAS-008",
+        "LAY-009",
+        "LAY-013",
+        "SHO-003",
+        "CAS-005"
+      ],
+      "avoid": "neon green or thin clingy jersey",
+      "sources": [
+        "phase1",
+        "marks_spencer"
+      ]
+    },
+    {
+      "id": "TOP-022",
+      "category": "camp-collar shirt",
+      "group": "Smart Casual & Everyday",
+      "season": "summer_normal",
+      "everyday": true,
+      "name": "Off-white linen-cotton short-sleeve shirt",
+      "colour": "off-white",
+      "alternatives": [
+        "ecru",
+        "sand"
+      ],
+      "fit": "regular relaxed; hem at mid-fly",
+      "fabric": "linen-cotton blend, 130-160 gsm",
+      "qty": 1,
+      "visual": "uniqlo",
+      "style": "Everyday summer casual upgrade over a plain tee\u2014airy for hot afternoons with chinos, jeans, drawstring trousers or shorts.",
+      "occasions": [
+        "summer",
+        "casual",
+        "date",
+        "travel",
+        "weekend"
+      ],
+      "brands": [
+        "Uniqlo",
+        "M&S",
+        "Fabindia"
+      ],
+      "price": "1800-3500",
+      "priority": 1,
+      "compatible": [
+        "BOT-004",
+        "BOT-005",
+        "BOT-006",
+        "BOT-008",
+        "BOT-010",
+        "BOT-012",
+        "BOT-014",
+        "CAS-008",
+        "SHO-002",
+        "SHO-003"
+      ],
+      "avoid": "loud resort prints or boxy oversized cut",
+      "sources": [
+        "phase1",
+        "uniqlo"
+      ]
     },
     {
       "id": "BOT-001",
@@ -1067,7 +1243,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "BOT-002",
@@ -1108,7 +1285,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "BOT-003",
@@ -1149,7 +1327,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "BOT-004",
@@ -1191,7 +1370,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "BOT-005",
@@ -1233,7 +1413,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "BOT-006",
@@ -1275,7 +1456,8 @@
         "levis"
       ],
       "group": "Bottoms & Shorts",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "BOT-007",
@@ -1316,7 +1498,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "summer_normal"
+      "season": "summer_normal",
+      "everyday": false
     },
     {
       "id": "BOT-008",
@@ -1355,7 +1538,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "summer_normal"
+      "season": "summer_normal",
+      "everyday": false
     },
     {
       "id": "BOT-009",
@@ -1394,7 +1578,8 @@
         "levis"
       ],
       "group": "Bottoms & Shorts",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "BOT-010",
@@ -1431,7 +1616,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "summer_normal"
+      "season": "summer_normal",
+      "everyday": false
     },
     {
       "id": "BOT-011",
@@ -1472,7 +1658,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "summer_normal"
+      "season": "summer_normal",
+      "everyday": false
     },
     {
       "id": "BOT-012",
@@ -1519,7 +1706,8 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "BOT-013",
@@ -1563,7 +1751,167 @@
         "marks_spencer"
       ],
       "group": "Bottoms & Shorts",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
+    },
+    {
+      "id": "BOT-014",
+      "category": "jean",
+      "group": "Bottoms & Shorts",
+      "season": "all_season",
+      "everyday": true,
+      "name": "Mid-blue classic straight jean",
+      "colour": "mid blue",
+      "alternatives": [
+        "classic indigo"
+      ],
+      "fit": "trouser_straight",
+      "fabric": "100% cotton or 1% stretch denim, 12-13 oz",
+      "qty": 1,
+      "visual": "levis",
+      "style": "Year-round everyday workhorse: pairs with white puffers, red sweaters, black tees, white sneakers and Jordan 1 Lows.",
+      "occasions": [
+        "casual",
+        "classes",
+        "travel",
+        "winter",
+        "summer"
+      ],
+      "brands": [
+        "Levi's",
+        "Uniqlo",
+        "M&S"
+      ],
+      "price": "2500-5500",
+      "priority": 1,
+      "compatible": [
+        "TOP-004",
+        "TOP-010",
+        "TOP-011",
+        "TOP-017",
+        "TOP-018",
+        "TOP-020",
+        "TOP-021",
+        "TOP-022",
+        "CAS-001",
+        "CAS-006",
+        "CAS-007",
+        "LAY-011",
+        "LAY-012",
+        "LAY-013",
+        "LAY-016",
+        "LAY-017",
+        "SHO-003",
+        "SHO-007",
+        "CAS-005"
+      ],
+      "avoid": "heavy ripped/distressed fading or skinny calves",
+      "sources": [
+        "phase1",
+        "levis"
+      ]
+    },
+    {
+      "id": "CAS-008",
+      "category": "casual trouser",
+      "group": "Bottoms & Shorts",
+      "season": "all_season",
+      "everyday": true,
+      "name": "Navy relaxed drawstring trouser",
+      "colour": "navy",
+      "alternatives": [
+        "dark slate"
+      ],
+      "fit": "summer_relaxed",
+      "fabric": "breathable cotton twill or cotton-linen",
+      "qty": 1,
+      "visual": "marks_spencer",
+      "style": "Everyday relaxed casual trouser for classes, summer evenings, flights and errands\u2014cooler than denim in heat.",
+      "occasions": [
+        "casual",
+        "classes",
+        "summer",
+        "travel",
+        "errands"
+      ],
+      "brands": [
+        "Uniqlo",
+        "M&S",
+        "Rare Rabbit"
+      ],
+      "price": "2000-4200",
+      "priority": 1,
+      "compatible": [
+        "TOP-004",
+        "TOP-010",
+        "TOP-017",
+        "TOP-020",
+        "TOP-021",
+        "TOP-022",
+        "CAS-001",
+        "SHO-003",
+        "CAS-005"
+      ],
+      "avoid": "cuffed jogger ankles or thin pyjama fabric",
+      "sources": [
+        "phase1",
+        "marks_spencer"
+      ]
+    },
+    {
+      "id": "CAS-007",
+      "category": "casual hoodie",
+      "group": "Layers & Outerwear",
+      "season": "winter",
+      "everyday": true,
+      "name": "Charcoal full-zip casual hoodie",
+      "colour": "charcoal",
+      "alternatives": [
+        "heather grey",
+        "black"
+      ],
+      "fit": "layer_clean",
+      "fabric": "100% cotton or cotton-poly French terry, 300-360 gsm",
+      "qty": 1,
+      "visual": "marks_spencer",
+      "style": "Everyday winter/cool casual layer over tees\u2014easy to zip on/off for classes, flights and walks, and fits under the Garcia puffer.",
+      "occasions": [
+        "winter",
+        "cool",
+        "classes",
+        "casual",
+        "travel"
+      ],
+      "brands": [
+        "Uniqlo",
+        "M&S",
+        "H&M"
+      ],
+      "price": "2000-4500",
+      "priority": 1,
+      "compatible": [
+        "TOP-010",
+        "TOP-011",
+        "TOP-017",
+        "TOP-018",
+        "TOP-020",
+        "TOP-021",
+        "BOT-004",
+        "BOT-006",
+        "BOT-009",
+        "BOT-014",
+        "CAS-003",
+        "CAS-008",
+        "LAY-011",
+        "SHO-003",
+        "SHO-007",
+        "CAS-005"
+      ],
+      "avoid": "huge chest logos or sloppy oversized drop shoulders",
+      "sources": [
+        "phase1",
+        "marks_spencer"
+      ]
     },
     {
       "id": "LAY-001",
@@ -1608,7 +1956,8 @@
         "blazer_visual"
       ],
       "group": "Layers & Outerwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "LAY-002",
@@ -1651,7 +2000,8 @@
         "marks_spencer"
       ],
       "group": "Layers & Outerwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "LAY-003",
@@ -1692,7 +2042,8 @@
         "marks_spencer"
       ],
       "group": "Layers & Outerwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "LAY-004",
@@ -1735,7 +2086,8 @@
         "marks_spencer"
       ],
       "group": "Layers & Outerwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "LAY-005",
@@ -1778,7 +2130,8 @@
         "decathlon"
       ],
       "group": "Layers & Outerwear",
-      "season": "rainy"
+      "season": "rainy",
+      "everyday": false
     },
     {
       "id": "LAY-006",
@@ -1818,7 +2171,8 @@
         "phase1"
       ],
       "group": "Layers & Outerwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "LAY-007",
@@ -1862,7 +2216,8 @@
         "marks_spencer"
       ],
       "group": "Layers & Outerwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "LAY-008",
@@ -1905,7 +2260,8 @@
         "phase1"
       ],
       "group": "Layers & Outerwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "LAY-009",
@@ -1951,7 +2307,8 @@
         "marks_spencer"
       ],
       "group": "Layers & Outerwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "LAY-010",
@@ -1992,7 +2349,8 @@
         "phase1"
       ],
       "group": "Layers & Outerwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "LAY-011",
@@ -2040,7 +2398,8 @@
       "avoid": "pairing with pure stark-white trousers",
       "sources": [
         "phase1"
-      ]
+      ],
+      "everyday": false
     },
     {
       "id": "LAY-012",
@@ -2084,7 +2443,8 @@
       "avoid": "pairing with bright patterned trousers or another red top",
       "sources": [
         "phase1"
-      ]
+      ],
+      "everyday": false
     },
     {
       "id": "LAY-013",
@@ -2128,7 +2488,8 @@
       "avoid": "formal suit boardrooms",
       "sources": [
         "decathlon"
-      ]
+      ],
+      "everyday": false
     },
     {
       "id": "LAY-014",
@@ -2173,7 +2534,8 @@
       "avoid": "matching exact same-shade beige trousers",
       "sources": [
         "decathlon"
-      ]
+      ],
+      "everyday": false
     },
     {
       "id": "LAY-015",
@@ -2219,7 +2581,8 @@
       "avoid": "wearing alone as an outer tee",
       "sources": [
         "phase1"
-      ]
+      ],
+      "everyday": false
     },
     {
       "id": "LAY-016",
@@ -2265,7 +2628,8 @@
       "avoid": "pairing simultaneously with the red Monte Carlo jacket",
       "sources": [
         "phase1"
-      ]
+      ],
+      "everyday": false
     },
     {
       "id": "LAY-017",
@@ -2316,7 +2680,8 @@
       "avoid": "high-neck collars peeking over collared shirts",
       "sources": [
         "phase1"
-      ]
+      ],
+      "everyday": false
     },
     {
       "id": "CAS-005",
@@ -2358,7 +2723,8 @@
         "phase1"
       ],
       "group": "Footwear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "SHO-001",
@@ -2399,7 +2765,8 @@
         "phase1"
       ],
       "group": "Footwear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "SHO-002",
@@ -2443,7 +2810,8 @@
         "phase1"
       ],
       "group": "Footwear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "SHO-003",
@@ -2485,7 +2853,8 @@
         "phase1"
       ],
       "group": "Footwear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": true
     },
     {
       "id": "SHO-004",
@@ -2523,7 +2892,8 @@
         "phase1"
       ],
       "group": "Footwear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "SHO-005",
@@ -2562,7 +2932,8 @@
         "ethnic_visual"
       ],
       "group": "Footwear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "SHO-006",
@@ -2606,7 +2977,8 @@
         "phase1"
       ],
       "group": "Footwear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "SHO-007",
@@ -2661,7 +3033,8 @@
       "avoid": "formal suits, corporate client pitches, or loud competing prints",
       "sources": [
         "phase1"
-      ]
+      ],
+      "everyday": false
     },
     {
       "id": "GYM-001",
@@ -2697,7 +3070,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "GYM-002",
@@ -2730,7 +3104,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "GYM-003",
@@ -2765,7 +3140,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "GYM-004",
@@ -2803,7 +3179,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "GYM-005",
@@ -2840,7 +3217,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "GYM-006",
@@ -2877,7 +3255,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "GYM-007",
@@ -2913,7 +3292,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "GYM-008",
@@ -2948,7 +3328,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "GYM-009",
@@ -2984,7 +3365,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "GYM-010",
@@ -3025,7 +3407,8 @@
         "decathlon"
       ],
       "group": "Gym & Activewear",
-      "season": "winter"
+      "season": "winter",
+      "everyday": false
     },
     {
       "id": "ETH-001",
@@ -3064,7 +3447,8 @@
         "ethnic_visual"
       ],
       "group": "Indian Ethnic",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "ETH-002",
@@ -3102,7 +3486,8 @@
         "ethnic_visual"
       ],
       "group": "Indian Ethnic",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "ETH-003",
@@ -3138,7 +3523,8 @@
         "ethnic_visual"
       ],
       "group": "Indian Ethnic",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "ETH-004",
@@ -3178,7 +3564,8 @@
         "ethnic_visual"
       ],
       "group": "Indian Ethnic",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "ETH-005",
@@ -3218,7 +3605,8 @@
         "ethnic_visual"
       ],
       "group": "Indian Ethnic",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "ETH-006",
@@ -3258,7 +3646,8 @@
         "ethnic_visual"
       ],
       "group": "Indian Ethnic",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "ACC-001",
@@ -3293,7 +3682,8 @@
         "phase1"
       ],
       "group": "Accessories",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "ACC-002",
@@ -3332,7 +3722,8 @@
         "phase1"
       ],
       "group": "Accessories",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "ACC-003",
@@ -3371,7 +3762,8 @@
         "phase1"
       ],
       "group": "Accessories",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     },
     {
       "id": "ACC-004",
@@ -3408,7 +3800,8 @@
         "phase1"
       ],
       "group": "Accessories",
-      "season": "all_season"
+      "season": "all_season",
+      "everyday": false
     }
   ],
   "implementation_notes": {

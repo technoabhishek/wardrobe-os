@@ -7,7 +7,7 @@ type Status = 'owned' | 'missing' | 'partial' | 'not_interested'
 type Screen = 'home' | 'wardrobe' | 'outfits' | 'buy'
 type Readiness = 'all' | 'ready' | 'almost'
 type TimeKey = 'any' | 'morning_day' | 'evening' | 'late_night'
-type SeasonFilter = 'all' | 'winter' | 'all_season' | 'summer_normal' | 'rainy'
+type SeasonFilter = 'all' | 'everyday' | 'winter' | 'all_season' | 'summer_normal' | 'rainy'
 
 const itemMap = new Map<string, Item>(catalogueData.items.map(item => [item.id, item]))
 const fitProfiles = catalogueData.fit_profiles as Record<string, string>
@@ -60,6 +60,9 @@ const ITEM_HEX: Record<string, string> = {
   'TOP-017': '#9fa2a4',
   'TOP-018': '#223148',
   'TOP-019': '#4b362b',
+  'TOP-020': '#e8e0d0',
+  'TOP-021': '#5e6844',
+  'TOP-022': '#eae4d6',
   'BOT-001': '#3d4042',
   'BOT-002': '#1f2c40',
   'BOT-003': '#85888a',
@@ -73,6 +76,7 @@ const ITEM_HEX: Record<string, string> = {
   'BOT-011': '#d2c7b3',
   'BOT-012': '#223046',
   'BOT-013': '#99744d',
+  'BOT-014': '#4a6a92',
   'LAY-001': '#1f2d42',
   'LAY-002': '#5d6742',
   'LAY-003': '#3f4244',
@@ -123,6 +127,8 @@ const ITEM_HEX: Record<string, string> = {
   'CAS-004': '#8e949a',
   'CAS-005': '#d6d4ce',
   'CAS-006': '#233148',
+  'CAS-007': '#3e4044',
+  'CAS-008': '#26344a',
 }
 
 function itemSlot(id: string, allItems: string[]): 'Top' | 'Bottom' | 'Shoes' | 'Layer' | 'Acc' {
@@ -137,10 +143,10 @@ function itemSlot(id: string, allItems: string[]): 'Top' | 'Bottom' | 'Shoes' | 
       x.startsWith('TOP-') ||
       ['ETH-001', 'ETH-003', 'ETH-005', 'GYM-001', 'GYM-005', 'GYM-006', 'GYM-007', 'CAS-002', 'CAS-004'].includes(x)
   )
-  if (!hasBaseTop && ['LAY-003', 'LAY-007', 'LAY-016', 'LAY-017', 'LAY-004', 'CAS-001', 'CAS-006'].includes(id)) {
+  if (!hasBaseTop && ['LAY-003', 'LAY-007', 'LAY-016', 'LAY-017', 'LAY-004', 'CAS-001', 'CAS-006', 'CAS-007'].includes(id)) {
     return 'Top'
   }
-  if (id.startsWith('BOT-') || ['ETH-002', 'GYM-002', 'GYM-003', 'GYM-008', 'GYM-009', 'CAS-003'].includes(id)) {
+  if (id.startsWith('BOT-') || ['ETH-002', 'GYM-002', 'GYM-003', 'GYM-008', 'GYM-009', 'CAS-003', 'CAS-008'].includes(id)) {
     return 'Bottom'
   }
   if (id.startsWith('SHO-') || ['GYM-004', 'CAS-005'].includes(id)) {
@@ -194,20 +200,9 @@ function fitDescription(fitKey: string) {
   return fitProfiles[fitKey] ?? fitKey
 }
 
-function weatherMatches(weather: string, filter: string) {
+function weatherMatches(tempBand: string, filter: string) {
   if (filter === 'any') return true
-  const value = weather.toLowerCase()
-  if (filter === 'rain') return value.includes('rain') || value.includes('monsoon')
-  const range = value.match(/(-?\d+)-(-?\d+)/)
-  if (!range) return filter === 'normal' && (value.includes('variable') || value.includes('any'))
-  const min = Number(range[1])
-  const max = Number(range[2])
-  if (filter === 'extreme') return min <= 4 || max <= 13
-  if (filter === 'cold') return min <= 10 && max <= 20
-  if (filter === 'cool') return min <= 16 && max <= 26
-  if (filter === 'normal') return min <= 22 && max >= 20 && !value.includes('rain')
-  if (filter === 'summer') return max >= 26 && !value.includes('rain')
-  return true
+  return tempBand === filter
 }
 
 type TopColourKey =
@@ -257,10 +252,14 @@ const ITEM_TOP_COLOUR: Record<string, TopColourKey> = {
   'TOP-017': 'grey',
   'TOP-018': 'navy',
   'TOP-019': 'brown',
+  'TOP-020': 'white',
+  'TOP-021': 'olive',
+  'TOP-022': 'white',
   'CAS-001': 'grey',
   'CAS-002': 'navy',
   'CAS-004': 'grey',
   'CAS-006': 'navy',
+  'CAS-007': 'charcoal_black',
   'ETH-001': 'white',
   'ETH-003': 'navy',
   'ETH-005': 'olive',
@@ -364,7 +363,7 @@ export default function App() {
           outfit =>
             (outfitSection === 'all' || outfit.section === outfitSection) &&
             (occasion === 'any' || outfit.occasion.includes(occasion)) &&
-            weatherMatches(outfit.weather, weather) &&
+            weatherMatches(outfit.tempBand, weather) &&
             (timeOfDay === 'any' || outfit.time.includes(timeOfDay)) &&
             topColourMatches(outfit.items, topColour) &&
             (selectedId === 'all' || outfit.items.includes(selectedId))
@@ -413,7 +412,8 @@ export default function App() {
             !isOwned(item.id) &&
             statuses[item.id] !== 'not_interested' &&
             (buyGroup === 'all' || item.group === buyGroup) &&
-            (buySeason === 'all' || item.season === buySeason)
+            (buySeason === 'all' ||
+              (buySeason === 'everyday' ? Boolean(item.everyday) : item.season === buySeason))
         )
         .map(item => {
           const outfits = outfitData.outfits.filter(outfit => outfit.items.includes(item.id))
@@ -426,11 +426,12 @@ export default function App() {
               : item.season === 'summer_normal'
               ? 30
               : -45
+          const everydayBonus = item.everyday ? 35 : 0
           return {
             item,
             coverage: outfits.length,
             completes,
-            score: completes * 120 + outfits.length * 12 - item.priority * 8 + seasonBonus,
+            score: completes * 120 + outfits.length * 12 - item.priority * 8 + seasonBonus + everydayBonus,
           }
         })
         .sort((a, b) => b.score - a.score || b.coverage - a.coverage || a.item.priority - b.item.priority)
@@ -797,8 +798,8 @@ export default function App() {
                 <option value="extreme">Extremely cold (&lt; 5°C / freezing)</option>
                 <option value="cold">Cold (5–15°C)</option>
                 <option value="cool">Cool (15–22°C)</option>
-                <option value="normal">Normal / Pleasant (20–28°C)</option>
-                <option value="summer">Summer / Warm (26–38°C)</option>
+                <option value="normal">Normal / Pleasant (22–28°C)</option>
+                <option value="summer">Summer / Warm (28–38°C)</option>
                 <option value="rain">Rainy / Monsoon</option>
               </select>
             </label>
@@ -960,7 +961,8 @@ export default function App() {
           <div className="chips" style={{ paddingBottom: 4 }}>
             {(
               [
-                ['all', 'All seasons'],
+                ['all', 'All priorities'],
+                ['everyday', 'Everyday casual'],
                 ['winter', '1. Winter'],
                 ['all_season', 'Core basics'],
                 ['summer_normal', '2. Summer & Normal'],

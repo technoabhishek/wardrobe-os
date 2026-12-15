@@ -14,7 +14,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -25,7 +25,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-002",
@@ -40,7 +41,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "15-30C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -50,7 +51,8 @@
       "section": "Formal & Work",
       "time": [
         "morning_day"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-003",
@@ -65,7 +67,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "8-20C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -75,7 +77,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-004",
@@ -90,7 +93,7 @@
         "Smart Casual",
         "Campus / Classes"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -101,7 +104,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-005",
@@ -116,7 +120,7 @@
         "Date / Dinner",
         "Casual / Everyday"
       ],
-      "weather": "12-22C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi"
       ],
@@ -126,7 +130,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-006",
@@ -140,7 +145,7 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "18-30C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -150,7 +155,8 @@
       "section": "Dates & Nightlife",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-007",
@@ -164,7 +170,7 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "24-33C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai"
       ],
@@ -173,7 +179,8 @@
       "section": "Dates & Nightlife",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-008",
@@ -187,7 +194,7 @@
       "occasion": [
         "Travel / Commute"
       ],
-      "weather": "variable / AC",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -199,7 +206,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-009",
@@ -213,7 +221,7 @@
       "occasion": [
         "Travel / Commute"
       ],
-      "weather": "rain, 22-32C",
+      "weather": "Rain / monsoon",
       "cities": [
         "Mumbai",
         "Delhi"
@@ -225,7 +233,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "rain"
     },
     {
       "id": "OUT-010",
@@ -242,7 +251,7 @@
         "Campus / Classes",
         "Smart Casual"
       ],
-      "weather": "16-28C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -253,7 +262,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-011",
@@ -267,7 +277,7 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "10-25C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -278,7 +288,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-012",
@@ -293,7 +304,7 @@
         "Nightlife / DJ",
         "Date / Dinner"
       ],
-      "weather": "16-30C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -304,7 +315,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-013",
@@ -318,7 +330,7 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "26-35C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai"
       ],
@@ -329,7 +341,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-014",
@@ -344,7 +357,7 @@
       "occasion": [
         "Casual / Everyday"
       ],
-      "weather": "7-16C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -354,7 +367,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-015",
@@ -368,7 +382,7 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "18-30C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -378,7 +392,8 @@
       "section": "Indian Ethnic",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-016",
@@ -392,7 +407,7 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -402,7 +417,8 @@
       "section": "Indian Ethnic",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-017",
@@ -416,7 +432,7 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "12-26C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -427,7 +443,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-018",
@@ -440,7 +457,7 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "any",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -451,7 +468,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-019",
@@ -466,7 +484,7 @@
         "Campus / Classes",
         "Casual / Everyday"
       ],
-      "weather": "10-22C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi"
       ],
@@ -476,7 +494,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-020",
@@ -492,7 +511,7 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "12-24C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -504,7 +523,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-021",
@@ -516,7 +536,7 @@
       "occasion": [
         "Casual / Everyday"
       ],
-      "weather": "any",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -527,7 +547,8 @@
       "time": [
         "morning_day",
         "late_night"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-022",
@@ -543,7 +564,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "16-28C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -554,7 +575,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-023",
@@ -569,7 +591,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "16-28C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -580,7 +602,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-024",
@@ -595,7 +618,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "20-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -606,7 +629,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-025",
@@ -621,7 +645,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "12-26C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -631,7 +655,8 @@
       "section": "Formal & Work",
       "time": [
         "morning_day"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-026",
@@ -646,7 +671,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "12-24C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -657,7 +682,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-027",
@@ -673,7 +699,7 @@
         "Corporate / Office",
         "Travel / Commute"
       ],
-      "weather": "rain, 22-32C",
+      "weather": "Rain / monsoon",
       "cities": [
         "Mumbai",
         "Delhi"
@@ -684,7 +710,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "rain"
     },
     {
       "id": "OUT-028",
@@ -700,7 +727,7 @@
         "Corporate / Office",
         "Smart Casual"
       ],
-      "weather": "20-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -711,7 +738,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-029",
@@ -728,7 +756,7 @@
         "Smart Casual",
         "Campus / Classes"
       ],
-      "weather": "18-30C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -739,7 +767,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-030",
@@ -754,7 +783,7 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "10-20C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -763,7 +792,8 @@
       "section": "Cold & Winter",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-031",
@@ -778,7 +808,7 @@
         "Campus / Classes",
         "Smart Casual"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -789,7 +819,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-032",
@@ -805,7 +836,7 @@
         "Smart Casual",
         "Travel / Commute"
       ],
-      "weather": "20-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -817,7 +848,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-033",
@@ -833,7 +865,7 @@
         "Date / Dinner",
         "Campus / Classes"
       ],
-      "weather": "12-22C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -844,7 +876,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-034",
@@ -859,7 +892,7 @@
         "Date / Dinner",
         "Travel / Commute"
       ],
-      "weather": "24-35C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai"
       ],
@@ -868,7 +901,8 @@
       "section": "Summer & Travel",
       "time": [
         "morning_day"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-035",
@@ -882,7 +916,7 @@
         "Travel / Commute",
         "Casual / Everyday"
       ],
-      "weather": "24-35C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai",
         "Delhi"
@@ -894,7 +928,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-036",
@@ -908,7 +943,7 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "24-33C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai"
       ],
@@ -917,7 +952,8 @@
       "section": "Dates & Nightlife",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-037",
@@ -930,7 +966,7 @@
       "occasion": [
         "Casual / Everyday"
       ],
-      "weather": "26-35C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai"
       ],
@@ -939,7 +975,8 @@
       "section": "Summer & Travel",
       "time": [
         "morning_day"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-038",
@@ -954,7 +991,7 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "8-20C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -964,7 +1001,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-039",
@@ -979,7 +1017,7 @@
         "Date / Dinner",
         "Nightlife / DJ"
       ],
-      "weather": "20-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Mumbai",
         "Delhi"
@@ -990,7 +1028,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-040",
@@ -1006,7 +1045,7 @@
         "Campus / Classes",
         "Travel / Commute"
       ],
-      "weather": "7-16C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1017,7 +1056,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-041",
@@ -1031,7 +1071,7 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1041,7 +1081,8 @@
       "section": "Indian Ethnic",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-042",
@@ -1056,7 +1097,7 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "5-15C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi"
       ],
@@ -1066,7 +1107,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-043",
@@ -1082,7 +1124,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "5-15C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1092,7 +1134,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-044",
@@ -1108,7 +1151,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "5-16C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1117,7 +1160,8 @@
       "section": "Cold & Winter",
       "time": [
         "morning_day"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-045",
@@ -1133,7 +1177,7 @@
         "Campus / Classes",
         "Travel / Commute"
       ],
-      "weather": "4-14C, wind/cold",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1144,7 +1188,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-046",
@@ -1160,7 +1205,7 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "6-15C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1169,7 +1214,8 @@
       "section": "Cold & Winter",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-047",
@@ -1185,7 +1231,7 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "5-14C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1195,7 +1241,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-048",
@@ -1210,7 +1257,7 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "7-16C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi"
       ],
@@ -1220,7 +1267,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-049",
@@ -1235,7 +1283,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "15-28C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1245,7 +1293,8 @@
       "section": "Formal & Work",
       "time": [
         "morning_day"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-050",
@@ -1261,7 +1310,7 @@
         "Corporate / Office",
         "Date / Dinner"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1272,7 +1321,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-051",
@@ -1288,7 +1338,7 @@
         "Corporate / Office",
         "Date / Dinner"
       ],
-      "weather": "16-28C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1299,7 +1349,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-052",
@@ -1314,7 +1365,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1325,7 +1376,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-053",
@@ -1342,7 +1394,7 @@
         "Smart Casual",
         "Campus / Classes"
       ],
-      "weather": "16-28C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1353,7 +1405,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-054",
@@ -1368,7 +1421,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "8-20C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1378,7 +1431,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-055",
@@ -1394,7 +1448,7 @@
         "Smart Casual",
         "Campus / Classes"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1405,7 +1459,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-056",
@@ -1421,7 +1476,7 @@
         "Date / Dinner",
         "Travel / Commute"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1433,7 +1488,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-057",
@@ -1448,7 +1504,7 @@
         "Smart Casual",
         "Campus / Classes"
       ],
-      "weather": "20-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1458,7 +1514,8 @@
       "section": "Smart Casual & Campus",
       "time": [
         "morning_day"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-058",
@@ -1473,7 +1530,7 @@
         "Smart Casual",
         "Travel / Commute"
       ],
-      "weather": "20-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1485,7 +1542,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-059",
@@ -1501,7 +1559,7 @@
         "Campus / Classes",
         "Travel / Commute"
       ],
-      "weather": "12-24C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1513,7 +1571,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-060",
@@ -1529,7 +1588,7 @@
         "Nightlife / DJ",
         "Campus / Classes"
       ],
-      "weather": "12-24C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1541,7 +1600,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-061",
@@ -1557,7 +1617,7 @@
         "Campus / Classes",
         "Travel / Commute"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1569,7 +1629,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-062",
@@ -1584,7 +1645,7 @@
         "Campus / Classes",
         "Casual / Everyday"
       ],
-      "weather": "10-22C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1593,7 +1654,8 @@
       "section": "Cold & Winter",
       "time": [
         "morning_day"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-063",
@@ -1609,7 +1671,7 @@
         "Travel / Commute",
         "Casual / Everyday"
       ],
-      "weather": "10-22C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi"
       ],
@@ -1620,7 +1682,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-064",
@@ -1636,7 +1699,7 @@
         "Campus / Classes",
         "Travel / Commute"
       ],
-      "weather": "4-14C, wind/cold",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1647,7 +1710,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-065",
@@ -1664,7 +1728,7 @@
         "Date / Dinner",
         "Smart Casual"
       ],
-      "weather": "5-15C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1674,7 +1738,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-066",
@@ -1690,7 +1755,7 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "4-13C, wind/cold",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1700,7 +1765,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-067",
@@ -1715,7 +1781,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "5-15C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -1725,7 +1791,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-068",
@@ -1739,7 +1806,7 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "24-35C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai"
       ],
@@ -1748,7 +1815,8 @@
       "section": "Dates & Nightlife",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-069",
@@ -1762,7 +1830,7 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "26-35C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai"
       ],
@@ -1773,7 +1841,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-070",
@@ -1786,7 +1855,7 @@
       "occasion": [
         "Casual / Everyday"
       ],
-      "weather": "26-35C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai"
       ],
@@ -1796,7 +1865,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-071",
@@ -1810,7 +1880,7 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "22-33C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "cities": [
         "Mumbai",
         "Delhi"
@@ -1820,7 +1890,8 @@
       "section": "Dates & Nightlife",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "summer"
     },
     {
       "id": "OUT-072",
@@ -1836,7 +1907,7 @@
         "Date / Dinner",
         "Smart Casual"
       ],
-      "weather": "18-30C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1847,7 +1918,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-073",
@@ -1863,7 +1935,7 @@
         "Nightlife / DJ",
         "Date / Dinner"
       ],
-      "weather": "12-26C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1874,7 +1946,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-074",
@@ -1888,7 +1961,7 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "18-33C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1899,7 +1972,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-075",
@@ -1914,7 +1988,7 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "16-30C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1924,7 +1998,8 @@
       "section": "Indian Ethnic",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-076",
@@ -1937,7 +2012,7 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "18-36C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1948,7 +2023,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-077",
@@ -1961,7 +2037,7 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "18-36C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1972,7 +2048,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-078",
@@ -1985,7 +2062,7 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "18-36C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -1996,7 +2073,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-079",
@@ -2009,7 +2087,7 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "18-36C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "cities": [
         "Delhi",
         "Mumbai"
@@ -2020,7 +2098,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "normal"
     },
     {
       "id": "OUT-080",
@@ -2034,7 +2113,7 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "5-18C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "cities": [
         "Delhi"
       ],
@@ -2044,7 +2123,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cool"
     },
     {
       "id": "OUT-081",
@@ -2060,7 +2140,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "3-13C, cold wave",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -2070,7 +2150,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-082",
@@ -2086,7 +2167,7 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "3-12C, cold wave",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -2096,7 +2177,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-083",
@@ -2114,7 +2196,7 @@
         "Corporate / Office",
         "Smart Casual"
       ],
-      "weather": "3-12C, cold wave",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -2124,7 +2206,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-084",
@@ -2140,7 +2223,7 @@
       "occasion": [
         "Campus / Classes"
       ],
-      "weather": "2-12C, cold wave",
+      "weather": "-5 to 4\u00b0C, freezing",
       "cities": [
         "Delhi"
       ],
@@ -2149,7 +2232,8 @@
       "notes": "Ecru tee + grey sweatshirt + quilted liner vest + olive overshirt handles early 4C fog and peels down by afternoon.",
       "time": [
         "morning_day"
-      ]
+      ],
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-085",
@@ -2166,7 +2250,7 @@
         "Travel / Commute",
         "Campus / Classes"
       ],
-      "weather": "2-12C, wind/cold",
+      "weather": "-5 to 4\u00b0C, freezing",
       "cities": [
         "Delhi"
       ],
@@ -2177,7 +2261,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-086",
@@ -2194,7 +2279,7 @@
         "Campus / Classes",
         "Casual / Everyday"
       ],
-      "weather": "3-12C, cold wave",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -2204,7 +2289,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-087",
@@ -2221,7 +2307,7 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "3-13C, cold wave",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -2230,7 +2316,8 @@
       "notes": "Heavyweight ecru tee + navy cardigan + quilted vest + dark overshirt with warm tobacco chinos and loafers.",
       "time": [
         "evening"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-088",
@@ -2247,7 +2334,7 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "2-12C, cold wave",
+      "weather": "-5 to 4\u00b0C, freezing",
       "cities": [
         "Delhi"
       ],
@@ -2257,7 +2344,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-089",
@@ -2273,7 +2361,7 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "2-12C, cold wave",
+      "weather": "-5 to 4\u00b0C, freezing",
       "cities": [
         "Delhi"
       ],
@@ -2283,7 +2371,8 @@
       "time": [
         "morning_day",
         "evening"
-      ]
+      ],
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-090",
@@ -2299,7 +2388,7 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "4-13C, cold wave",
+      "weather": "5 to 15\u00b0C, cold",
       "cities": [
         "Delhi"
       ],
@@ -2309,7 +2398,8 @@
       "time": [
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "cold"
     },
     {
       "id": "OUT-091",
@@ -2326,7 +2416,7 @@
         "Travel / Commute",
         "Casual / Everyday"
       ],
-      "weather": "2-12C, cold wave",
+      "weather": "-5 to 4\u00b0C, freezing",
       "cities": [
         "Delhi"
       ],
@@ -2337,7 +2427,8 @@
         "morning_day",
         "evening",
         "late_night"
-      ]
+      ],
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-092",
@@ -2354,14 +2445,15 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "-5-8C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Your exact extreme-cold stack: thermal body warmer + dark-beige high-neck + Decathlon black inner + Garcia off-white -5\u00b0C puffer."
+      "notes": "Your exact extreme-cold stack: thermal body warmer + dark-beige high-neck + Decathlon black inner + Garcia off-white -5\u00b0C puffer.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-093",
@@ -2378,13 +2470,14 @@
         "Campus / Classes",
         "Casual / Everyday"
       ],
-      "weather": "-5-8C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Thermal body warmer + red round-neck sweater + black Decathlon inner + Garcia white -5\u00b0C puffer over black jeans."
+      "notes": "Thermal body warmer + red round-neck sweater + black Decathlon inner + Garcia white -5\u00b0C puffer over black jeans.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-094",
@@ -2401,13 +2494,14 @@
         "Travel / Commute",
         "Casual / Everyday"
       ],
-      "weather": "-4-10C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Charcoal tee over thermal + beige Decathlon inner + Garcia white puffer keeps tones crisp and neutral."
+      "notes": "Charcoal tee over thermal + beige Decathlon inner + Garcia white puffer keeps tones crisp and neutral.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-095",
@@ -2425,13 +2519,14 @@
         "Casual / Everyday",
         "Date / Dinner"
       ],
-      "weather": "-2-10C, cold wave",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Dark-beige high-neck + thermal + black Decathlon inner under your red Monte Carlo jacket and black jeans."
+      "notes": "Dark-beige high-neck + thermal + black Decathlon inner under your red Monte Carlo jacket and black jeans.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-096",
@@ -2448,13 +2543,14 @@
         "Campus / Classes",
         "Casual / Everyday"
       ],
-      "weather": "4-14C, cold",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Monte Carlo red/white jacket over beige Decathlon inner, ecru tee, dark-indigo jeans and white sneakers."
+      "notes": "Monte Carlo red/white jacket over beige Decathlon inner, ecru tee, dark-indigo jeans and white sneakers.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-097",
@@ -2471,13 +2567,14 @@
         "Corporate / Office",
         "Date / Dinner"
       ],
-      "weather": "5-15C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Thermal body warmer under dark-beige high-neck sweater + unstructured navy blazer + charcoal trousers."
+      "notes": "Thermal body warmer under dark-beige high-neck sweater + unstructured navy blazer + charcoal trousers.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-098",
@@ -2493,13 +2590,14 @@
         "Corporate / Office",
         "Date / Dinner"
       ],
-      "weather": "5-15C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Modern minimalist tailoring: thermal + dark-beige high-neck replacing shirt and tie inside your charcoal suit."
+      "notes": "Modern minimalist tailoring: thermal + dark-beige high-neck replacing shirt and tie inside your charcoal suit.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-099",
@@ -2515,13 +2613,14 @@
         "Date / Dinner",
         "Corporate / Office"
       ],
-      "weather": "5-15C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Warm camel/dark-beige turtleneck against navy tropical wool and dark-brown loafers."
+      "notes": "Warm camel/dark-beige turtleneck against navy tropical wool and dark-brown loafers.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-100",
@@ -2537,12 +2636,13 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "6-16C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day"
       ],
       "section": "Cold & Winter",
-      "notes": "White poplin collar peeking over your red round-neck sweater with navy tailored trousers and brown derbies."
+      "notes": "White poplin collar peeking over your red round-neck sweater with navy tailored trousers and brown derbies.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-101",
@@ -2558,13 +2658,14 @@
         "Campus / Classes",
         "Date / Dinner"
       ],
-      "weather": "6-16C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Classic preppy contrast: red round-neck sweater over white Oxford and stone chinos."
+      "notes": "Classic preppy contrast: red round-neck sweater over white Oxford and stone chinos.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-102",
@@ -2581,13 +2682,14 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "-4-9C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Heavyweight sweatshirt + thermal under the Garcia -5\u00b0C white puffer with charcoal drawstring trousers."
+      "notes": "Heavyweight sweatshirt + thermal under the Garcia -5\u00b0C white puffer with charcoal drawstring trousers.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-103",
@@ -2603,13 +2705,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "-3-10C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Peel the Garcia puffer and Decathlon inner jacket at the gym locker."
+      "notes": "Peel the Garcia puffer and Decathlon inner jacket at the gym locker.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-104",
@@ -2624,13 +2727,14 @@
         "Casual / Everyday",
         "Campus / Classes"
       ],
-      "weather": "8-18C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Wear your beige Decathlon inner jacket as a clean lightweight outer layer on mild winter days."
+      "notes": "Wear your beige Decathlon inner jacket as a clean lightweight outer layer on mild winter days.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-105",
@@ -2644,13 +2748,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "8-18C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Sleek monochrome dark layering with your black Decathlon jacket and Chelsea boots."
+      "notes": "Sleek monochrome dark layering with your black Decathlon jacket and Chelsea boots.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-106",
@@ -2665,13 +2770,14 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "4-14C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Red round-neck sweater over thermal with black Decathlon jacket outdoors and loafers indoors."
+      "notes": "Red round-neck sweater over thermal with black Decathlon jacket outdoors and loafers indoors.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-107",
@@ -2687,13 +2793,14 @@
         "Casual / Everyday",
         "Date / Dinner"
       ],
-      "weather": "6-16C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Earth-tone winter combo: dark-beige high-neck + olive twill overshirt + stone chinos."
+      "notes": "Earth-tone winter combo: dark-beige high-neck + olive twill overshirt + stone chinos.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-108",
@@ -2707,12 +2814,13 @@
       "occasion": [
         "Campus / Classes"
       ],
-      "weather": "8-18C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Crisp white Oxford collar under your red Monte Carlo jacket with tailored navy chinos."
+      "notes": "Crisp white Oxford collar under your red Monte Carlo jacket with tailored navy chinos.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-109",
@@ -2726,12 +2834,13 @@
       "occasion": [
         "Campus / Classes"
       ],
-      "weather": "rain, 22-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Dark navy chinos and shell hide splashes; pack dry socks."
+      "notes": "Dark navy chinos and shell hide splashes; pack dry socks.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-110",
@@ -2746,12 +2855,13 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "rain, 22-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Rubber-soled black derbies handle wet office entryways better than suede."
+      "notes": "Rubber-soled black derbies handle wet office entryways better than suede.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-111",
@@ -2765,12 +2875,13 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "rain, 22-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Peel off the rain shell at the restaurant; dark charcoal wool dries quickly."
+      "notes": "Peel off the rain shell at the restaurant; dark charcoal wool dries quickly.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-112",
@@ -2784,13 +2895,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "rain, 20-29C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Black Chelsea boots with rubber lug soles and rain shell keep water out."
+      "notes": "Black Chelsea boots with rubber lug soles and rain shell keep water out.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-113",
@@ -2804,14 +2916,15 @@
       "occasion": [
         "Travel / Commute"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Quick-drying stretch woven drawstring trousers plus packable shell."
+      "notes": "Quick-drying stretch woven drawstring trousers plus packable shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-114",
@@ -2825,13 +2938,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "rain, 20-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Keep training shoes and quick-dry gear protected under the shell."
+      "notes": "Keep training shoes and quick-dry gear protected under the shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-115",
@@ -2847,13 +2961,14 @@
         "Corporate / Office",
         "Date / Dinner"
       ],
-      "weather": "18-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Formal & Work",
-      "notes": "Soft pale pink and deep navy is one of menswear's cleanest office pairings."
+      "notes": "Soft pale pink and deep navy is one of menswear's cleanest office pairings.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-116",
@@ -2869,13 +2984,14 @@
         "Corporate / Office",
         "Wedding / Ethnic"
       ],
-      "weather": "15-28C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Formal & Work",
-      "notes": "Refined daytime wedding or client lunch look under a navy wool suit."
+      "notes": "Refined daytime wedding or client lunch look under a navy wool suit.",
+      "tempBand": "cool"
     },
     {
       "id": "OUT-117",
@@ -2890,13 +3006,14 @@
         "Corporate / Office",
         "Date / Dinner"
       ],
-      "weather": "15-28C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Formal & Work",
-      "notes": "Skip the tie for an approachable senior-finance feel."
+      "notes": "Skip the tie for an approachable senior-finance feel.",
+      "tempBand": "cool"
     },
     {
       "id": "OUT-118",
@@ -2911,12 +3028,13 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "12-22C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "time": [
         "morning_day"
       ],
       "section": "Formal & Work",
-      "notes": "Pale pink collar framing a fine navy merino crewneck."
+      "notes": "Pale pink collar framing a fine navy merino crewneck.",
+      "tempBand": "cool"
     },
     {
       "id": "OUT-119",
@@ -2931,13 +3049,14 @@
         "Smart Casual",
         "Date / Dinner"
       ],
-      "weather": "22-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Light, breathable warm-weather date or Friday office look."
+      "notes": "Light, breathable warm-weather date or Friday office look.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-120",
@@ -2953,13 +3072,14 @@
         "Date / Dinner",
         "Smart Casual"
       ],
-      "weather": "20-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Deep brown + navy looks rich and effortless at night."
+      "notes": "Deep brown + navy looks rich and effortless at night.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-121",
@@ -2975,12 +3095,13 @@
         "Date / Dinner",
         "Corporate / Office"
       ],
-      "weather": "15-26C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "time": [
         "evening"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Softens a tailored blazer for evening drinks or dinner dates."
+      "notes": "Softens a tailored blazer for evening drinks or dinner dates.",
+      "tempBand": "cool"
     },
     {
       "id": "OUT-122",
@@ -2995,13 +3116,14 @@
         "Casual / Everyday",
         "Date / Dinner"
       ],
-      "weather": "22-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Tonal warm-earth outfit anchored by crisp white leather sneakers."
+      "notes": "Tonal warm-earth outfit anchored by crisp white leather sneakers.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-123",
@@ -3017,13 +3139,14 @@
         "Smart Casual",
         "Travel / Commute"
       ],
-      "weather": "20-32C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Brown and olive form a natural muted palette with zero harsh contrast."
+      "notes": "Brown and olive form a natural muted palette with zero harsh contrast.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-124",
@@ -3038,13 +3161,14 @@
         "Nightlife / DJ",
         "Date / Dinner"
       ],
-      "weather": "14-26C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Subtle dark-on-dark evening styling without relying on a black tee."
+      "notes": "Subtle dark-on-dark evening styling without relying on a black tee.",
+      "tempBand": "cool"
     },
     {
       "id": "OUT-125",
@@ -3059,13 +3183,14 @@
         "Date / Dinner",
         "Travel / Commute"
       ],
-      "weather": "24-35C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Summer & Travel",
-      "notes": "Rich olive linen over relaxed navy linen-cotton trousers."
+      "notes": "Rich olive linen over relaxed navy linen-cotton trousers.",
+      "tempBand": "summer"
     },
     {
       "id": "OUT-126",
@@ -3080,13 +3205,14 @@
         "Smart Casual",
         "Travel / Commute"
       ],
-      "weather": "22-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Earthy olive and warm tobacco chinos dressed up with loafers."
+      "notes": "Earthy olive and warm tobacco chinos dressed up with loafers.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-127",
@@ -3100,13 +3226,14 @@
         "Casual / Everyday",
         "Campus / Classes"
       ],
-      "weather": "20-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Clean weekend polo and dark denim staple."
+      "notes": "Clean weekend polo and dark denim staple.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-128",
@@ -3122,13 +3249,14 @@
         "Campus / Classes",
         "Date / Dinner"
       ],
-      "weather": "12-22C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Ecru tee collar peeking under your red round-neck sweater with dark jeans."
+      "notes": "Ecru tee collar peeking under your red round-neck sweater with dark jeans.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-129",
@@ -3143,13 +3271,14 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "10-20C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Easy travel/errand outfit built around your red Monte Carlo jacket."
+      "notes": "Easy travel/errand outfit built around your red Monte Carlo jacket.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-130",
@@ -3166,12 +3295,13 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "-2-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day"
       ],
       "section": "Cold & Winter",
-      "notes": "Thermal body warmer hidden under crisp white poplin, merino cardigan and charcoal wool suit."
+      "notes": "Thermal body warmer hidden under crisp white poplin, merino cardigan and charcoal wool suit.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-131",
@@ -3188,13 +3318,14 @@
         "Corporate / Office",
         "Smart Casual"
       ],
-      "weather": "-4-10C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Dark-beige high-neck inside charcoal suit, wearing your Garcia -5\u00b0C puffer on the cold commute."
+      "notes": "Dark-beige high-neck inside charcoal suit, wearing your Garcia -5\u00b0C puffer on the cold commute.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-132",
@@ -3212,12 +3343,13 @@
         "Corporate / Office",
         "Smart Casual"
       ],
-      "weather": "0-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day"
       ],
       "section": "Cold & Winter",
-      "notes": "Light-blue collar over your red round-neck sweater and charcoal trousers under a navy blazer."
+      "notes": "Light-blue collar over your red round-neck sweater and charcoal trousers under a navy blazer.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-133",
@@ -3234,12 +3366,13 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "1-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day"
       ],
       "section": "Cold & Winter",
-      "notes": "4-layer formal insulation that stays tailored indoors."
+      "notes": "4-layer formal insulation that stays tailored indoors.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-134",
@@ -3257,13 +3390,14 @@
         "Smart Casual",
         "Campus / Classes"
       ],
-      "weather": "-4-11C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "White Oxford + navy merino cardigan + stone chinos + loafers, topped with your Garcia white -5\u00b0C puffer."
+      "notes": "White Oxford + navy merino cardigan + stone chinos + loafers, topped with your Garcia white -5\u00b0C puffer.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-135",
@@ -3281,13 +3415,14 @@
         "Smart Casual",
         "Date / Dinner"
       ],
-      "weather": "0-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Dark-beige turtleneck + Decathlon black inner + navy blazer + dark jeans and brown loafers."
+      "notes": "Dark-beige turtleneck + Decathlon black inner + navy blazer + dark jeans and brown loafers.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-136",
@@ -3305,12 +3440,13 @@
         "Smart Casual",
         "Campus / Classes"
       ],
-      "weather": "-3-10C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day"
       ],
       "section": "Cold & Winter",
-      "notes": "Your red sweater over white Oxford and olive chinos with black Decathlon inner and Garcia puffer."
+      "notes": "Your red sweater over white Oxford and olive chinos with black Decathlon inner and Garcia puffer.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-137",
@@ -3328,13 +3464,14 @@
         "Smart Casual",
         "Date / Dinner"
       ],
-      "weather": "1-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Thermal + navy knit polo + beige Decathlon inner under navy blazer with tobacco chinos."
+      "notes": "Thermal + navy knit polo + beige Decathlon inner under navy blazer with tobacco chinos.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-138",
@@ -3351,13 +3488,14 @@
         "Smart Casual",
         "Corporate / Office"
       ],
-      "weather": "2-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Clean tailored charcoal trousers dressed down slightly with red round-neck sweater and black inner jacket."
+      "notes": "Clean tailored charcoal trousers dressed down slightly with red round-neck sweater and black inner jacket.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-139",
@@ -3374,13 +3512,14 @@
         "Campus / Classes",
         "Casual / Everyday"
       ],
-      "weather": "-2-11C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Ecru tee + thermal + grey French-terry sweatshirt + red Monte Carlo outer jacket."
+      "notes": "Ecru tee + thermal + grey French-terry sweatshirt + red Monte Carlo outer jacket.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-140",
@@ -3398,12 +3537,13 @@
         "Campus / Classes",
         "Travel / Commute"
       ],
-      "weather": "-5-9C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day"
       ],
       "section": "Cold & Winter",
-      "notes": "Navy tee + navy sweatshirt + beige inner + Garcia -5\u00b0C puffer with tobacco chinos."
+      "notes": "Navy tee + navy sweatshirt + beige inner + Garcia -5\u00b0C puffer with tobacco chinos.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-141",
@@ -3420,13 +3560,14 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "-3-11C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Sharp camel turtleneck + charcoal wool trousers outdoors under your off-white Garcia puffer."
+      "notes": "Sharp camel turtleneck + charcoal wool trousers outdoors under your off-white Garcia puffer.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-142",
@@ -3443,13 +3584,14 @@
         "Date / Dinner",
         "Nightlife / DJ"
       ],
-      "weather": "0-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Warm red knit against charcoal wool trousers and black Chelsea boots."
+      "notes": "Warm red knit against charcoal wool trousers and black Chelsea boots.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-143",
@@ -3466,12 +3608,13 @@
       "occasion": [
         "Date / Dinner"
       ],
-      "weather": "-2-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Warm tonal browns + beige Decathlon inner + off-white Garcia puffer."
+      "notes": "Warm tonal browns + beige Decathlon inner + off-white Garcia puffer.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-144",
@@ -3488,13 +3631,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "-4-10C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "All-black inner base for the booth with Garcia white puffer for freezing 2am walks home."
+      "notes": "All-black inner base for the booth with Garcia white puffer for freezing 2am walks home.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-145",
@@ -3510,13 +3654,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "0-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Black tee + thermal + beige Decathlon inner + red Monte Carlo jacket with Chelsea boots."
+      "notes": "Black tee + thermal + beige Decathlon inner + red Monte Carlo jacket with Chelsea boots.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-146",
@@ -3533,13 +3678,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "-4-10C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Warm 4-layer dark booth base + Garcia off-white outer shield."
+      "notes": "Warm 4-layer dark booth base + Garcia off-white outer shield.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-147",
@@ -3555,13 +3701,14 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "-2-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Indian Ethnic",
-      "notes": "Thermal body warmer hidden under ivory kurta + navy Nehru jacket; keep Garcia puffer for open-air transit."
+      "notes": "Thermal body warmer hidden under ivory kurta + navy Nehru jacket; keep Garcia puffer for open-air transit.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-148",
@@ -3577,13 +3724,14 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "2-13C, cold wave",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Indian Ethnic",
-      "notes": "Invisible thermal + slim beige Decathlon inner layered cleanly under the stone Nehru jacket."
+      "notes": "Invisible thermal + slim beige Decathlon inner layered cleanly under the stone Nehru jacket.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-149",
@@ -3599,13 +3747,14 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "4-15C, cold",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Indian Ethnic",
-      "notes": "Deep olive kurta + dark navy Nehru jacket with hidden thermal body warmer."
+      "notes": "Deep olive kurta + dark navy Nehru jacket with hidden thermal body warmer.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-150",
@@ -3621,13 +3770,14 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "4-15C, cold",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Indian Ethnic",
-      "notes": "Thermal + dark-olive quilted liner hidden under navy Nehru jacket with tan juttis."
+      "notes": "Thermal + dark-olive quilted liner hidden under navy Nehru jacket with tan juttis.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-151",
@@ -3644,13 +3794,14 @@
         "Wedding / Ethnic",
         "Corporate / Office"
       ],
-      "weather": "2-14C, cold",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Indian Ethnic",
-      "notes": "Winter wedding reception tailoring: camel turtleneck under navy suit with dark-brown derbies."
+      "notes": "Winter wedding reception tailoring: camel turtleneck under navy suit with dark-brown derbies.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-152",
@@ -3666,13 +3817,14 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "-2-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Indian Ethnic",
-      "notes": "Thermal + quilted vest under kurta/outer white puffer for freezing late-night Baraat/outdoors."
+      "notes": "Thermal + quilted vest under kurta/outer white puffer for freezing late-night Baraat/outdoors.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-153",
@@ -3687,13 +3839,14 @@
       "occasion": [
         "Wedding / Ethnic"
       ],
-      "weather": "12-24C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Indian Ethnic",
-      "notes": "Soft tonal ivory and stone-beige ethnic look for pleasant cool weather."
+      "notes": "Soft tonal ivory and stone-beige ethnic look for pleasant cool weather.",
+      "tempBand": "cool"
     },
     {
       "id": "OUT-154",
@@ -3709,12 +3862,13 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "-4-10C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day"
       ],
       "section": "Gym & Lounge",
-      "notes": "Warm commute to the gym; strip off puffer and Decathlon inner once warmed up."
+      "notes": "Warm commute to the gym; strip off puffer and Decathlon inner once warmed up.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-155",
@@ -3730,13 +3884,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "-2-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Gym & Lounge",
-      "notes": "Grey training tee + thermal + zip track jacket + Monte Carlo red outer jacket."
+      "notes": "Grey training tee + thermal + zip track jacket + Monte Carlo red outer jacket.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-156",
@@ -3752,12 +3907,13 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "-3-10C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day"
       ],
       "section": "Gym & Lounge",
-      "notes": "High-visibility white Garcia puffer over beige Decathlon inner for foggy cold mornings."
+      "notes": "High-visibility white Garcia puffer over beige Decathlon inner for foggy cold mornings.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-157",
@@ -3773,13 +3929,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "0-12C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Gym & Lounge",
-      "notes": "Breathable athletic base + sweatshirt + zip track jacket."
+      "notes": "Breathable athletic base + sweatshirt + zip track jacket.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-158",
@@ -3795,13 +3952,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "1-13C, cold",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Gym & Lounge",
-      "notes": "All-dark Decathlon inner + track jacket warmup combo."
+      "notes": "All-dark Decathlon inner + track jacket warmup combo.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-159",
@@ -3815,13 +3973,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "12-22C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Gym & Lounge",
-      "notes": "Lightweight zip track jacket over navy quick-dry tee."
+      "notes": "Lightweight zip track jacket over navy quick-dry tee.",
+      "tempBand": "cool"
     },
     {
       "id": "OUT-160",
@@ -3834,13 +3993,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "18-36C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Gym & Lounge",
-      "notes": "Everyday breathable black and navy gym rotation."
+      "notes": "Everyday breathable black and navy gym rotation.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-161",
@@ -3856,13 +4016,14 @@
         "Smart Casual",
         "Date / Dinner"
       ],
-      "weather": "12-22C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Crisp Oxford + red round-neck sweater + brown loafers."
+      "notes": "Crisp Oxford + red round-neck sweater + brown loafers.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-162",
@@ -3878,13 +4039,14 @@
         "Smart Casual",
         "Date / Dinner"
       ],
-      "weather": "12-22C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Dark-beige turtleneck tucked cleanly into olive chinos."
+      "notes": "Dark-beige turtleneck tucked cleanly into olive chinos.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-163",
@@ -3899,13 +4061,14 @@
         "Nightlife / DJ",
         "Date / Dinner"
       ],
-      "weather": "22-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Breathable Tencel-linen camp-collar shirt with sleek black jeans."
+      "notes": "Breathable Tencel-linen camp-collar shirt with sleek black jeans.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-164",
@@ -3919,13 +4082,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "24-36C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Movement-friendly heavyweight black tee and stretch charcoal trousers for hot clubs."
+      "notes": "Movement-friendly heavyweight black tee and stretch charcoal trousers for hot clubs.",
+      "tempBand": "summer"
     },
     {
       "id": "OUT-165",
@@ -3939,13 +4103,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "22-35C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Deep navy tee + jet-black straight jeans + crisp white leather sneakers."
+      "notes": "Deep navy tee + jet-black straight jeans + crisp white leather sneakers.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-166",
@@ -3961,13 +4126,14 @@
         "Nightlife / DJ",
         "Date / Dinner"
       ],
-      "weather": "22-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Open-knit brown polo stays airy while looking sharp at night."
+      "notes": "Open-knit brown polo stays airy while looking sharp at night.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-167",
@@ -3982,12 +4148,13 @@
         "Smart Casual",
         "Campus / Classes"
       ],
-      "weather": "rain, 20-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Roll Oxford sleeves; olive chinos hide water splashes cleanly."
+      "notes": "Roll Oxford sleeves; olive chinos hide water splashes cleanly.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-168",
@@ -4003,12 +4170,13 @@
         "Corporate / Office",
         "Travel / Commute"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Full wet-weather corporate armor with rubber-soled black derbies."
+      "notes": "Full wet-weather corporate armor with rubber-soled black derbies.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-169",
@@ -4023,12 +4191,13 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Mid-grey wool dries fast; dark-brown rubber-soled derbies."
+      "notes": "Mid-grey wool dries fast; dark-brown rubber-soled derbies.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-170",
@@ -4044,13 +4213,14 @@
         "Date / Dinner",
         "Travel / Commute"
       ],
-      "weather": "rain, 22-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Tonal navy rain look that transitions straight from wet commute to casual dinner."
+      "notes": "Tonal navy rain look that transitions straight from wet commute to casual dinner.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-171",
@@ -4066,13 +4236,14 @@
         "Campus / Classes",
         "Travel / Commute"
       ],
-      "weather": "rain, 20-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Everyday monsoon errand and class setup."
+      "notes": "Everyday monsoon errand and class setup.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-172",
@@ -4088,13 +4259,14 @@
         "Date / Dinner",
         "Nightlife / DJ"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Chelsea boots keep ankles dry on rainy nights out."
+      "notes": "Chelsea boots keep ankles dry on rainy nights out.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-173",
@@ -4108,13 +4280,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "rain, 22-34C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Quick-dry tee and shorts dry within minutes if caught in a downpour."
+      "notes": "Quick-dry tee and shorts dry within minutes if caught in a downpour.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-174",
@@ -4131,13 +4304,14 @@
         "Smart Casual",
         "Date / Dinner"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Light pink lifts gloomy monsoon days under the navy rain shell."
+      "notes": "Light pink lifts gloomy monsoon days under the navy rain shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-175",
@@ -4150,13 +4324,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "20-38C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Gym & Lounge",
-      "notes": "Lightweight olive quick-dry tee and black 6-inch shorts."
+      "notes": "Lightweight olive quick-dry tee and black 6-inch shorts.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-176",
@@ -4169,13 +4344,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "20-38C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Gym & Lounge",
-      "notes": "Cool heather-grey quick-dry tee paired with charcoal training shorts."
+      "notes": "Cool heather-grey quick-dry tee paired with charcoal training shorts.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-177",
@@ -4191,12 +4367,13 @@
         "Corporate / Office",
         "Smart Casual"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Micro-check shirt and dark navy trousers resist water marks on rainy office days."
+      "notes": "Micro-check shirt and dark navy trousers resist water marks on rainy office days.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-178",
@@ -4211,12 +4388,13 @@
       "occasion": [
         "Corporate / Office"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Fine hairline stripes and dark charcoal trousers under the packable rain shell."
+      "notes": "Fine hairline stripes and dark charcoal trousers under the packable rain shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-179",
@@ -4232,13 +4410,14 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "rain, 20-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Dark navy tee and olive chinos with easy walking sneakers and rain shell."
+      "notes": "Dark navy tee and olive chinos with easy walking sneakers and rain shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-180",
@@ -4253,13 +4432,14 @@
         "Campus / Classes",
         "Casual / Everyday"
       ],
-      "weather": "rain, 20-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Simple wipe-clean leather sneakers and dark-indigo denim."
+      "notes": "Simple wipe-clean leather sneakers and dark-indigo denim.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-181",
@@ -4276,13 +4456,14 @@
         "Campus / Classes",
         "Date / Dinner"
       ],
-      "weather": "rain, 20-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Breathable Oxford shirt and dark navy chinos stay crisp indoors after rain."
+      "notes": "Breathable Oxford shirt and dark navy chinos stay crisp indoors after rain.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-182",
@@ -4298,13 +4479,14 @@
         "Smart Casual",
         "Date / Dinner"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Espresso brown + charcoal looks sharp for monsoon evening dinners."
+      "notes": "Espresso brown + charcoal looks sharp for monsoon evening dinners.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-183",
@@ -4320,13 +4502,14 @@
         "Campus / Classes",
         "Travel / Commute"
       ],
-      "weather": "rain, 20-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Fast-drying stretch woven trousers for errands or travel in rain."
+      "notes": "Fast-drying stretch woven trousers for errands or travel in rain.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-184",
@@ -4340,12 +4523,13 @@
       "occasion": [
         "Casual / Everyday"
       ],
-      "weather": "rain, 24-34C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Warm tropical downpour setup\u2014shorts keep hems out of puddles."
+      "notes": "Warm tropical downpour setup\u2014shorts keep hems out of puddles.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-185",
@@ -4361,12 +4545,13 @@
         "Date / Dinner",
         "Corporate / Office"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Clean formal-smart date outfit shielded by the navy shell."
+      "notes": "Clean formal-smart date outfit shielded by the navy shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-186",
@@ -4381,13 +4566,14 @@
         "Casual / Everyday",
         "Smart Casual"
       ],
-      "weather": "rain, 20-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Clean casual weekend look under the lightweight shell."
+      "notes": "Clean casual weekend look under the lightweight shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-187",
@@ -4401,13 +4587,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "rain, 20-34C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Navy quick-dry top and black shorts under the waterproof shell."
+      "notes": "Navy quick-dry top and black shorts under the waterproof shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-188",
@@ -4421,13 +4608,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "rain, 20-34C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Grey quick-dry tee + navy shorts with rain shell."
+      "notes": "Grey quick-dry tee + navy shorts with rain shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-189",
@@ -4441,13 +4629,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "rain, 20-34C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Dark monochrome gym walk in the rain."
+      "notes": "Dark monochrome gym walk in the rain.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-190",
@@ -4461,13 +4650,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "rain, 20-34C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Olive quick-dry tee + black shorts under rain shell."
+      "notes": "Olive quick-dry tee + black shorts under rain shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-191",
@@ -4481,13 +4671,14 @@
       "occasion": [
         "Gym / Running"
       ],
-      "weather": "rain, 20-34C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Navy quick-dry tee + charcoal shorts under rain shell."
+      "notes": "Navy quick-dry tee + charcoal shorts under rain shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-192",
@@ -4502,14 +4693,15 @@
         "Casual / Everyday",
         "Nightlife / DJ"
       ],
-      "weather": "rain, 20-32C",
+      "weather": "Rain / monsoon",
       "time": [
         "morning_day",
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Dark monochrome rain casual setup."
+      "notes": "Dark monochrome rain casual setup.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-193",
@@ -4523,13 +4715,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Navy tee + black jeans + rubber-soled Chelsea boots."
+      "notes": "Navy tee + black jeans + rubber-soled Chelsea boots.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-194",
@@ -4543,13 +4736,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Heather-grey tee + black jeans under the packable rain shell."
+      "notes": "Heather-grey tee + black jeans under the packable rain shell.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-195",
@@ -4564,13 +4758,14 @@
         "Nightlife / DJ",
         "Date / Dinner"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Deep brown knit polo with black jeans and weather-safe boots."
+      "notes": "Deep brown knit polo with black jeans and weather-safe boots.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-196",
@@ -4584,13 +4779,14 @@
       "occasion": [
         "Nightlife / DJ"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Smart-dark evening look with Chelsea boots for rainy streets."
+      "notes": "Smart-dark evening look with Chelsea boots for rainy streets.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-197",
@@ -4605,13 +4801,14 @@
         "Nightlife / DJ",
         "Casual / Everyday"
       ],
-      "weather": "rain, 20-30C",
+      "weather": "Rain / monsoon",
       "time": [
         "evening",
         "late_night"
       ],
       "section": "Rainy / Monsoon",
-      "notes": "Contrast ecru tee under rain shell with olive chinos."
+      "notes": "Contrast ecru tee under rain shell with olive chinos.",
+      "tempBand": "rain"
     },
     {
       "id": "OUT-198",
@@ -4621,22 +4818,23 @@
         "BOT-009",
         "SHO-007",
         "LAY-015",
-        "LAY-013",
-        "LAY-011"
+        "LAY-011",
+        "LAY-013"
       ],
       "occasion": [
         "Campus / Classes",
         "Casual / Everyday",
         "Nightlife / DJ"
       ],
-      "weather": "-5-8C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Black heavyweight tee + thermal + Decathlon black inner + Garcia white puffer creates clean contrast so the red/black Jordan 1s pop."
+      "notes": "Black heavyweight tee + thermal + Decathlon black inner + Garcia white puffer creates clean contrast so the red/black Jordan 1s pop.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-199",
@@ -4653,13 +4851,14 @@
         "Casual / Everyday",
         "Date / Dinner"
       ],
-      "weather": "2-13C, cold wave",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Red round-neck sweater echoes the Jordan 1 Bred red panels while black jeans and black Decathlon inner keep it grounded."
+      "notes": "Red round-neck sweater echoes the Jordan 1 Bred red panels while black jeans and black Decathlon inner keep it grounded.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-200",
@@ -4676,13 +4875,14 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "-4-10C, freezing",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Warm camel turtleneck + dark-indigo jeans + off-white Garcia puffer with red/black Jordan 1s."
+      "notes": "Warm camel turtleneck + dark-indigo jeans + off-white Garcia puffer with red/black Jordan 1s.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-201",
@@ -4699,14 +4899,15 @@
         "Nightlife / DJ",
         "Campus / Classes"
       ],
-      "weather": "2-14C, cold",
+      "weather": "-5 to 4\u00b0C, freezing",
       "time": [
         "morning_day",
         "evening",
         "late_night"
       ],
       "section": "Cold & Winter",
-      "notes": "Coordinated red & black streetwear stack: black base + red Monte Carlo jacket + Jordan 1 Bred."
+      "notes": "Coordinated red & black streetwear stack: black base + red Monte Carlo jacket + Jordan 1 Bred.",
+      "tempBand": "extreme"
     },
     {
       "id": "OUT-202",
@@ -4723,13 +4924,14 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "6-16C, cold",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Neutral ecru/grey/beige upper layers let the red and black Jordan 1s act as the single focal point."
+      "notes": "Neutral ecru/grey/beige upper layers let the red and black Jordan 1s act as the single focal point.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-203",
@@ -4745,14 +4947,15 @@
         "Campus / Classes",
         "Nightlife / DJ"
       ],
-      "weather": "12-24C, dry",
+      "weather": "15 to 22\u00b0C, cool",
       "time": [
         "morning_day",
         "evening",
         "late_night"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Clean high-contrast ecru tee under matte charcoal overshirt with straight indigo denim over Jordan 1s."
+      "notes": "Clean high-contrast ecru tee under matte charcoal overshirt with straight indigo denim over Jordan 1s.",
+      "tempBand": "cool"
     },
     {
       "id": "OUT-204",
@@ -4767,13 +4970,14 @@
         "Travel / Commute",
         "Campus / Classes"
       ],
-      "weather": "20-34C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Smart Casual & Campus",
-      "notes": "Relaxed straight charcoal drawstring trousers sit cleanly above the low-cut Jordan 1 collar."
+      "notes": "Relaxed straight charcoal drawstring trousers sit cleanly above the low-cut Jordan 1 collar.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-205",
@@ -4788,13 +4992,14 @@
         "Date / Dinner",
         "Campus / Classes"
       ],
-      "weather": "20-35C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Summer & Travel",
-      "notes": "Warm-weather streetwear balance: matte black tee + stone chinos + red/black Jordan 1s."
+      "notes": "Warm-weather streetwear balance: matte black tee + stone chinos + red/black Jordan 1s.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-206",
@@ -4810,14 +5015,15 @@
         "Nightlife / DJ",
         "Date / Dinner"
       ],
-      "weather": "20-35C, dry",
+      "weather": "22 to 28\u00b0C, normal",
       "time": [
         "morning_day",
         "evening",
         "late_night"
       ],
       "section": "Dates & Nightlife",
-      "notes": "Timeless clean trio: heavyweight white/ecru tee, jet-black straight jeans and Jordan 1 Bred."
+      "notes": "Timeless clean trio: heavyweight white/ecru tee, jet-black straight jeans and Jordan 1 Bred.",
+      "tempBand": "normal"
     },
     {
       "id": "OUT-207",
@@ -4833,13 +5039,14 @@
         "Campus / Classes",
         "Casual / Everyday"
       ],
-      "weather": "10-22C, dry",
+      "weather": "5 to 15\u00b0C, cold",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Cold & Winter",
-      "notes": "Easy travel/campus layering with your black Decathlon jacket and Jordan 1s."
+      "notes": "Easy travel/campus layering with your black Decathlon jacket and Jordan 1s.",
+      "tempBand": "cold"
     },
     {
       "id": "OUT-208",
@@ -4853,13 +5060,1995 @@
         "Casual / Everyday",
         "Travel / Commute"
       ],
-      "weather": "25-36C, dry",
+      "weather": "28 to 38\u00b0C, summer",
       "time": [
         "morning_day",
         "evening"
       ],
       "section": "Summer & Travel",
-      "notes": "Low-cut Jordan 1s work cleanly with 6-inch tailored stone shorts and a matte black tee in warm weather."
+      "notes": "Low-cut Jordan 1s work cleanly with 6-inch tailored stone shorts and a matte black tee in warm weather.",
+      "tempBand": "summer"
+    },
+    {
+      "id": "OUT-209",
+      "name": "Extreme cold everyday (ecru long-sleeve + zip hoodie + black inner + Garcia puffer + mid-blue jeans)",
+      "items": [
+        "TOP-020",
+        "BOT-014",
+        "SHO-003",
+        "LAY-015",
+        "CAS-007",
+        "LAY-011",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Thermal + ecru long-sleeve + charcoal zip hoodie + black inner + Garcia -5\u00b0C puffer with mid-blue jeans.",
+      "tempBand": "extreme"
+    },
+    {
+      "id": "OUT-210",
+      "name": "Extreme cold Jordan 1 (olive tee + zip hoodie + Garcia puffer + black jeans)",
+      "items": [
+        "TOP-021",
+        "BOT-009",
+        "SHO-007",
+        "LAY-015",
+        "CAS-007",
+        "LAY-011"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Warm everyday casual winter stack anchored by Jordan 1 Lows.",
+      "tempBand": "extreme"
+    },
+    {
+      "id": "OUT-211",
+      "name": "Cold everyday (ecru long-sleeve + zip hoodie + mid-blue jeans + walking sneaker)",
+      "items": [
+        "TOP-020",
+        "BOT-014",
+        "CAS-005",
+        "CAS-007"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes",
+        "Travel / Commute"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Easy everyday hoodie + long-sleeve + classic blue jeans for normal winter days.",
+      "tempBand": "cold"
+    },
+    {
+      "id": "OUT-212",
+      "name": "Cold everyday (red sweater + mid-blue jeans + white sneaker)",
+      "items": [
+        "LAY-016",
+        "BOT-014",
+        "SHO-003",
+        "LAY-015"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes",
+        "Date / Dinner"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Red round-neck sweater over thermal with classic mid-blue jeans and white sneakers.",
+      "tempBand": "cold"
+    },
+    {
+      "id": "OUT-213",
+      "name": "Cold everyday (dark-beige high-neck + mid-blue jeans + Decathlon black inner)",
+      "items": [
+        "LAY-017",
+        "BOT-014",
+        "SHO-007",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Dark-beige turtleneck + Decathlon black inner + mid-blue straight jeans + Jordan 1 Low.",
+      "tempBand": "cold"
+    },
+    {
+      "id": "OUT-214",
+      "name": "Cold everyday (Monte Carlo red + ecru long-sleeve + charcoal drawstring)",
+      "items": [
+        "TOP-020",
+        "CAS-003",
+        "CAS-005",
+        "LAY-012"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Travel / Commute"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Everyday travel/errands stack with your red Monte Carlo jacket.",
+      "tempBand": "cold"
+    },
+    {
+      "id": "OUT-215",
+      "name": "Cool everyday (ecru long-sleeve + olive chino + white sneaker)",
+      "items": [
+        "TOP-020",
+        "BOT-005",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes",
+        "Smart Casual"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Heavyweight long-sleeve tee worn solo on crisp cool days.",
+      "tempBand": "cool"
+    },
+    {
+      "id": "OUT-216",
+      "name": "Cool everyday (charcoal zip hoodie + black tee + navy drawstring trouser)",
+      "items": [
+        "TOP-011",
+        "CAS-008",
+        "CAS-005",
+        "CAS-007"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Travel / Commute",
+        "Campus / Classes"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Unzipped charcoal hoodie over a black tee with relaxed navy drawstring trousers.",
+      "tempBand": "cool"
+    },
+    {
+      "id": "OUT-217",
+      "name": "Cool everyday (Decathlon beige inner + olive tee + mid-blue jeans)",
+      "items": [
+        "TOP-021",
+        "BOT-014",
+        "SHO-003",
+        "LAY-014"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Light beige Decathlon inner jacket worn open over an olive tee and mid-blue jeans.",
+      "tempBand": "cold"
+    },
+    {
+      "id": "OUT-218",
+      "name": "Normal everyday (olive tee + mid-blue jeans + white sneaker)",
+      "items": [
+        "TOP-021",
+        "BOT-014",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes"
+      ],
+      "weather": "22 to 28\u00b0C, normal",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Effortless everyday casual uniform: olive heavyweight tee + classic blue jeans + white sneakers.",
+      "tempBand": "normal"
+    },
+    {
+      "id": "OUT-219",
+      "name": "Normal everyday (ecru tee + navy drawstring trouser + walking sneaker)",
+      "items": [
+        "TOP-010",
+        "CAS-008",
+        "CAS-005"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Campus / Classes",
+        "Travel / Commute"
+      ],
+      "weather": "22 to 28\u00b0C, normal",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Breathable everyday comfort for classes, coffee and errands.",
+      "tempBand": "normal"
+    },
+    {
+      "id": "OUT-220",
+      "name": "Normal everyday (off-white linen short-sleeve + mid-blue jeans + white sneaker)",
+      "items": [
+        "TOP-022",
+        "BOT-014",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Smart Casual",
+        "Date / Dinner"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Airy off-white short-sleeve camp-collar shirt elevates classic blue jeans.",
+      "tempBand": "summer"
+    },
+    {
+      "id": "OUT-221",
+      "name": "Summer everyday (off-white linen short-sleeve + navy drawstring + loafer)",
+      "items": [
+        "TOP-022",
+        "CAS-008",
+        "SHO-002"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Date / Dinner",
+        "Travel / Commute"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Cool breathable linen-cotton short-sleeve shirt and relaxed navy trousers for peak heat.",
+      "tempBand": "summer"
+    },
+    {
+      "id": "OUT-222",
+      "name": "Summer everyday (off-white linen short-sleeve + olive chino + white sneaker)",
+      "items": [
+        "TOP-022",
+        "BOT-005",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Smart Casual",
+        "Casual / Everyday",
+        "Campus / Classes"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Light off-white top and olive chinos keep summer days breathable.",
+      "tempBand": "summer"
+    },
+    {
+      "id": "OUT-223",
+      "name": "Summer everyday (olive tee + stone shorts + white sneaker)",
+      "items": [
+        "TOP-021",
+        "BOT-011",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Casual / Everyday",
+        "Travel / Commute"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Simple hot-weather everyday casual combo.",
+      "tempBand": "summer"
+    },
+    {
+      "id": "OUT-224",
+      "name": "Summer everyday (heather-grey tee + navy shorts + walking sneaker)",
+      "items": [
+        "TOP-017",
+        "BOT-010",
+        "CAS-005"
+      ],
+      "occasion": [
+        "Casual / Everyday"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "time": [
+        "morning_day"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Comfortable warm-weather errands & weekend walk.",
+      "tempBand": "summer"
+    },
+    {
+      "id": "OUT-225",
+      "name": "Sub-zero formal (white poplin + thermal + red sweater + charcoal suit + black derby)",
+      "items": [
+        "TOP-001",
+        "BOT-001",
+        "SHO-001",
+        "LAY-015",
+        "LAY-006",
+        "LAY-016",
+        "ACC-001"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "tempBand": "extreme",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Tailored for -5 to 4\u00b0C, freezing \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-226",
+      "name": "Normal workday (light-blue poplin + mid-grey trouser + brown derby)",
+      "items": [
+        "TOP-002",
+        "BOT-003",
+        "SHO-006",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "22 to 28\u00b0C, normal",
+      "tempBand": "normal",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Formal & Work",
+      "notes": "Tailored for 22 to 28\u00b0C, normal \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-227",
+      "name": "Hot-day office (white poplin + stone linen trouser + brown loafer)",
+      "items": [
+        "TOP-001",
+        "BOT-007",
+        "SHO-002",
+        "ACC-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-228",
+      "name": "Summer office (light-blue poplin + stone linen trouser + brown loafer)",
+      "items": [
+        "TOP-002",
+        "BOT-007",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-229",
+      "name": "Summer office (pale pink poplin + navy linen trouser + brown loafer)",
+      "items": [
+        "TOP-013",
+        "BOT-008",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-230",
+      "name": "Summer smart office (navy knit polo + stone linen trouser + brown loafer)",
+      "items": [
+        "TOP-008",
+        "BOT-007",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-231",
+      "name": "Summer smart office (espresso knit polo + stone linen trouser + brown loafer)",
+      "items": [
+        "TOP-019",
+        "BOT-007",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-232",
+      "name": "Summer office (ecru linen shirt + navy linen trouser + brown loafer)",
+      "items": [
+        "TOP-006",
+        "BOT-008",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-233",
+      "name": "Summer office (white micro-check + stone linen trouser + brown derby)",
+      "items": [
+        "TOP-014",
+        "BOT-007",
+        "SHO-006",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Corporate / Office"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-234",
+      "name": "Summer campus (off-white linen short-sleeve + stone chino + white sneaker)",
+      "items": [
+        "TOP-022",
+        "BOT-004",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-235",
+      "name": "Summer campus (off-white linen short-sleeve + mid-blue jeans + white sneaker)",
+      "items": [
+        "TOP-022",
+        "BOT-014",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-236",
+      "name": "Summer campus (olive tee + navy shorts + white sneaker)",
+      "items": [
+        "TOP-021",
+        "BOT-010",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-237",
+      "name": "Summer campus (dusty-blue linen + stone shorts + white sneaker)",
+      "items": [
+        "TOP-015",
+        "BOT-011",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-238",
+      "name": "Summer campus (ecru linen + navy shorts + walking sneaker)",
+      "items": [
+        "TOP-006",
+        "BOT-010",
+        "CAS-005"
+      ],
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-239",
+      "name": "Summer campus (olive polo + stone shorts + white sneaker)",
+      "items": [
+        "TOP-016",
+        "BOT-011",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Campus / Classes"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-240",
+      "name": "Cold smart-casual (white Oxford + dark-beige high-neck/cardigan + navy chino + loafer)",
+      "items": [
+        "TOP-004",
+        "BOT-012",
+        "SHO-002",
+        "LAY-004",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-241",
+      "name": "Cold smart-casual (light-blue Oxford + navy merino + stone chino + Decathlon beige inner)",
+      "items": [
+        "TOP-005",
+        "BOT-004",
+        "SHO-002",
+        "LAY-007",
+        "LAY-014"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-242",
+      "name": "Cold smart-casual (pale pink poplin + charcoal merino + navy blazer + tobacco chino)",
+      "items": [
+        "TOP-013",
+        "BOT-013",
+        "SHO-002",
+        "LAY-001",
+        "LAY-003"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-243",
+      "name": "Cool smart-casual (light-blue Oxford + olive overshirt + stone chino + loafer)",
+      "items": [
+        "TOP-005",
+        "BOT-004",
+        "SHO-002",
+        "LAY-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-244",
+      "name": "Cool smart-casual (white Oxford + charcoal merino + navy chino + brown loafer)",
+      "items": [
+        "TOP-004",
+        "BOT-012",
+        "SHO-002",
+        "LAY-003",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-245",
+      "name": "Cool smart-casual (ecru long-sleeve + navy blazer + dark-indigo jeans + loafer)",
+      "items": [
+        "TOP-020",
+        "BOT-006",
+        "SHO-002",
+        "LAY-001",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-246",
+      "name": "Summer smart-casual (ecru linen + stone linen trouser + brown loafer)",
+      "items": [
+        "TOP-006",
+        "BOT-007",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-247",
+      "name": "Summer smart-casual (dusty-blue linen + stone chino + brown loafer)",
+      "items": [
+        "TOP-015",
+        "BOT-004",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-248",
+      "name": "Summer smart-casual (off-white linen short-sleeve + navy chino + brown loafer)",
+      "items": [
+        "TOP-022",
+        "BOT-012",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-249",
+      "name": "Summer smart-casual (olive linen + stone linen trouser + brown loafer)",
+      "items": [
+        "TOP-007",
+        "BOT-007",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-250",
+      "name": "Summer smart-casual (navy knit polo + navy linen trouser + brown loafer)",
+      "items": [
+        "TOP-008",
+        "BOT-008",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Smart Casual"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-251",
+      "name": "Cold nightlife (dark-beige high-neck + black inner + black jeans + Chelsea boot)",
+      "items": [
+        "LAY-017",
+        "BOT-009",
+        "SHO-004",
+        "LAY-013",
+        "ACC-001"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-252",
+      "name": "Cold nightlife (charcoal tee + red sweater + charcoal overshirt + black jeans + Chelsea boot)",
+      "items": [
+        "TOP-011",
+        "BOT-009",
+        "SHO-004",
+        "LAY-009",
+        "LAY-016"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-253",
+      "name": "Cold nightlife (black tee + charcoal zip hoodie + Decathlon black inner + black jeans + Jordan 1 Low)",
+      "items": [
+        "TOP-011",
+        "BOT-009",
+        "SHO-007",
+        "CAS-007",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Cold & Winter",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-254",
+      "name": "Cool nightlife (black tee + charcoal overshirt + mid-blue jeans + Jordan 1 Low)",
+      "items": [
+        "TOP-011",
+        "BOT-014",
+        "SHO-007",
+        "LAY-009"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-255",
+      "name": "Normal nightlife (dark camp-collar + charcoal trouser + Chelsea boot)",
+      "items": [
+        "TOP-012",
+        "BOT-001",
+        "SHO-004",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "22 to 28\u00b0C, normal",
+      "tempBand": "normal",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Tailored for 22 to 28\u00b0C, normal \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-256",
+      "name": "Normal nightlife (navy tee + black jeans + Chelsea boot)",
+      "items": [
+        "TOP-018",
+        "BOT-009",
+        "SHO-004",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "22 to 28\u00b0C, normal",
+      "tempBand": "normal",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Dates & Nightlife",
+      "notes": "Tailored for 22 to 28\u00b0C, normal \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-257",
+      "name": "Summer nightlife (dark camp-collar + navy linen trouser + brown loafer)",
+      "items": [
+        "TOP-012",
+        "BOT-008",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-258",
+      "name": "Summer nightlife (black tee + stone linen trouser + white sneaker)",
+      "items": [
+        "TOP-011",
+        "BOT-007",
+        "SHO-003",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-259",
+      "name": "Summer nightlife (espresso knit polo + navy linen trouser + brown loafer)",
+      "items": [
+        "TOP-019",
+        "BOT-008",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-260",
+      "name": "Summer nightlife (off-white linen short-sleeve + black jeans + Jordan 1 Low)",
+      "items": [
+        "TOP-022",
+        "BOT-009",
+        "SHO-007",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-261",
+      "name": "Summer nightlife (charcoal camp-collar + stone shorts + white sneaker)",
+      "items": [
+        "TOP-012",
+        "BOT-011",
+        "SHO-003"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-262",
+      "name": "Summer nightlife (olive tee + black jeans + Jordan 1 Low)",
+      "items": [
+        "TOP-021",
+        "BOT-009",
+        "SHO-007"
+      ],
+      "occasion": [
+        "Nightlife / DJ"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "evening",
+        "late_night"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-263",
+      "name": "Cool travel (grey tee + navy sweatshirt + charcoal drawstring + walking sneaker)",
+      "items": [
+        "TOP-017",
+        "CAS-003",
+        "CAS-005",
+        "CAS-006"
+      ],
+      "occasion": [
+        "Travel / Commute"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-264",
+      "name": "Cool travel (olive tee + charcoal zip hoodie + mid-blue jeans + walking sneaker)",
+      "items": [
+        "TOP-021",
+        "BOT-014",
+        "CAS-005",
+        "CAS-007"
+      ],
+      "occasion": [
+        "Travel / Commute"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Smart Casual & Campus",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-265",
+      "name": "Sub-zero wedding (olive kurta + thermal + stone Nehru jacket + Garcia puffer transit)",
+      "items": [
+        "ETH-005",
+        "ETH-002",
+        "SHO-002",
+        "LAY-015",
+        "ETH-006",
+        "LAY-011"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "tempBand": "extreme",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for -5 to 4\u00b0C, freezing \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-266",
+      "name": "Sub-zero ethnic (ivory kurta + thermal + quilted vest + navy Nehru jacket + Garcia puffer)",
+      "items": [
+        "ETH-001",
+        "ETH-002",
+        "SHO-005",
+        "LAY-015",
+        "ETH-004",
+        "LAY-010",
+        "LAY-011"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "tempBand": "extreme",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for -5 to 4\u00b0C, freezing \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-267",
+      "name": "Sub-zero ethnic reception (dark-beige high-neck + thermal + charcoal suit + black derby)",
+      "items": [
+        "LAY-017",
+        "SHO-001",
+        "LAY-015",
+        "LAY-006",
+        "ACC-001"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "-5 to 4\u00b0C, freezing",
+      "tempBand": "extreme",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for -5 to 4\u00b0C, freezing \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-268",
+      "name": "Cold wedding (ivory kurta + thermal + navy Nehru jacket + brown loafer)",
+      "items": [
+        "ETH-001",
+        "ETH-002",
+        "SHO-002",
+        "LAY-015",
+        "ETH-004",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-269",
+      "name": "Cold festive (navy kurta + thermal + stone Nehru jacket + tan jutti)",
+      "items": [
+        "ETH-003",
+        "ETH-002",
+        "SHO-005",
+        "LAY-015",
+        "ETH-006"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-270",
+      "name": "Cold reception (pale pink poplin + charcoal merino + navy suit + brown derby)",
+      "items": [
+        "TOP-013",
+        "SHO-006",
+        "LAY-003",
+        "LAY-008",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-271",
+      "name": "Cold festive (olive kurta + thermal + Decathlon beige inner + stone Nehru jacket)",
+      "items": [
+        "ETH-005",
+        "ETH-002",
+        "SHO-002",
+        "LAY-015",
+        "ETH-006",
+        "LAY-014"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-272",
+      "name": "Cool wedding (navy kurta + navy Nehru jacket + tan jutti)",
+      "items": [
+        "ETH-003",
+        "ETH-002",
+        "SHO-005",
+        "ETH-004"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-273",
+      "name": "Cool festive (olive kurta + stone Nehru jacket + brown loafer)",
+      "items": [
+        "ETH-005",
+        "ETH-002",
+        "SHO-002",
+        "ETH-006",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-274",
+      "name": "Cool reception (white poplin + navy suit + silk tie + brown derby)",
+      "items": [
+        "TOP-001",
+        "SHO-006",
+        "LAY-008",
+        "ACC-002",
+        "ACC-004"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-275",
+      "name": "Normal wedding (olive kurta + ivory pyjama + tan jutti)",
+      "items": [
+        "ETH-005",
+        "ETH-002",
+        "SHO-005",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "22 to 28\u00b0C, normal",
+      "tempBand": "normal",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for 22 to 28\u00b0C, normal \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-276",
+      "name": "Normal festive (ivory kurta + ivory pyjama + brown loafer)",
+      "items": [
+        "ETH-001",
+        "ETH-002",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "22 to 28\u00b0C, normal",
+      "tempBand": "normal",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Indian Ethnic",
+      "notes": "Tailored for 22 to 28\u00b0C, normal \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-277",
+      "name": "Summer day wedding (ivory kurta + ivory pyjama + tan jutti, no jacket)",
+      "items": [
+        "ETH-001",
+        "ETH-002",
+        "SHO-005"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-278",
+      "name": "Summer wedding (olive kurta + ivory pyjama + brown loafer)",
+      "items": [
+        "ETH-005",
+        "ETH-002",
+        "SHO-002"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-279",
+      "name": "Summer evening ethnic (navy kurta + ivory pyjama + tan jutti)",
+      "items": [
+        "ETH-003",
+        "ETH-002",
+        "SHO-005"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-280",
+      "name": "Summer ethnic fusion (ecru linen shirt + ivory pyjama + brown loafer)",
+      "items": [
+        "TOP-006",
+        "ETH-002",
+        "SHO-002"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-281",
+      "name": "Summer ethnic fusion (off-white linen short-sleeve + stone linen trouser + brown loafer)",
+      "items": [
+        "TOP-022",
+        "BOT-007",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-282",
+      "name": "Summer evening wedding (pale pink poplin + stone linen trouser + brown loafer)",
+      "items": [
+        "TOP-013",
+        "BOT-007",
+        "SHO-002",
+        "ACC-002"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-283",
+      "name": "Summer ethnic dinner (espresso knit polo + stone linen trouser + brown loafer)",
+      "items": [
+        "TOP-019",
+        "BOT-007",
+        "SHO-002",
+        "ACC-003"
+      ],
+      "occasion": [
+        "Wedding / Ethnic"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-284",
+      "name": "Cold gym (black gym tee + black inner + jogger + trainer)",
+      "items": [
+        "GYM-001",
+        "GYM-003",
+        "GYM-004",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-285",
+      "name": "Cold gym (navy gym tee + beige inner + jogger + trainer)",
+      "items": [
+        "GYM-005",
+        "GYM-003",
+        "GYM-004",
+        "LAY-014"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-286",
+      "name": "Cold gym (grey gym tee + zip track jacket + jogger + trainer)",
+      "items": [
+        "GYM-006",
+        "GYM-003",
+        "GYM-004",
+        "GYM-010"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-287",
+      "name": "Cold gym (olive gym tee + charcoal hoodie + jogger + trainer)",
+      "items": [
+        "GYM-007",
+        "GYM-003",
+        "GYM-004",
+        "CAS-007"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-288",
+      "name": "Cold gym (black gym tee + navy sweatshirt + jogger + trainer)",
+      "items": [
+        "GYM-001",
+        "GYM-003",
+        "GYM-004",
+        "CAS-006"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-289",
+      "name": "Cold gym (navy gym tee + grey sweatshirt + jogger + trainer)",
+      "items": [
+        "GYM-005",
+        "GYM-003",
+        "GYM-004",
+        "CAS-001"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-290",
+      "name": "Cold gym (olive gym tee + black inner + jogger + trainer)",
+      "items": [
+        "GYM-007",
+        "GYM-003",
+        "GYM-004",
+        "LAY-013"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "5 to 15\u00b0C, cold",
+      "tempBand": "cold",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 5 to 15\u00b0C, cold \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-291",
+      "name": "Cool gym (black gym tee + track jacket + black short + trainer)",
+      "items": [
+        "GYM-001",
+        "GYM-002",
+        "GYM-004",
+        "GYM-010"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-292",
+      "name": "Cool gym (grey gym tee + track jacket + navy short + trainer)",
+      "items": [
+        "GYM-006",
+        "GYM-008",
+        "GYM-004",
+        "GYM-010"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-293",
+      "name": "Cool gym (olive gym tee + charcoal short + track jacket + trainer)",
+      "items": [
+        "GYM-007",
+        "GYM-009",
+        "GYM-004",
+        "GYM-010"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-294",
+      "name": "Cool gym (navy gym tee + grey sweatshirt + navy short + trainer)",
+      "items": [
+        "GYM-005",
+        "GYM-008",
+        "GYM-004",
+        "CAS-001"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "15 to 22\u00b0C, cool",
+      "tempBand": "cool",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Gym & Lounge",
+      "notes": "Tailored for 15 to 22\u00b0C, cool \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-295",
+      "name": "Summer gym (black tee + black short + trainer)",
+      "items": [
+        "GYM-001",
+        "GYM-002",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-296",
+      "name": "Summer gym (navy tee + navy short + trainer)",
+      "items": [
+        "GYM-005",
+        "GYM-008",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-297",
+      "name": "Summer gym (grey tee + black short + trainer)",
+      "items": [
+        "GYM-006",
+        "GYM-002",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-298",
+      "name": "Summer gym (olive tee + navy short + trainer)",
+      "items": [
+        "GYM-007",
+        "GYM-008",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-299",
+      "name": "Summer gym (black tee + charcoal short + trainer)",
+      "items": [
+        "GYM-001",
+        "GYM-009",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-300",
+      "name": "Summer gym (navy tee + charcoal short + trainer)",
+      "items": [
+        "GYM-005",
+        "GYM-009",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
+    },
+    {
+      "id": "OUT-301",
+      "name": "Summer gym (grey tee + charcoal short + trainer)",
+      "items": [
+        "GYM-006",
+        "GYM-009",
+        "GYM-004"
+      ],
+      "occasion": [
+        "Gym / Running"
+      ],
+      "weather": "28 to 38\u00b0C, summer",
+      "tempBand": "summer",
+      "time": [
+        "morning_day",
+        "evening"
+      ],
+      "section": "Summer & Travel",
+      "notes": "Tailored for 28 to 38\u00b0C, summer \u2014 balanced proportions and colour harmony."
     }
   ],
   "selection_rules": {
