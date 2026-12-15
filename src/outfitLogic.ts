@@ -122,6 +122,7 @@ const CATEGORY_TONE_BY_ID: Record<string, ColourTone> = {
   'ACC-002': 'brown',
   'ACC-003': 'steel',
   'ACC-004': 'navy',
+  'ACC-005': 'charcoal',
 }
 
 const LIGHT_TONES = new Set<ColourTone>(['white', 'ivory', 'light_blue', 'pink', 'stone', 'beige', 'grey'])
@@ -392,8 +393,8 @@ export function computeAttractivenessScore(
 
   const isFormal = outfit.section === 'Formal & Work' && outfit.occasion.includes('Corporate / Office')
 
-  // 1. 3-Colour Maximum Rule (excluding invisible inner thermal & steel watch)
-  const visibleColourItems = effectiveItems.filter(id => id !== 'LAY-015' && id !== 'ACC-003')
+  // 1. 3-Colour Maximum Rule (excluding invisible inner thermal & watches)
+  const visibleColourItems = effectiveItems.filter(id => id !== 'LAY-015' && id !== 'ACC-003' && id !== 'ACC-005')
   const clusters = new Set(visibleColourItems.map(id => toneCluster(itemTone(id))))
   if (clusters.size <= 3) score += 14
   else if (clusters.size === 4) score -= 8
@@ -436,6 +437,14 @@ export function computeAttractivenessScore(
   }
 
   if (outfit.section === 'Dates & Nightlife' || outfit.section === 'Formal & Work') score += 4
+
+  // Occasion-based watch appropriateness: Apple Watch only for casual/gym/everyday; steel watch for special/formal occasions
+  const isSpecialOccasion =
+    outfit.section === 'Formal & Work' ||
+    outfit.section === 'Dates & Nightlife' ||
+    outfit.section === 'Ethnic & Festive'
+  if (isSpecialOccasion && accs.includes('ACC-005')) score -= 24
+  if (!isSpecialOccasion && accs.includes('ACC-003')) score -= 12
 
   // Versatile staple boost
   for (const id of effectiveItems) {
@@ -536,6 +545,7 @@ export function getReplacementOptions(
     if (cand.id === 'CAS-004' && !outfit.occasion.includes('Casual / Everyday')) return false
     const candFamily = swapFamilyOf(cand)
     if (!areFamiliesCompatible(origFamily, candFamily, outfit)) return false
+    if (origFamily === 'acc' && cand.category !== target.category) return false
     if (isEthnicSection && targetSlot === 'Top' && candFamily !== 'top_ethnic') return false
     if (isGymSection && cand.id.startsWith('BOT-')) return false
     if (!isGymSection && (candFamily === 'top_gym' || candFamily === 'bottom_gym') && origFamily !== 'top_gym' && origFamily !== 'bottom_gym') {
@@ -568,7 +578,7 @@ export function getReplacementOptions(
       }
 
       // 2. Menswear 3-Colour Maximum check for the resulting outfit
-      const visibleAfterSwap = candOutfitItems.filter(id => id !== 'LAY-015' && id !== 'ACC-003')
+      const visibleAfterSwap = candOutfitItems.filter(id => id !== 'LAY-015' && id !== 'ACC-003' && id !== 'ACC-005')
       const clusterCount = new Set(visibleAfterSwap.map(id => toneCluster(itemTone(id)))).size
       if (clusterCount <= 3) score += 10
       else if (clusterCount >= 4) score -= 12
@@ -608,9 +618,24 @@ export function getReplacementOptions(
           score -= 30
         }
       } else if (targetSlot === 'Acc') {
-        const tsb = trouserShoeBeltScore(otherBotId, otherShoeId, [cand.id], isCorporate)
-        score += tsb
-        if (tsb >= 12) reasons.unshift('matches footwear')
+        const isCasualOrGymWatch = outfit.section === 'Gym & Running' || outfit.section === 'Campus & Everyday'
+        if (cand.category === 'watch') {
+          if (isCasualOrGymWatch && cand.id === 'ACC-005') {
+            score += 24
+            reasons.unshift('fits everyday & gym rule')
+          } else if (!isCasualOrGymWatch && cand.id === 'ACC-003') {
+            score += 24
+            reasons.unshift('steel fits special occasions')
+          } else if (!isCasualOrGymWatch && cand.id === 'ACC-005') {
+            score -= 26
+          } else if (isCasualOrGymWatch && cand.id === 'ACC-003') {
+            score -= 10
+          }
+        } else {
+          const tsb = trouserShoeBeltScore(otherBotId, otherShoeId, [cand.id], isCorporate)
+          score += tsb
+          if (tsb >= 12) reasons.unshift('matches footwear')
+        }
       }
 
       // 4. Climate & Indian Monsoon Rules (Phase 3)

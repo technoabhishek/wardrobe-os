@@ -26,7 +26,7 @@ const TONE = {
   'ETH-001': 'ivory', 'ETH-002': 'ivory', 'ETH-003': 'navy', 'ETH-004': 'navy', 'ETH-005': 'olive', 'ETH-006': 'stone',
   'GYM-001': 'black', 'GYM-002': 'black', 'GYM-003': 'charcoal', 'GYM-004': 'black', 'GYM-005': 'navy',
   'GYM-006': 'grey', 'GYM-007': 'olive', 'GYM-008': 'navy', 'GYM-009': 'charcoal', 'GYM-010': 'charcoal',
-  'ACC-001': 'black', 'ACC-002': 'brown', 'ACC-003': 'steel', 'ACC-004': 'navy',
+  'ACC-001': 'black', 'ACC-002': 'brown', 'ACC-003': 'steel', 'ACC-004': 'navy', 'ACC-005': 'charcoal',
 }
 
 function cluster(t) {
@@ -48,18 +48,30 @@ const WEATHER_LABEL = {
   rain: '24 to 31°C, monsoon rain',
 }
 
-const O = (section, occasion, tempBand, time, name, items, notes) => ({
-  section,
-  occasion: [occasion],
-  tempBand,
-  weather: WEATHER_LABEL[tempBand],
-  time,
-  name,
-  items,
-  cities: ['Delhi', 'Mumbai'],
-  reference: 'https://technoabhishek.github.io/wardrobe-os/',
-  notes,
-})
+const O = (section, occasion, tempBand, time, name, items, notes) => {
+  const isCasualOrGym = section === 'Gym & Running' || section === 'Campus & Everyday'
+  let normalizedItems = items.map(id => {
+    if (isCasualOrGym && id === 'ACC-003') return 'ACC-005'
+    if (!isCasualOrGym && id === 'ACC-005') return 'ACC-003'
+    return id
+  })
+  // Gym, very casual & everyday get the owned Rose Gold Apple Watch; special/formal occasions keep Steel Watch
+  if (isCasualOrGym && !normalizedItems.includes('ACC-005')) {
+    normalizedItems = [...normalizedItems, 'ACC-005']
+  }
+  return {
+    section,
+    occasion: [occasion],
+    tempBand,
+    weather: WEATHER_LABEL[tempBand],
+    time,
+    name,
+    items: normalizedItems,
+    cities: ['Delhi', 'Mumbai'],
+    reference: 'https://technoabhishek.github.io/wardrobe-os/',
+    notes,
+  }
+}
 
 const S = {
   FORMAL: 'Formal & Work',
@@ -624,13 +636,13 @@ const formatted = rawOutfits.map((o, idx) => {
   // Rule of 3 colours check:
   // Garments (Top + Bottom + Outer + Tie) strictly <= 3 colour families,
   // and total outfit (including leather shoes/belt) <= 3 dominant hues OR classic 2-3 neutral garments + 1 leather tone.
-  const GARMENT_EXCLUDED = new Set(['LAY-015', 'ACC-001', 'ACC-002', 'ACC-003', 'SHO-001', 'SHO-002', 'SHO-003', 'SHO-004', 'SHO-005', 'SHO-006', 'SHO-007', 'CAS-005', 'GYM-004'])
+  const GARMENT_EXCLUDED = new Set(['LAY-015', 'ACC-001', 'ACC-002', 'ACC-003', 'ACC-005', 'SHO-001', 'SHO-002', 'SHO-003', 'SHO-004', 'SHO-005', 'SHO-006', 'SHO-007', 'CAS-005', 'GYM-004'])
   const garmentClusters = new Set(o.items.filter(i => !GARMENT_EXCLUDED.has(i)).map(i => cluster(TONE[i])))
   if (garmentClusters.size > 3) {
     errors.push(`>3 garment colour clusters (${[...garmentClusters].join(',')}) in ${id} ${o.name}`)
   }
   const visibleClusters = new Set(
-    o.items.filter(i => i !== 'LAY-015' && i !== 'ACC-003').map(i => cluster(TONE[i]))
+    o.items.filter(i => i !== 'LAY-015' && i !== 'ACC-003' && i !== 'ACC-005').map(i => cluster(TONE[i]))
   )
   const usesSneaker = o.items.some(i => ['SHO-003', 'SHO-007', 'CAS-005', 'GYM-004'].includes(i))
   if (usesSneaker && visibleClusters.size > 3) {
@@ -656,6 +668,11 @@ const formatted = rawOutfits.map((o, idx) => {
   if ((o.items.includes('BOT-004') || o.items.includes('BOT-005') || o.items.includes('BOT-007')) && o.items.includes('SHO-001')) {
     errors.push(`Stone/olive + black derby in ${id}`)
   }
+
+  // Occasion watch rules: Apple Watch strictly on Gym / Casual / Campus / Travel; Steel watch strictly on Special / Formal / Date / Nightlife / Ethnic
+  const isSpecial = o.section === S.FORMAL || o.section === S.DATES || o.section === S.ETHNIC
+  if (isSpecial && o.items.includes('ACC-005')) errors.push(`Apple watch in special occasion ${id}`)
+  if (!isSpecial && o.items.includes('ACC-003')) errors.push(`Steel dress watch in casual/gym ${id}`)
 
   // Rain checks
   if (o.tempBand === 'rain') {

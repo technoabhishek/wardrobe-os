@@ -4120,7 +4120,7 @@
       "fabric": "steel case/bracelet or leather strap",
       "qty": 1,
       "visual": "phase1",
-      "style": "One restrained watch is enough.",
+      "style": "Restrained analog watch reserved strictly for Corporate, Smart Casual, Date Night, Nightlife & Ethnic special occasions.",
       "occasions": [
         "corporate",
         "date",
@@ -4186,6 +4186,53 @@
       "group": "Accessories",
       "season": "all_season",
       "everyday": false
+    },
+    {
+      "id": "ACC-005",
+      "category": "watch",
+      "name": "Apple Watch Rose Gold (Black & White Straps)",
+      "colour": "rose gold / black & white",
+      "alternatives": [
+        "black sport band",
+        "white sport band"
+      ],
+      "fit": "Snug above wrist bone; pair black strap for dark/gym fits and white strap for white sneaker/summer fits.",
+      "fabric": "rose-gold aluminium case + fluoroelastomer black/white straps",
+      "qty": 1,
+      "visual": "phase3",
+      "style": "Owned everyday & fitness watch — wear ONLY for Gym, Very Casual, Campus & Travel everyday outfits. Switch to Simple Steel Watch for special/formal occasions.",
+      "occasions": [
+        "gym",
+        "very casual",
+        "campus",
+        "everyday",
+        "travel"
+      ],
+      "brands": [
+        "Apple (Owned)"
+      ],
+      "price": "Owned",
+      "priority": 1,
+      "compatible": [
+        "GYM-001",
+        "GYM-005",
+        "GYM-006",
+        "TOP-010",
+        "TOP-017",
+        "TOP-018",
+        "TOP-023",
+        "CAS-001",
+        "CAS-005",
+        "SHO-003",
+        "SHO-007"
+      ],
+      "avoid": "formal corporate suits, weddings/ethnic kurtas, and dressed-up date/nightlife looks",
+      "sources": [
+        "phase3"
+      ],
+      "group": "Accessories",
+      "season": "all_season",
+      "everyday": true
     }
   ],
   "implementation_notes": {
